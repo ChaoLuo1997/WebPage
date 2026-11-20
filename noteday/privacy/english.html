@@ -13,146 +13,126 @@
 <main>
     <header>
         <h1>Noteday Privacy Policy</h1>
-        <p class="meta">Effective and last updated: August 14, 2026</p>
+        <p class="meta">Effective and last updated: November 20, 2026</p>
         <p class="language"><a href="./simplifiedchinese">简体中文</a></p>
-        <p class="summary">This Policy explains how Noteday handles information. In short: Noteday does not require a Noteday account and does not include advertising trackers or third-party analytics SDKs. Your event data stays on your device by default and leaves it only when you choose to enable iCloud sync, share an event, or submit feedback.</p>
+        <p class="summary">This Policy explains how Noteday handles your information. In short: Noteday does not require a separate account and does not include advertising trackers or third-party analytics SDKs. Your event data stays on your device by default and leaves it only when you choose to enable iCloud sync, share an event, or submit feedback.</p>
     </header>
 
     <section>
         <h2>1. Scope and controller</h2>
-        <p>This Policy applies to the Noteday iOS app, its related widgets, the feedback service, and this policy page. The service provider and data controller is the provider identified on Noteday’s App Store product page (listed as “铧 杨” on the date of this Policy and referred to below as the “Developer,” “we,” or “us”).</p>
-        <p>Privacy questions, rights requests, and complaints may be sent to <a href="mailto:support@sixiluo.com">support@sixiluo.com</a>. Apple, Cloudflare, and Resend are separately responsible under their own privacy policies when they independently determine the purposes and means of their processing.</p>
+        <p>This Policy applies to the Noteday app (including widgets, Live Activities, and companion system extensions), the feedback service, and this policy page. The service provider and data controller is the provider identified on Noteday’s App Store product page (listed as “铧 杨” on the date of this Policy and referred to below as the “Developer,” “we,” or “us”).</p>
+        <p>Privacy questions, rights requests, and complaints may be sent to <a href="mailto:support@sixiluo.com">support@sixiluo.com</a>. Apple and any other third parties that independently determine the purposes and means of processing are governed by their own privacy policies.</p>
     </section>
 
     <section>
         <h2>2. Information we process</h2>
 
-        <h3>2.1 Content you create or choose to import</h3>
-        <p>Noteday may process event titles, notes, dates and times, recurrence rules, reminder settings, categories, colors, emoji, and images you select as avatars or wallpapers. When you use an import feature, Noteday reads only the information needed for that feature:</p>
+        <h3>2.1 Content you create or import</h3>
+        <p>Noteday processes the event content you create (such as titles, notes, dates and times, recurrence rules, reminder and location reminder settings, categories, styling, avatars, wallpapers, and event records). When you use an import feature, Noteday reads only the content you choose:</p>
         <ul>
-            <li><strong>Calendar:</strong> event title, date and time, recurrence information, notes, and location text to create events you review before importing. Noteday does not modify your system calendar.</li>
-            <li><strong>Contacts:</strong> name, birthday, lunar birthday, and an available thumbnail to create birthday events you choose to import. Noteday does not modify your contacts.</li>
-            <li><strong>Photos or files:</strong> only images you select through a system picker for use as an event avatar or wallpaper.</li>
+            <li><strong>Calendar:</strong> reads calendar event details you select to import; Noteday does not modify your system calendar.</li>
+            <li><strong>Contacts:</strong> reads names, birthdays, and available thumbnails for contacts you confirm to import; Noteday does not modify your contacts.</li>
+            <li><strong>Photos or files:</strong> reads only images or files you actively choose through a system picker for event appearance, event records, or backup restoration.</li>
         </ul>
-        <p>This content is stored on your device and in the App Group container by default. If you enable iCloud sync, it is uploaded to Apple CloudKit. If you share an event, the selected event and associated images are made available to participants you specify through Apple CloudKit.</p>
+        <p>This content is stored locally on your device by default. It is uploaded to Apple iCloud only if you enable iCloud sync, and made available via Apple iCloud only to participants you specifically invite when sharing an event.</p>
 
-        <h3>2.2 Settings, identifiers, and on-device logs</h3>
-        <p>Noteday stores settings such as appearance, sorting, reminders, sync status, and purchase unlock status on your device. Noteday also generates a random diagnostic user ID and synchronizes it across devices using the same iCloud account through Apple’s iCloud key-value store. This ID is not an account, login credential, or Apple ID and does not directly contain your name, email address, or device serial number.</p>
-        <p>To troubleshoot problems, Noteday creates rolling usage logs on the device. These logs may contain session metadata, the app version, the diagnostic user ID, screen navigation, feature actions, status information, and errors. They do not intentionally export the event database, contacts, calendars, photos, or crash dumps. Release-build privacy processing and length limits are applied, but automated processing cannot guarantee removal of all personal information that a user may enter in free-form text or that may appear in system error details.</p>
+        <h3>2.2 App settings and on-device diagnostics</h3>
+        <p>Noteday stores your preferences (such as appearance, sorting, reminders, sync status, and purchase status) on your device and generates local diagnostic logs along with a random anonymous diagnostic identifier for troubleshooting (which does not contain your name, email address, or hardware serial number and may sync across your devices via your iCloud account). Local diagnostic logs do not intentionally export your event database, contacts, calendar, or photos, and remain on your device unless you actively choose to attach them when submitting feedback.</p>
 
-        <h3>2.3 Feedback information</h3>
-        <p>When you choose to submit feedback, Noteday processes the following information:</p>
-        <table>
-            <thead>
-                <tr><th>Information</th><th>Required?</th><th>Purpose and destination</th></tr>
-            </thead>
-            <tbody>
-                <tr><td>Feedback category and message</td><td>Required</td><td>Used to receive, investigate, and respond to the issue; stored in Cloudflare D1 and sent to the support mailbox through Resend.</td></tr>
-                <tr><td>Reply email or iMessage address (email address or phone number)</td><td>Optional</td><td>Used only to contact you about the feedback. Stored in Cloudflare D1 and included in the notification email. Only a reply email address is used as the email reply address.</td></tr>
-                <tr><td>Diagnostic user ID</td><td>Automatically included</td><td>Used to associate diagnostic information submitted by the same iCloud user. It is included only in the feedback notification email and is not stored in Cloudflare D1. If you also provide contact details or identifying details in your message, the ID may be linked to you within that support record.</td></tr>
-                <tr><td>App name, version and build; operating system name and version; device model identifier; language, region, and time-zone identifiers</td><td>Automatically included</td><td>Used to reproduce the environment and investigate compatibility issues; stored in Cloudflare D1 and included in the notification email.</td></tr>
-                <tr><td>Connection IP address and request time</td><td>Generated by network transmission</td><td>Processed by Cloudflare for network delivery, security, and short-term rate limiting. Noteday does not store the IP address in the feedback database.</td></tr>
-                <tr><td>Compressed diagnostic log archive</td><td>Optional; may be selected by default for problem reports</td><td>Exported and sent as an email attachment only if “Attach Logs” is selected when you submit. It is not stored in Cloudflare D1.</td></tr>
-            </tbody>
-        </table>
-        <p>If the log export fails, Noteday submits your feedback without the attachment. Keeping the log option off does not prevent you from sending feedback or using other features.</p>
+        <h3>2.3 Feedback</h3>
+        <p>Only when you actively submit feedback in the app does Noteday process the following information:</p>
+        <ul>
+            <li><strong>Feedback content and optional contact details:</strong> your feedback category and message (required), plus any email address or iMessage contact you voluntarily provide (optional, used solely to follow up on that feedback).</li>
+            <li><strong>Basic environment details:</strong> app version, operating system and device type, language and time zone settings, and the anonymous diagnostic identifier, used to reproduce environments and investigate issues.</li>
+            <li><strong>Optional diagnostic logs:</strong> sent only if you keep the log attachment option selected before submitting to help diagnose complex issues; deselecting it does not affect sending feedback or using any other feature.</li>
+            <li><strong>Essential network information:</strong> standard network metadata generated during transmission (such as connection IP address and request timestamp), used solely for delivery, security, and abuse prevention—not to identify you or retained long term.</li>
+        </ul>
     </section>
 
     <section>
         <h2>3. System permissions</h2>
-        <p>Noteday requests a system permission only when you use the related feature. You can revoke permissions at any time in system Settings, although the corresponding feature may stop working.</p>
+        <p>Noteday requests a system permission only when you use the related feature. You can manage or revoke permissions at any time in system Settings:</p>
         <ul>
             <li><strong>Calendar:</strong> read calendar events you choose to import.</li>
-            <li><strong>Contacts:</strong> read contact fields used for birthday import.</li>
-            <li><strong>Photos:</strong> select an event avatar or wallpaper.</li>
+            <li><strong>Contacts:</strong> read contact details used for birthday import.</li>
+            <li><strong>Photos:</strong> select event-related images or save shared/exported images to your photo library.</li>
+            <li><strong>Location:</strong> used solely on your device to trigger local arrival reminders when you set a location-based reminder; your location is not uploaded to our servers.</li>
             <li><strong>Notifications:</strong> deliver event reminders you configure on your device.</li>
         </ul>
-        <p>System pickers and permissions are provided by Apple. Noteday does not receive your Apple ID password, payment card information, or Face ID or Touch ID biometric templates.</p>
+        <p>System permissions and pickers are provided by Apple. Noteday never receives your Apple ID password, complete payment card information, or Face ID or Touch ID biometric data.</p>
     </section>
 
     <section>
         <h2>4. iCloud sync and event sharing</h2>
-        <p>iCloud sync is optional. When enabled, events, categories, images, reminder configurations, and related preferences are stored and synchronized using Apple CloudKit. Turning sync off stops future synchronization but may not automatically delete data already uploaded to iCloud. You can delete relevant data in Noteday or through Apple’s iCloud storage controls.</p>
-        <p>Event sharing is limited to participants you specify and uses Apple’s sharing interface and CloudKit permissions. Participants may view a shared event’s title, date, notes, and associated images. Ending a share cannot retrieve content that a participant previously saved, captured, or otherwise copied.</p>
-        <p>iCloud and App Store services are provided by Apple and are subject to the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a> and the applicable iCloud and App Store terms.</p>
+        <p>iCloud sync is optional. When enabled, your events, categories, images, reminders, and preferences synchronize across your devices via Apple iCloud. Turning sync off stops future synchronization without automatically deleting previously uploaded cloud data; you can delete cloud data in Noteday or your device’s iCloud settings.</p>
+        <p>Event sharing is limited to participants you specify, who may view the shared event’s title, date, notes, and associated images. Ending a share cannot retrieve copies a participant already saved, screenshotted, or duplicated.</p>
+        <p>iCloud and App Store services are provided by Apple and are subject to the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a> and applicable Apple terms.</p>
     </section>
 
     <section>
         <h2>5. In-app purchases</h2>
-        <p>Noteday in-app purchases are processed by Apple through StoreKit and the App Store. Apple is responsible for payment, transaction records, refunds, and purchase restoration. Noteday receives only the product and verified transaction results needed to unlock features and does not receive or store your complete payment card number, billing address, or government identification.</p>
+        <p>Noteday in-app purchases are processed by Apple through the App Store. Apple handles payment, transaction records, refunds, and purchase restoration. Noteday receives only the transaction verification results needed to unlock features and does not collect or store your payment card number, billing address, or government ID.</p>
     </section>
 
     <section>
         <h2>6. Purposes and legal bases</h2>
-        <p>We process information only to provide the event recording, sync, sharing, reminder, import, and purchase features you request; receive and handle feedback; protect the service and prevent abuse; fix errors and improve Noteday; and comply with legal obligations.</p>
-        <p>Depending on applicable law, processing may be based on performing a service you requested, your consent, our legitimate interests in security and product improvement, or a legal obligation. Where processing requires consent, you may withdraw it through system Settings, Noteday feature controls, or the relevant feedback action. Withdrawal does not affect processing that was lawful before withdrawal.</p>
+        <p>We process information only to provide the event recording, sync, sharing, reminder, import, and purchase features you request; receive and respond to feedback; protect service security and prevent abuse; diagnose errors and improve Noteday; and comply with applicable legal obligations.</p>
+        <p>Depending on applicable law, processing is based on performing requested services, your consent, our legitimate interests in security and product improvement, or legal obligations. You may withdraw consent at any time via system Settings, in-app controls, or by omitting optional information; withdrawal does not affect prior lawful processing.</p>
     </section>
 
     <section>
-        <h2>7. Service providers and recipients</h2>
-        <table>
-            <thead>
-                <tr><th>Recipient</th><th>Processing and purpose</th><th>Contact and policy</th></tr>
-            </thead>
-            <tbody>
-                <tr><td>Apple and the applicable regional iCloud/App Store operator</td><td>CloudKit sync and sharing, iCloud key-value storage, system notifications, in-app purchases, and the support mailbox.</td><td><a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></td></tr>
-                <tr><td>Cloudflare, Inc.</td><td>Hosts the feedback API and D1 database and processes request IP addresses and network metadata for delivery, security, and rate limiting.</td><td><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>; privacyquestions@cloudflare.com</td></tr>
-                <tr><td>Plus Five Five, Inc. (Resend)</td><td>Delivers feedback notifications and any diagnostic archive you choose to attach to the support mailbox.</td><td><a href="https://resend.com/legal/privacy-policy">Resend Privacy Policy</a>; support@resend.com</td></tr>
-            </tbody>
-        </table>
-        <p>We require service providers acting on our behalf to process data only for the agreed purposes and to provide protection consistent with applicable law and this Policy. We do not sell or rent personal information, use it for targeted advertising, or use third-party advertising or analytics SDKs to build user profiles.</p>
+        <h2>7. Third-party platforms and service providers</h2>
+        <p>We do not sell or rent your personal information, do not use it for targeted advertising, and do not integrate third-party advertising trackers or analytics SDKs. Only to the extent necessary to deliver specific features, the following categories of platforms or entrusted providers may process relevant data:</p>
+        <ul>
+            <li><strong>Apple and applicable regional affiliates:</strong> provide iCloud sync and sharing, App Store distribution, in-app purchases, system notifications, and related platform services under the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</li>
+            <li><strong>Entrusted cloud and communication service providers:</strong> act on our behalf to host feedback intake, safeguard network and service security, prevent abuse, and deliver your submitted feedback and optional logs to our support channels for review and reply.</li>
+        </ul>
+        <p>We engage service providers strictly within the minimum necessary scope and require them to maintain data protection and confidentiality obligations without using your data for unrelated purposes. For further information regarding relevant service providers, please contact <a href="mailto:support@sixiluo.com">support@sixiluo.com</a>.</p>
     </section>
 
     <section>
-        <h2>8. International processing</h2>
-        <p>Apple determines where iCloud, App Store, and mail data is processed based on your Apple Account region and service arrangements. Cloudflare and Resend are U.S. companies, and feedback information may be processed outside your country or region, including in the United States.</p>
+        <h2>8. International data transfers</h2>
+        <p>Apple determines where iCloud and App Store data is processed based on your Apple Account region. Because the cloud and communication infrastructure supporting feedback submission may be located outside your country or region (including in the United States), feedback you actively submit may be transferred and processed internationally.</p>
         <div class="notice">
-            <strong>Notice for users in mainland China:</strong> Tapping “Send” on the feedback page is a separate, affirmative action taken after this notice and indicates your consent to provide that feedback to the overseas recipients listed above. If the diagnostic log option is selected when you submit, the archive is also sent to those recipients. You can deselect the option before submitting. If you do not agree to the transfer, do not submit feedback; this will not affect Noteday’s core on-device features. You may exercise your rights against us or the recipients using the contacts listed in this Policy.
+            <strong>Notice for users in mainland China:</strong> Tapping “Send” on the feedback screen is a separate, affirmative action taken after reading this Policy and indicates your consent to transfer the submitted feedback (and any diagnostic log you choose to attach before submitting) to overseas service infrastructure for intake, troubleshooting, and reply. You may deselect diagnostic logs before submitting. If you do not agree to cross-border transfer, please do not use the in-app feedback feature; Noteday’s core on-device features remain unaffected. You may contact <a href="mailto:support@sixiluo.com">support@sixiluo.com</a> for details about overseas processing or to exercise your personal information rights.
         </div>
-        <p>Where required by applicable law, we will use contractual, certification, assessment, or other lawful transfer mechanisms and take steps designed to require recipients to provide an appropriate level of data protection.</p>
+        <p>Where required by applicable law, we use contractual or other lawful transfer safeguards requiring recipients to provide an appropriate level of data protection.</p>
     </section>
 
     <section>
         <h2>9. Retention and deletion</h2>
         <ul>
-            <li><strong>On-device data:</strong> retained until you delete it in the app, erase the app’s data, or uninstall the app. Confirm whether you need a backup before uninstalling.</li>
-            <li><strong>iCloud data:</strong> retained until you delete it through Noteday or iCloud, or as otherwise handled under Apple’s retention rules. Merely turning sync off may not delete an existing cloud copy.</li>
-            <li><strong>Shared data:</strong> generally retained until the owner stops sharing or deletes the event. Copies independently made by participants are outside our control.</li>
-            <li><strong>Feedback records:</strong> feedback records in Cloudflare D1, and feedback emails and optional diagnostic attachments in Resend and the support mailbox, are normally retained for no more than 24 months after receipt and may be deleted or de-identified earlier after the issue is resolved. Diagnostic attachments are not stored in D1.</li>
-            <li><strong>Security and service logs:</strong> retained by service providers for the shortest period needed under their service rules. Cloudflare’s current application-level rate-limit window is 60 seconds.</li>
+            <li><strong>On-device and iCloud data:</strong> retained until you delete it in the app or system settings, stop sharing, erase app data, uninstall Noteday, or as handled under Apple’s retention rules.</li>
+            <li><strong>Feedback records and optional attachments:</strong> typically retained for no more than 24 months after receipt and may be deleted or de-identified earlier once resolved.</li>
+            <li><strong>Security and network logs:</strong> temporarily processed and retained by service infrastructure for the shortest period needed for security and abuse prevention.</li>
         </ul>
-        <p>Records may be retained longer when reasonably necessary for a legal obligation, dispute, security investigation, or abuse prevention. They will be deleted or de-identified when that reason ends. After a deletion request is completed, backup copies may remain until the service provider’s normal rotation cycle finishes but will not be used for another purpose.</p>
+        <p>Records may be retained longer where required for legal obligations, disputes, security investigations, or abuse prevention, and will be deleted or de-identified once that reason ends. After a deletion request is completed, copies in routine backups clear during normal rotation cycles without being used for other purposes.</p>
     </section>
 
     <section>
         <h2>10. Your choices and rights</h2>
-        <p>Depending on the law where you live, you may have rights to access, receive a copy of, correct, delete, or restrict processing of personal information; withdraw consent; object to processing; request portability; and complain to a supervisory authority.</p>
+        <p>Depending on applicable law, you may have rights to access, copy, correct, delete, or restrict processing of your personal information; withdraw consent; object to processing; request portability; and complain to a supervisory authority.</p>
         <ul>
-            <li>You can edit or delete events in Noteday, revoke Calendar, Contacts, Photos, or Notification permissions in system Settings, and turn off iCloud sync in Noteday settings.</li>
-            <li>You can deselect the diagnostic log option before submitting. After submitting a log, you may request deletion of the related feedback and attachment.</li>
-            <li>To request access to or deletion of feedback, email <a href="mailto:support@sixiluo.com">support@sixiluo.com</a> and provide the feedback ID and approximate submission time where possible. We may verify information related to the request to prevent unauthorized deletion.</li>
+            <li>You can edit or delete events, turn off iCloud sync in Noteday, and revoke Calendar, Contacts, Photos, Location, or Notification permissions in system Settings at any time.</li>
+            <li>You can email <a href="mailto:support@sixiluo.com">support@sixiluo.com</a> to request access to or deletion of submitted feedback and attachments (please include the approximate submission time, reference number if available, or identifying details to help verify your request and prevent unauthorized deletion).</li>
         </ul>
-        <p>Noteday has no separate account, and we will not request an account password or complete payment information to verify a privacy request. We may be unable to directly identify or delete information that exists only on your device, in your private iCloud database, or on another participant’s device; when that happens, we will explain the available device or Apple controls.</p>
+        <p>Noteday has no separate account, and we will never ask for an account password or full payment details to verify a request. For data stored only on your device, in your private iCloud, or on another participant’s device, we cannot directly access or delete it, but will explain the available device or Apple controls.</p>
     </section>
 
     <section>
         <h2>11. Security</h2>
-        <p>We use measures proportionate to the risk, including HTTPS transmission, system data protection, server-side field and size validation, access controls, and excluding diagnostic attachments from the feedback database. No Internet transmission or storage system can be guaranteed to be completely secure. Do not intentionally include passwords, full payment card numbers, government identifiers, health information, or other unnecessary sensitive information in feedback or diagnostic logs.</p>
+        <p>We apply technical and organizational measures proportionate to the risk, including encrypted transmission (HTTPS), system-level data protection, access controls, and data minimization. No internet transmission or electronic storage is completely secure; please do not intentionally include passwords, complete payment card numbers, government ID numbers, medical information, or other unnecessary sensitive details in feedback messages.</p>
     </section>
 
     <section>
         <h2>12. Children</h2>
-        <p>Noteday is not directed to children for marketing purposes and does not knowingly ask children to provide personal information. In mainland China, users under 14 should use Noteday with a parent or guardian and must obtain guardian consent before submitting feedback or using another processing activity that requires consent. Elsewhere, the locally applicable age threshold applies. A guardian who believes a child submitted information without appropriate consent may contact us to request deletion.</p>
+        <p>Noteday is not directed to children for marketing purposes and does not knowingly collect personal information from children. In mainland China, users under 14 should use Noteday under parent or guardian guidance and obtain guardian consent before submitting feedback; elsewhere, the locally applicable age threshold applies. Guardians who believe a child submitted personal information without appropriate consent may contact us to request deletion.</p>
     </section>
 
     <section>
-        <h2>13. Changes to this Policy</h2>
-        <p>We may update this Policy when features, service providers, or legal requirements change, and we will update the date at the top of the page. For a material change to processing purposes, information categories, recipients, or user rights, we will provide a prominent in-app or other appropriate notice and obtain renewed consent where required by law.</p>
-    </section>
-
-    <section>
-        <h2>14. Contact us</h2>
-        <p>For questions about this Policy or to exercise privacy rights, contact <a href="mailto:support@sixiluo.com">support@sixiluo.com</a>.</p>
+        <h2>13. Changes and contact</h2>
+        <p>We may update this Policy as features, service arrangements, or legal requirements change, updating the date at the top of this page. For material changes, we will provide prominent notice in the app or by other appropriate means and obtain renewed consent where required by law.</p>
+        <p>For questions about this Policy or to exercise your privacy rights, contact <a href="mailto:support@sixiluo.com">support@sixiluo.com</a>.</p>
     </section>
 
     <footer>
