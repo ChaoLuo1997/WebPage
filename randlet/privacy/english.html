@@ -16,7 +16,7 @@
         <h1>Randlet Privacy Policy</h1>
         <p class="meta">Effective and last updated: December 23, 2026</p>
         <p class="language"><a href="./simplifiedchinese">简体中文</a></p>
-        <p class="summary">This Policy explains how Randlet handles your information. In short: Randlet needs no account and includes no ads, trackers, or third-party analytics SDKs. Your presets, history, and settings stay on your device and, when iCloud sync is on, sync between your devices through your own iCloud. Feedback reaches us only when you choose to send it.</p>
+        <p class="summary">This Policy explains how Randlet handles your information. In short: Randlet needs no account and includes no ads, trackers, or third-party analytics SDKs. Your presets, history, and settings stay on your device and, when iCloud sync is on, sync between your devices through your own iCloud. Invite content is shared with the other person through iCloud only when you choose to send or join an invite. Feedback reaches us only when you choose to send it.</p>
     </header>
 
     <section>
@@ -45,9 +45,20 @@
     </section>
 
     <section>
-        <h2>3. iCloud sync</h2>
+        <h2>3. iCloud sync and invites</h2>
+
+        <h3>3.1 iCloud sync</h3>
         <p>iCloud sync is a Randlet Pro feature: it stays off without Randlet Pro and is on by default once you unlock it. You can turn off “Sync Presets &amp; History” and “Sync Preferences” separately in Settings → iCloud Sync. When on, your custom presets and history are stored in your own private iCloud database through Apple CloudKit, and your preferences sync through iCloud key-value storage, solely to keep your devices signed in to the same Apple Account in step. We cannot access the data in your iCloud.</p>
         <p>Turning sync off stops future syncing but does not delete data already in iCloud; you can manage or delete it in your device’s iCloud settings. iCloud is provided by Apple and subject to the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a> and applicable terms.</p>
+
+        <h3>3.2 Invites</h3>
+        <p>Invites do not require Randlet Pro and are not affected by the iCloud sync switches above. They are used only when you choose to send or join one. An invite is stored in the sender’s own iCloud and shared through Apple CloudKit only with the one person the sender invites:</p>
+        <ul>
+            <li><strong>When you send an invite:</strong> it shares the tool you chose, the preset’s name and icon, its options and weights, the number of draws, your message, the time it was created, the settings you chose for that invite (such as whether options are shown and whether you picked a result), and your name as provided by iCloud, if available. Turning off Show Options only changes what the other person sees in the app; the options are still part of the invite data.</li>
+            <li><strong>When you join someone’s invite:</strong> your results and when you drew them, when you opened the invite, your name as provided by iCloud, if available, and an iCloud user identifier used to confirm that the same person is drawing are written to that invite and available to the sender.</li>
+        </ul>
+        <p>This content is never sent to our servers, and we cannot see it. You choose who receives the invite link through the system share sheet. If you allow notifications, you are notified when the other person draws, with their name, if available, and the result.</p>
+        <p>Until the other person draws, you can withdraw an invite in Invites, which stops sharing it, and then delete its record. Anything they have already seen or that is already stored on their device cannot be taken back.</p>
     </section>
 
     <section>
@@ -65,7 +76,7 @@
         <h2>6. Third-party platforms and service providers</h2>
         <p>We do not sell or rent your personal information, do not use it for advertising, and do not integrate advertising trackers or analytics SDKs. Only as needed to provide specific features, the following may process related data:</p>
         <ul>
-            <li><strong>Apple and its regional affiliates:</strong> provide iCloud sync, App Store distribution, ratings, and related platform services.</li>
+            <li><strong>Apple and its regional affiliates:</strong> provide iCloud sync and sharing, push notifications, App Store distribution, ratings, and related platform services.</li>
             <li><strong>Entrusted cloud and communication providers:</strong> host feedback intake, protect the service, and deliver feedback to our support inbox on our behalf, without using it for any other purpose.</li>
         </ul>
     </section>
@@ -82,6 +93,7 @@
         <h2>8. Retention and deletion</h2>
         <ul>
             <li><strong>Data on your device and in iCloud:</strong> kept until you delete it in the app, clear it from iCloud, or uninstall Randlet.</li>
+            <li><strong>Invites:</strong> kept in the sender’s iCloud, and not deleted by uninstalling Randlet. The sender can delete withdrawn invites in the app, or delete Randlet’s data in the device’s iCloud settings.</li>
             <li><strong>Feedback records:</strong> typically kept for no more than 24 months after receipt, and may be deleted or de-identified earlier once resolved.</li>
             <li><strong>Security and network logs:</strong> kept by the service infrastructure only as long as needed for security.</li>
         </ul>
