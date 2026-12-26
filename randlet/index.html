@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+    <title>Randlet – Can’t decide? Leave it to chance</title>
+    <meta name="description" content="Randlet decides with a spin wheel, marquee, scratch cards, gacha, dice, coin flips and random numbers. Write your options, draw once, and invite friends to draw too.">
+    <!-- Once Randlet is on the App Store: set APP_STORE_ID in scripts/site.js and add
+         <meta name="apple-itunes-app" content="app-id=…"> here, on both pages. -->
+    <link rel="canonical" href="https://app.sixiluo.com/randlet/">
+    <link rel="alternate" hreflang="en" href="https://app.sixiluo.com/randlet/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://app.sixiluo.com/randlet/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://app.sixiluo.com/randlet/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://app.sixiluo.com/randlet/">
+    <meta property="og:title" content="Randlet – Can’t decide? Leave it to chance">
+    <meta property="og:description" content="Seven ways to pick, and friends can draw too.">
+    <meta property="og:image" content="https://app.sixiluo.com/randlet/images/og-en.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="./images/favicon.png">
+    <link rel="apple-touch-icon" href="./images/apple-touch-icon.png">
+    <link rel="stylesheet" href="./styles/site.css">
+    <script>
+        // First visit from a Chinese-language browser: go to the Chinese page.
+        (function () {
+            try {
+                var saved = localStorage.getItem("randlet-lang");
+                var lang = (navigator.languages && navigator.languages[0]) || navigator.language || "";
+                if (!saved && /^zh/i.test(lang)) location.replace("./zh/");
+            } catch (e) {}
+        })();
+    </script>
+</head>
+
+<body data-store="https://apps.apple.com/app/id">
+    <header class="nav">
+        <div class="container nav-inner">
+            <a class="brand" href="./"><picture><source media="(prefers-color-scheme: dark)" srcset="./images/icon-dark.png"><img src="./images/icon.png" width="36" height="36" alt=""></picture>Randlet</a>
+            <nav class="nav-links">
+                <a class="hide-sm" href="#tools">Tools</a>
+                <a class="hide-sm" href="#invites">Invites</a>
+                <a class="hide-sm" href="#pro">Pro</a>
+                <a href="./zh/" data-lang="zh" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+                <a class="get" data-store-link hidden target="_blank" rel="noopener">Download</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <h1>Can’t decide?<br>Leave it to chance.</h1>
+                    <p class="lead">What to eat, where to go, who goes first. Put the options in Randlet, give it a spin, and you have an answer.</p>
+                    <div class="get-app">
+                        <p class="soon" data-soon>Coming soon to the App Store</p>
+                        <a class="badge" data-store-link hidden target="_blank" rel="noopener"><img src="./images/badge-en.svg" alt="Download on the App Store" height="54"></a>
+                        <p class="req">For iPhone and iPad. Requires iOS 26 or later.</p>
+                    </div>
+                </div>
+                <div class="spinner" data-again="Again" data-running="Spinning…">
+                    <svg class="wheel" viewBox="-226 -238 452 476" role="img" aria-label="A wheel you can spin, with 8 options">
+                        <circle class="lip" cy="10" r="218"/>
+                        <circle class="rim" r="218"/>
+                        <g class="rotor">
+                            <g class="slice" data-color="#FF6B57"><path d="M0 0L-76.54 -184.78A200 200 0 0 1 76.54 -184.78Z" fill="#FF8F7F"/><text transform="rotate(-90)" x="126" text-anchor="middle" dominant-baseline="central">Burger</text><path class="dim" d="M0 0L-76.54 -184.78A200 200 0 0 1 76.54 -184.78Z"/></g>
+                            <g class="slice" data-color="#FFB02E"><path d="M0 0L76.54 -184.78A200 200 0 0 1 184.78 -76.54Z" fill="#FFC360"/><text transform="rotate(-45)" x="126" text-anchor="middle" dominant-baseline="central">Pizza</text><path class="dim" d="M0 0L76.54 -184.78A200 200 0 0 1 184.78 -76.54Z"/></g>
+                            <g class="slice" data-color="#25C281"><path d="M0 0L184.78 -76.54A200 200 0 0 1 184.78 76.54Z" fill="#59D19F"/><text transform="rotate(0)" x="126" text-anchor="middle" dominant-baseline="central">Tacos</text><path class="dim" d="M0 0L184.78 -76.54A200 200 0 0 1 184.78 76.54Z"/></g>
+                            <g class="slice" data-color="#26A6F5"><path d="M0 0L184.78 76.54A200 200 0 0 1 76.54 184.78Z" fill="#5ABBF7"/><text transform="rotate(45)" x="126" text-anchor="middle" dominant-baseline="central">Curry</text><path class="dim" d="M0 0L184.78 76.54A200 200 0 0 1 76.54 184.78Z"/></g>
+                            <g class="slice" data-color="#A1FA68"><path d="M0 0L76.54 184.78A200 200 0 0 1 -76.54 184.78Z" fill="#B8FB8C"/><text transform="rotate(90)" x="126" text-anchor="middle" dominant-baseline="central">Sushi</text><path class="dim" d="M0 0L76.54 184.78A200 200 0 0 1 -76.54 184.78Z"/></g>
+                            <g class="slice" data-color="#8A7CFD"><path d="M0 0L-76.54 184.78A200 200 0 0 1 -184.78 76.54Z" fill="#A69BFD"/><text transform="rotate(135)" x="126" text-anchor="middle" dominant-baseline="central">Pasta</text><path class="dim" d="M0 0L-76.54 184.78A200 200 0 0 1 -184.78 76.54Z"/></g>
+                            <g class="slice" data-color="#10EDAE"><path d="M0 0L-184.78 76.54A200 200 0 0 1 -184.78 -76.54Z" fill="#49F1C1"/><text transform="rotate(180)" x="126" text-anchor="middle" dominant-baseline="central">Sandwich</text><path class="dim" d="M0 0L-184.78 76.54A200 200 0 0 1 -184.78 -76.54Z"/></g>
+                            <g class="slice" data-color="#FBBAFE"><path d="M0 0L-184.78 -76.54A200 200 0 0 1 -76.54 -184.78Z" fill="#FCCBFE"/><text transform="rotate(225)" x="126" text-anchor="middle" dominant-baseline="central">Salad</text><path class="dim" d="M0 0L-184.78 -76.54A200 200 0 0 1 -76.54 -184.78Z"/></g>
+                        </g>
+                        <circle class="hub-lip" cy="5" r="44"/>
+                        <circle class="hub" r="44"/>
+                        <circle fill="#C43D26" cy="3" r="14"/>
+                        <circle fill="#F2553A" r="14"/>
+                        <path class="pin" d="M0-184C-5-196-19-205-19-218a19 19 0 0 1 38 0C19-205 5-196 0-184Z"/>
+                        <circle fill="#FFF3EC" cy="-218" r="7"/>
+                    </svg>
+                    <p class="result" aria-live="polite"><span>What’s for dinner?</span></p>
+                    <button class="key" type="button">Start</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="tools">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Seven tools, all free</h2>
+                    <p>Tap a card to draw right now.</p>
+                </div>
+                <div class="tools">
+                    <button class="tool wheel" type="button" data-tool="wheel" data-options="Burger|Pizza|Tacos|Curry|Sushi|Thai Food|Pasta|Salad">
+                        <img src="./images/tools/wheel.webp" width="360" height="360" alt="">
+                        <span class="tool-name">Spin Wheel</span>
+                        <span class="slip" aria-live="polite">What to Eat · 12</span>
+                    </button>
+                    <button class="tool marquee" type="button" data-tool="marquee" data-options="Latte|Cappuccino|Americano|Flat White|Mocha|Espresso|Cold Brew|Chai Latte">
+                        <img src="./images/tools/marquee.webp" width="204" height="204" alt="">
+                        <span class="tool-name">Marquee</span>
+                        <span class="slip" aria-live="polite">Coffee Order · 12</span>
+                    </button>
+                    <button class="tool scratch" type="button" data-tool="scratch" data-options="Action|Comedy|Sci-Fi|Thriller|Horror|Romance|Animation|A Classic">
+                        <img src="./images/tools/scratch.webp" width="204" height="204" alt="">
+                        <span class="tool-name">Scratch Card</span>
+                        <span class="slip" aria-live="polite">What to Watch · 12</span>
+                    </button>
+                    <button class="tool gacha" type="button" data-tool="gacha" data-options="See a Movie|Beach|Hiking|Museum|Picnic|Brunch|Bowling|Road Trip">
+                        <img src="./images/tools/gacha.webp" width="204" height="204" alt="">
+                        <span class="tool-name">Gacha</span>
+                        <span class="slip" aria-live="polite">Where to Go · 18</span>
+                    </button>
+                    <button class="tool dice" type="button" data-tool="dice">
+                        <img src="./images/tools/dice.webp" width="204" height="204" alt="">
+                        <span class="tool-name">Dice Roller</span>
+                        <span class="slip" aria-live="polite">2 dice</span>
+                    </button>
+                    <button class="tool coin" type="button" data-tool="coin" data-options="Heads|Tails">
+                        <img src="./images/tools/coin.webp" width="204" height="204" alt="">
+                        <span class="tool-name">Coin Flip</span>
+                        <span class="slip" aria-live="polite">50/50</span>
+                    </button>
+                    <button class="tool number" type="button" data-tool="number">
+                        <img src="./images/tools/number.webp" width="204" height="204" alt="">
+                        <span class="tool-name">Numbers</span>
+                        <span class="slip" aria-live="polite">1 – 100</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <h2>One template, four ways to draw</h2>
+                    <p>Write your options once and use them on the wheel, marquee, scratch card and gacha. Common themes are ready to go, or write your own and give each option its own weight.</p>
+                </div>
+            </div>
+            <div class="shots" tabindex="0" role="group" aria-label="One template, four ways to draw">
+                    <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="./images/en/wheel-dark-400.webp 400w, ./images/en/wheel-dark.webp 720w" sizes="(max-width: 800px) 230px, 262px"><img src="./images/en/wheel.webp" srcset="./images/en/wheel-400.webp 400w, ./images/en/wheel.webp 720w" sizes="(max-width: 800px) 230px, 262px" width="720" height="1565" alt="The wheel stopped on Sushi" loading="lazy"></picture></div><figcaption>Spin Wheel</figcaption></figure>
+                    <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="./images/en/marquee-dark-400.webp 400w, ./images/en/marquee-dark.webp 720w" sizes="(max-width: 800px) 230px, 262px"><img src="./images/en/marquee.webp" srcset="./images/en/marquee-400.webp 400w, ./images/en/marquee.webp 720w" sizes="(max-width: 800px) 230px, 262px" width="720" height="1565" alt="The marquee stopped on Tacos" loading="lazy"></picture></div><figcaption>Marquee</figcaption></figure>
+                    <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="./images/en/scratch-dark-400.webp 400w, ./images/en/scratch-dark.webp 720w" sizes="(max-width: 800px) 230px, 262px"><img src="./images/en/scratch.webp" srcset="./images/en/scratch-400.webp 400w, ./images/en/scratch.webp 720w" sizes="(max-width: 800px) 230px, 262px" width="720" height="1565" alt="A scratch card revealing Pizza" loading="lazy"></picture></div><figcaption>Scratch Card</figcaption></figure>
+                    <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="./images/en/gacha-dark-400.webp 400w, ./images/en/gacha-dark.webp 720w" sizes="(max-width: 800px) 230px, 262px"><img src="./images/en/gacha.webp" srcset="./images/en/gacha-400.webp 400w, ./images/en/gacha.webp 720w" sizes="(max-width: 800px) 230px, 262px" width="720" height="1565" alt="An open capsule with Sandwich inside" loading="lazy"></picture></div><figcaption>Gacha</figcaption></figure>
+            </div>
+        </section>
+
+        <section class="invites" id="invites">
+            <div class="container invites-grid">
+                <div>
+                    <h2>You set the options. They draw.</h2>
+                    <p class="invites-lead">A birthday gift, weekend plans, who does the dishes. Send an invite and put the draw in their hands.</p>
+                    <ol>
+                        <li><h3>You set the options</h3><p>Choose a template and a tool, and add a message if you like.</p></li>
+                        <li><h3>They draw</h3><p>Send the link to one person. They open it on their own device and draw. A draw can’t be redone.</p></li>
+                        <li><h3>The result comes to you</h3><p>It shows up in Invites. With notifications on, you hear the moment they draw.</p></li>
+                    </ol>
+                    <p class="note">You both need Randlet and iCloud.</p>
+                </div>
+                <div class="letter" aria-hidden="true">
+                    <div class="stripe"></div>
+                    <div class="letter-top">
+                        <p class="from"><b>Your</b> Invitation</p>
+                        <svg class="postmark" viewBox="0 0 120 72" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="84" cy="36" r="33"/><circle cx="84" cy="36" r="27" stroke-width="1"/><path d="M2 26q8-6 16 0t16 0 16 0M2 37q8-6 16 0t16 0 16 0M2 48q8-6 16 0t16 0 16 0"/><text x="84" y="41" text-anchor="middle" fill="currentColor" stroke="none">Randlet</text></svg>
+                    </div>
+                    <img src="./images/tools/wheel.webp" width="112" height="112" alt="" loading="lazy">
+                    <p class="message">Birthday gift — your pick!</p>
+                    <p class="pills"><span>Spin Wheel</span><span>1 draw</span></p>
+                    <div class="stub">
+                        <p>Could Come Up · 6</p>
+                        <ul><li style="--c:#FF6B57">Camera</li><li style="--c:#FFB02E">Earrings</li><li style="--c:#25C281">Handbag</li><li style="--c:#26A6F5">Perfume</li><li style="--c:#A1FA68">Watch</li><li style="--c:#8A7CFD">Scarf</li></ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section flush">
+            <div class="container pair">
+                <article class="panel">
+                    <h2>Every result is saved</h2>
+                    <p>See what came up and which tool you use most, all in History.</p>
+                    <div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="./images/en/history-dark-400.webp 400w, ./images/en/history-dark.webp 720w" sizes="300px"><img src="./images/en/history.webp" srcset="./images/en/history-400.webp 400w, ./images/en/history.webp 720w" sizes="300px" width="720" height="1565" alt="History & Stats with the total and today’s results" loading="lazy"></picture></div>
+                </article>
+                <article class="panel">
+                    <h2>Send the result</h2>
+                    <p>Pick one of four card styles and share it with whoever is waiting.</p>
+                    <div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="./images/en/share-dark-400.webp 400w, ./images/en/share-dark.webp 720w" sizes="300px"><img src="./images/en/share.webp" srcset="./images/en/share-400.webp 400w, ./images/en/share.webp 720w" sizes="300px" width="720" height="1565" alt="Share Result page with a card that says Sushi" loading="lazy"></picture></div>
+                </article>
+            </div>
+            <div class="container facts">
+                    <div><h3>No sign-up</h3><p>Open it and draw. There’s no account to create.</p></div>
+                    <div><h3>No ads or tracking</h3><p>And no third-party analytics.</p></div>
+                    <div><h3>Your data stays yours</h3><p>Templates and history live on your device, and in your own iCloud when you turn on sync.</p></div>
+            </div>
+        </section>
+
+        <section class="section" id="pro">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Start free, unlock more if you need it</h2>
+                    <p>Randlet Pro is a one-time purchase. No subscription.</p>
+                </div>
+                <div class="plans">
+                    <article class="plan">
+                        <h3>Free</h3>
+                        <ul>
+                            <li>All seven tools</li>
+                            <li>All built-in templates</li>
+                            <li>1 custom template</li>
+                            <li>1 open invite at a time</li>
+                            <li>History and stats</li>
+                        </ul>
+                    </article>
+                    <article class="plan pro">
+                        <h3>Randlet Pro</h3>
+                        <p class="price">One-time purchase</p>
+                        <ul>
+                            <li>Unlimited custom templates</li>
+                            <li>Unlimited invites</li>
+                            <li>iCloud sync for templates, history and preferences</li>
+                            <li>Share cards without the watermark</li>
+                            <li>Family Sharing</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section cta">
+            <div class="container">
+                <h2>Next time you can’t decide, spin it</h2>
+                <div class="get-app">
+                        <p class="soon" data-soon>Coming soon to the App Store</p>
+                        <a class="badge" data-store-link hidden target="_blank" rel="noopener"><img src="./images/badge-en.svg" alt="Download on the App Store" height="54"></a>
+                        <p class="req">For iPhone and iPad. Requires iOS 26 or later.</p>
+                    </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span>© 2026 Sixi Luo. All rights reserved.</span>
+            <nav>
+                <a href="mailto:support@sixiluo.com">Contact</a>
+                <a href="./privacy/english">Privacy Policy</a>
+                <a href="./terms-of-service">Terms of Use</a>
+                <a href="./zh/" data-lang="zh" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+            </nav>
+        </div>
+        <p class="container legal">Apple, the Apple logo, iPhone, iPad and iCloud are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
+    </footer>
+
+    <script src="./scripts/site.js"></script>
+</body>
+
+</html>
