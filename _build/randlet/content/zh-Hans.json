@@ -7,7 +7,7 @@
   "navInvites": "邀请",
   "heading": "选不出来？<br>交给它。",
   "lead": "吃什么、去哪玩、谁先来。把选项写进小随机，转一下就有答案。",
-  "requires": "适用于iPhone和iPad，需要iOS 26或更高版本",
+  "requires": "适用于 iPhone 和 iPad，需要 iOS 26 或更高版本",
   "again": "再来一次",
   "spinning": "转动中…",
   "wheelLabel": "可以转动的转盘，共8个选项",
@@ -42,7 +42,7 @@
       "slip": "看什么 · 12项"
     },
     "gacha": {
-      "options": "看场电影|公园散步|看个展览|去K歌|爬山徒步|露营野餐|骑行|泡温泉",
+      "options": "看场电影|公园散步|看个展览|去 K 歌|爬山徒步|露营野餐|骑行|泡温泉",
       "name": "扭蛋机",
       "slip": "去哪玩 · 18项"
     },
@@ -87,7 +87,7 @@
         "text": "结果自动出现在“邀请列表”里。开启通知后，抽完马上提醒你。"
       }
     ],
-    "note": "对方也需要安装小随机，双方都要登录iCloud。"
+    "note": "对方也需要安装小随机，双方都要登录 iCloud。"
   },
   "letter": {
     "from": "<b>你</b>的邀请",
@@ -122,12 +122,12 @@
     },
     {
       "title": "数据是你的",
-      "text": "方案和历史保存在你的设备上，开启同步后存进你自己的iCloud。"
+      "text": "方案和历史保存在你的设备上，开启同步后存进你自己的 iCloud。"
     }
   ],
   "pro": {
     "title": "先免费用，需要更多再解锁",
-    "text": "小随机Pro一次购买，永久使用，不用订阅。",
+    "text": "小随机 Pro 一次购买，永久使用，不用订阅。",
     "free": "免费版",
     "freeItems": [
       "全部七种工具",
@@ -136,12 +136,12 @@
       "同时发出1份邀请",
       "历史与统计"
     ],
-    "name": "小随机Pro",
+    "name": "小随机 Pro",
     "price": "一次购买",
     "items": [
       "不限数量的自定义方案",
       "不限数量的邀请抽签",
-      "iCloud同步方案、历史和偏好设置",
+      "iCloud 同步方案、历史和偏好设置",
       "分享卡片可隐藏水印",
       "支持家人共享"
     ]
@@ -152,11 +152,11 @@
     "contact": "联系我",
     "privacy": "隐私政策",
     "terms": "使用条款",
-    "trademarks": "Apple、Apple标志、iPhone、iPad和iCloud是Apple Inc.在美国及其他国家和地区注册的商标。App Store是Apple Inc.的服务商标。"
+    "trademarks": "Apple、Apple 标志、iPhone、iPad 和 iCloud 是 Apple Inc. 在美国及其他国家和地区注册的商标。App Store 是 Apple Inc. 的服务商标。"
   },
   "getApp": {
-    "soon": "即将登陆App Store",
-    "badge": "在App Store下载",
+    "soon": "即将登陆 App Store",
+    "badge": "在 App Store 下载",
     "download": "下载"
   },
   "language": "语言"
