@@ -5,6 +5,20 @@
     line-height: 1.65;
 }
 
+/* Han characters are drawn differently in each language, so each names its own fonts first. */
+:root:lang(ja) {
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", Meiryo, "Noto Sans JP", sans-serif;
+}
+
+:root:lang(zh-Hant) {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+}
+
+:root:lang(ko) {
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+    word-break: keep-all;
+}
+
 body {
     margin: 0;
     color: #1d1d1f;
@@ -55,6 +69,9 @@ td {
 }
 
 .language {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 16px;
     margin-bottom: 2rem;
 }
 
@@ -72,7 +89,7 @@ th,
 td {
     padding: 12px;
     border: 1px solid #d2d2d7;
-    text-align: left;
+    text-align: start;
     vertical-align: top;
 }
 
@@ -82,7 +99,7 @@ th {
 
 .notice {
     padding: 16px 18px;
-    border-left: 4px solid #ff9f0a;
+    border-inline-start: 4px solid #ff9f0a;
     background: #fff8e8;
 }
 
