@@ -383,10 +383,9 @@ button {
     fill: var(--lip);
 }
 
-.wheel .pin {
-    fill: var(--coral);
-    stroke: var(--surface);
-    stroke-width: 3;
+/* The app's WheelPointerView: the same flap, dot and shadow at this wheel's scale. */
+.wheel .pointer {
+    filter: drop-shadow(0 2.7px 2.7px rgba(0, 0, 0, 0.28));
 }
 
 .rotor {

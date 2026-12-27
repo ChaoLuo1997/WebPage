@@ -31,10 +31,65 @@
         return box[0] % count;
     }
 
+    // A spin as in the app. The wheel follows WheelSpinMotion: a short ramp up, then a cosine coast
+    // to rest. The pointer follows WheelPointerSpring: every sector edge knocks it aside about its
+    // dot, and a spring of 0.18 s response and 0.56 damping brings it back.
+    var SPIN_SECONDS = 4;
+
+    function spin(rotor, pointer, from, to, span, finish) {
+        var ramp = Math.min(0.36, SPIN_SECONDS * 0.12);
+        var coast = SPIN_SECONDS - ramp;
+        var peak = (to - from) / (0.5 * ramp + 0.5 * coast);
+        var stiffness = Math.pow(2 * Math.PI / 0.18, 2);
+        var damping = 4 * Math.PI * 0.56 / 0.18;
+        var STEP = 1 / 480;
+        var start = null, time = 0, angle = from, tilt = 0, velocity = 0;
+
+        function angleAt(time) {
+            if (time >= SPIN_SECONDS) return to;
+            if (time < ramp) return from + 0.5 * peak * (time - ramp * Math.sin(Math.PI * time / ramp) / Math.PI);
+            var coasting = time - ramp;
+            return from + 0.5 * peak * (ramp + coasting + coast * Math.sin(Math.PI * coasting / coast) / Math.PI);
+        }
+
+        // Sector edges lie half a sector away from the middles.
+        function edgesPassed(angle) {
+            return Math.floor(angle / span + 0.5);
+        }
+
+        function frame(now) {
+            if (start === null) start = now;
+            var elapsed = (now - start) / 1000;
+            // A page coming back from the background skips what it missed.
+            if (elapsed - time > 0.5) {
+                time = elapsed;
+                angle = angleAt(time);
+                tilt = velocity = 0;
+            }
+            for (; time + STEP <= elapsed; time += STEP) {
+                var next = angleAt(time + STEP);
+                if (edgesPassed(next) > edgesPassed(angle)) {
+                    var speed = (next - angle) / STEP * Math.PI / 180;
+                    velocity = -(250 + 1000 * Math.sqrt(Math.min(speed / 26, 1)));
+                }
+                angle = next;
+                velocity += (-stiffness * tilt - damping * velocity) * STEP;
+                tilt += velocity * STEP;
+            }
+            if (Math.abs(tilt) < 0.05 && Math.abs(velocity) < 1) tilt = velocity = 0;
+            rotor.style.transform = "rotate(" + angleAt(elapsed) + "deg)";
+            pointer.setAttribute("transform", "rotate(" + tilt.toFixed(3) + ")");
+            if (elapsed < SPIN_SECONDS || tilt || velocity) requestAnimationFrame(frame);
+            else finish();
+        }
+        requestAnimationFrame(frame);
+    }
+
     // The wheel
     (function () {
         var spinner = document.querySelector(".spinner");
         var rotor = spinner.querySelector(".rotor");
+        var pointer = spinner.querySelector(".pointer");
         var slices = rotor.querySelectorAll(".slice");
         var result = spinner.querySelector(".result");
         var button = spinner.querySelector(".key");
@@ -47,7 +102,8 @@
             var offset = (pick(1000) / 1000 - 0.5) * span * 0.8;
             var target = -index * span + offset;
             var turn = (((target - angle) % 360) + 360) % 360;
-            angle += turn + (calm.matches ? 0 : 360 * 5);
+            var start = angle;
+            angle += turn + (calm.matches ? 0 : 360 * Math.round(SPIN_SECONDS));
 
             rotor.classList.remove("decided");
             result.classList.remove("decided");
@@ -66,7 +122,7 @@
                 button.textContent = spinner.dataset.again;
             }
 
-            if (calm.matches || !rotor.animate) {
+            if (calm.matches) {
                 rotor.style.transform = "rotate(" + angle + "deg)";
                 finish();
                 return;
@@ -74,13 +130,7 @@
             result.firstElementChild.textContent = "\u00a0";
             button.disabled = true;
             button.textContent = spinner.dataset.running;
-            var from = rotor.style.transform || "rotate(0deg)";
-            var to = "rotate(" + angle + "deg)";
-            rotor.style.transform = to;
-            rotor.animate([{ transform: from }, { transform: to }], {
-                duration: 4200,
-                easing: "cubic-bezier(0.2, 0.7, 0.1, 1)"
-            }).onfinish = finish;
+            spin(rotor, pointer, start, angle, span, finish);
         });
     })();
 
