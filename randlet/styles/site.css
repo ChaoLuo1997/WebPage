@@ -921,10 +921,6 @@ figcaption {
     color: var(--text);
 }
 
-.footer .language-links {
-    margin-top: 24px;
-}
-
 .legal {
     margin-top: 20px;
     font-size: 13px;

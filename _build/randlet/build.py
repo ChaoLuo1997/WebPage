@@ -108,9 +108,6 @@ def build(language, template):
             f'                    <div>\n{"".join(link(other, root, " " * 24) for other in others)}'
             f'                    </div>\n'
             f'                </details>\n'),
-        "languageLinks": (
-            f'        <nav class="container language-links" aria-label="{escape(copy["language"])}">\n'
-            f'{"".join(link(other, root, " " * 12) for other in others)}        </nav>\n'),
         "download": f'                <a class="get" href="{store}" target="_blank" rel="noopener">{download}</a>\n'
                     if RELEASED else "",
         "getApp": (f'                        <a class="badge" href="{store}" target="_blank" rel="noopener">'
