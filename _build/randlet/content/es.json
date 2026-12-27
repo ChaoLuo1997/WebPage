@@ -1,0 +1,163 @@
+{
+  "title": "Randlet – ¿No te decides? Déjalo al azar",
+  "description": "Randlet decide con ruleta, tablero de luces, rasca y gana, gacha, dados, moneda y números al azar. Escribe tus opciones, saca una vez e invita a tus amigos a sacar también.",
+  "ogDescription": "Siete formas de elegir, y tus amigos también pueden sacar.",
+  "app": "Randlet",
+  "navTools": "Herramientas",
+  "navInvites": "Invitaciones",
+  "heading": "¿No te decides?<br>Déjalo al azar.",
+  "lead": "Qué comer, adónde ir, quién empieza. Pon las opciones en Randlet, hazla girar y ya tienes respuesta.",
+  "requires": "Para iPhone y iPad. Requiere iOS 26 o posterior.",
+  "again": "Repetir",
+  "spinning": "Girando…",
+  "wheelLabel": "Una ruleta que puedes girar, con 8 opciones",
+  "wheel": [
+    "Tacos",
+    "Pizza",
+    "Pasta",
+    "Paella",
+    "Empanadas",
+    "Sushi",
+    "Ensalada",
+    "Hamburguesa"
+  ],
+  "question": "¿Qué comemos hoy?",
+  "start": "Empezar",
+  "toolsTitle": "Siete herramientas, todas gratis",
+  "toolsText": "Toca una tarjeta y saca ahora mismo.",
+  "tools": {
+    "wheel": {
+      "options": "Tacos|Pizza|Pasta|Paella|Empanadas|Sushi|Ensalada|Hamburguesa",
+      "name": "Ruleta",
+      "slip": "Qué comer · 12"
+    },
+    "marquee": {
+      "options": "Flan|Arroz con leche|Tres leches|Churros|Helado|Cheesecake|Brownie|Natillas",
+      "name": "Tablero",
+      "slip": "Qué postre · 12"
+    },
+    "scratch": {
+      "options": "Acción|Comedia|Ciencia ficción|Misterio|Terror|Romance|Animación|Documental",
+      "name": "Rasca y gana",
+      "slip": "Qué ver · 12"
+    },
+    "gacha": {
+      "options": "Cine|Playa|Museo|Paseo por el parque|Senderismo|Pícnic|Cenar fuera|Tomar un café",
+      "name": "Gacha",
+      "slip": "Adónde ir · 18"
+    },
+    "dice": {
+      "name": "Dados",
+      "slip": "2 dados"
+    },
+    "coin": {
+      "options": "Cara|Cruz",
+      "name": "Moneda",
+      "slip": "50/50"
+    },
+    "number": {
+      "name": "Números",
+      "slip": "1 – 100"
+    }
+  },
+  "templatesTitle": "Una plantilla, cuatro formas de sacar",
+  "templatesText": "Escribe tus opciones una vez y úsalas en la ruleta, el tablero, el rasca y gana y el gacha. Los temas habituales ya están listos, o crea los tuyos y dale a cada opción su propio peso.",
+  "alts": {
+    "wheel": "La ruleta detenida en «Hamburguesa»",
+    "marquee": "El tablero detenido en «Pizza»",
+    "scratch": "Un rasca y gana que muestra «Pasta»",
+    "gacha": "Una cápsula abierta con «Ensalada» dentro",
+    "history": "Historial y datos con el total y los resultados de hoy",
+    "share": "La página de compartir con una tarjeta que dice «Pizza»"
+  },
+  "invites": {
+    "title": "Tú pones las opciones.<br>Saca la otra persona.",
+    "lead": "Un regalo de cumpleaños, los planes del fin de semana, quién friega los platos. Envía una invitación y deja la decisión en sus manos.",
+    "steps": [
+      {
+        "title": "Tú pones las opciones",
+        "text": "Elige una plantilla y una herramienta, y añade un mensaje si quieres."
+      },
+      {
+        "title": "La otra persona saca una",
+        "text": "Envía el enlace a una persona. Lo abre en su dispositivo y saca una opción. No se puede repetir."
+      },
+      {
+        "title": "El resultado te llega a ti",
+        "text": "Aparece en Invitaciones. Con las notificaciones activadas, te enteras al momento."
+      }
+    ],
+    "note": "Los dos necesitan Randlet y haber iniciado sesión en iCloud."
+  },
+  "letter": {
+    "from": "<b>Tu</b> invitación",
+    "message": "Tu regalo, ¡elige tú!",
+    "draws": "1 tirada",
+    "mayDraw": "Puede salir · 6",
+    "options": [
+      "Cámara",
+      "Pendientes",
+      "Bolso",
+      "Perfume",
+      "Reloj",
+      "Bufanda"
+    ]
+  },
+  "history": {
+    "title": "Cada resultado se guarda",
+    "text": "Qué ha salido y qué herramienta usas más: todo está en Historial."
+  },
+  "share": {
+    "title": "Envía el resultado",
+    "text": "Elige uno de los cuatro estilos de tarjeta y compártelo con quien esté esperando."
+  },
+  "facts": [
+    {
+      "title": "Sin registro",
+      "text": "Abre y saca. No hay que crear ninguna cuenta."
+    },
+    {
+      "title": "Sin anuncios ni rastreo",
+      "text": "Y sin analíticas de terceros."
+    },
+    {
+      "title": "Tus datos son tuyos",
+      "text": "Las plantillas y el historial están en tu dispositivo, y en tu propio iCloud si activas la sincronización."
+    }
+  ],
+  "pro": {
+    "title": "Empieza gratis y desbloquea más si lo necesitas",
+    "text": "Randlet Pro es una compra única. Sin suscripción.",
+    "free": "Gratis",
+    "freeItems": [
+      "Las siete herramientas",
+      "Todas las plantillas incluidas",
+      "1 plantilla personalizada",
+      "1 invitación abierta a la vez",
+      "Historial y datos"
+    ],
+    "name": "Randlet Pro",
+    "price": "Compra única",
+    "items": [
+      "Plantillas personalizadas ilimitadas",
+      "Invitaciones ilimitadas",
+      "Sincronización con iCloud de plantillas, historial y ajustes",
+      "Tarjetas sin marca de agua",
+      "Compatible con «En familia»"
+    ]
+  },
+  "closing": "La próxima vez que no te decidas, hazla girar",
+  "footer": {
+    "rights": "© 2026 Sixi Luo. Todos los derechos reservados.",
+    "contact": "Contacto",
+    "privacy": "Política de privacidad",
+    "terms": "Condiciones de uso",
+    "trademarks": "Apple, el logotipo de Apple, iPhone, iPad y iCloud son marcas comerciales de Apple Inc., registradas en EE. UU. y en otros países y regiones. App Store es una marca de servicio de Apple Inc."
+  },
+  "getApp": {
+    "soon": "Próximamente en el App Store",
+    "badge": "Consíguelo en el App Store",
+    "download": "Descargar"
+  },
+  "language": "Idioma"
+}

@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="ko">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+    <title>Randlet – 고르기 어렵나요? 운에 맡겨보세요</title>
+    <meta name="description" content="Randlet은 룰렛, 전광판, 스크래치 카드, 캡슐 뽑기, 주사위, 동전 던지기, 숫자 뽑기로 대신 골라 줍니다. 항목을 적고 한 번 뽑으면 끝. 친구를 초대해 뽑게 할 수도 있습니다.">
+    <link rel="canonical" href="https://app.sixiluo.com/randlet/ko/">
+    <link rel="alternate" hreflang="en" href="https://app.sixiluo.com/randlet/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://app.sixiluo.com/randlet/zh/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://app.sixiluo.com/randlet/zh-hant/">
+    <link rel="alternate" hreflang="ja" href="https://app.sixiluo.com/randlet/ja/">
+    <link rel="alternate" hreflang="ko" href="https://app.sixiluo.com/randlet/ko/">
+    <link rel="alternate" hreflang="de" href="https://app.sixiluo.com/randlet/de/">
+    <link rel="alternate" hreflang="fr" href="https://app.sixiluo.com/randlet/fr/">
+    <link rel="alternate" hreflang="es" href="https://app.sixiluo.com/randlet/es/">
+    <link rel="alternate" hreflang="it" href="https://app.sixiluo.com/randlet/it/">
+    <link rel="alternate" hreflang="pt-BR" href="https://app.sixiluo.com/randlet/pt-br/">
+    <link rel="alternate" hreflang="ru" href="https://app.sixiluo.com/randlet/ru/">
+    <link rel="alternate" hreflang="ar" href="https://app.sixiluo.com/randlet/ar/">
+    <link rel="alternate" hreflang="x-default" href="https://app.sixiluo.com/randlet/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://app.sixiluo.com/randlet/ko/">
+    <meta property="og:title" content="Randlet – 고르기 어렵나요? 운에 맡겨보세요">
+    <meta property="og:description" content="고르는 방법은 7가지, 친구도 뽑을 수 있습니다.">
+    <meta property="og:image" content="https://app.sixiluo.com/randlet/images/og-ko.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="../images/favicon.png">
+    <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+    <link rel="stylesheet" href="../styles/site.css">
+</head>
+
+<body>
+    <header class="nav">
+        <div class="container nav-inner">
+            <a class="brand" href="./"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/icon-dark.png"><img src="../images/icon-light.png" width="36" height="36" alt=""></picture>Randlet</a>
+            <nav class="nav-links">
+                <a class="hide-sm" href="#tools">도구</a>
+                <a class="hide-sm" href="#invites">초대</a>
+                <a class="hide-sm" href="#pro">Pro</a>
+                <details class="languages">
+                    <summary aria-label="언어: 한국어">한국어</summary>
+                    <div>
+                        <a href="../" data-lang="en" hreflang="en" lang="en">English</a>
+                        <a href="../zh/" data-lang="zh" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+                        <a href="../zh-hant/" data-lang="zh-hant" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+                        <a href="../ja/" data-lang="ja" hreflang="ja" lang="ja">日本語</a>
+                        <a href="../de/" data-lang="de" hreflang="de" lang="de">Deutsch</a>
+                        <a href="../fr/" data-lang="fr" hreflang="fr" lang="fr">Français</a>
+                        <a href="../es/" data-lang="es" hreflang="es" lang="es">Español</a>
+                        <a href="../it/" data-lang="it" hreflang="it" lang="it">Italiano</a>
+                        <a href="../pt-br/" data-lang="pt-br" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
+                        <a href="../ru/" data-lang="ru" hreflang="ru" lang="ru">Русский</a>
+                        <a href="../ar/" data-lang="ar" hreflang="ar" lang="ar">العربية</a>
+                    </div>
+                </details>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <h1>고르기 어렵나요?<br>운에 맡겨보세요.</h1>
+                    <p class="lead">뭐 먹을지, 어디 갈지, 누가 먼저 할지. Randlet에 항목을 넣고 돌리면 바로 답이 나옵니다.</p>
+                    <div class="get-app">
+                        <p class="soon">App Store 출시 예정</p>
+                        <p class="req">iPhone 및 iPad용. iOS 26 이상 필요.</p>
+                    </div>
+                </div>
+                <div class="spinner" data-again="다시 하기" data-running="돌아가는 중…">
+                    <svg class="wheel" viewBox="-226 -238 452 476" role="img" aria-label="돌릴 수 있는 룰렛, 항목 8개">
+                        <circle class="lip" cy="10" r="218"/>
+                        <circle class="rim" r="218"/>
+                        <g class="rotor">
+                            <g class="slice" data-color="#FF6B57"><path d="M0 0L-76.54 -184.78A200 200 0 0 1 76.54 -184.78Z" fill="#FF8F7F"/><text transform="rotate(-90)" x="126" text-anchor="middle" dominant-baseline="central">김치찌개</text><path class="dim" d="M0 0L-76.54 -184.78A200 200 0 0 1 76.54 -184.78Z"/></g>
+                            <g class="slice" data-color="#FFB02E"><path d="M0 0L76.54 -184.78A200 200 0 0 1 184.78 -76.54Z" fill="#FFC360"/><text transform="rotate(-45)" x="126" text-anchor="middle" dominant-baseline="central">삼겹살</text><path class="dim" d="M0 0L76.54 -184.78A200 200 0 0 1 184.78 -76.54Z"/></g>
+                            <g class="slice" data-color="#25C281"><path d="M0 0L184.78 -76.54A200 200 0 0 1 184.78 76.54Z" fill="#59D19F"/><text transform="rotate(0)" x="126" text-anchor="middle" dominant-baseline="central">비빔밥</text><path class="dim" d="M0 0L184.78 -76.54A200 200 0 0 1 184.78 76.54Z"/></g>
+                            <g class="slice" data-color="#26A6F5"><path d="M0 0L184.78 76.54A200 200 0 0 1 76.54 184.78Z" fill="#5ABBF7"/><text transform="rotate(45)" x="126" text-anchor="middle" dominant-baseline="central">국밥</text><path class="dim" d="M0 0L184.78 76.54A200 200 0 0 1 76.54 184.78Z"/></g>
+                            <g class="slice" data-color="#A1FA68"><path d="M0 0L76.54 184.78A200 200 0 0 1 -76.54 184.78Z" fill="#B8FB8C"/><text transform="rotate(90)" x="126" text-anchor="middle" dominant-baseline="central">냉면</text><path class="dim" d="M0 0L76.54 184.78A200 200 0 0 1 -76.54 184.78Z"/></g>
+                            <g class="slice" data-color="#8A7CFD"><path d="M0 0L-76.54 184.78A200 200 0 0 1 -184.78 76.54Z" fill="#A69BFD"/><text transform="rotate(135)" x="126" text-anchor="middle" dominant-baseline="central">김밥</text><path class="dim" d="M0 0L-76.54 184.78A200 200 0 0 1 -184.78 76.54Z"/></g>
+                            <g class="slice" data-color="#10EDAE"><path d="M0 0L-184.78 76.54A200 200 0 0 1 -184.78 -76.54Z" fill="#49F1C1"/><text transform="rotate(180)" x="126" text-anchor="middle" dominant-baseline="central">짜장면</text><path class="dim" d="M0 0L-184.78 76.54A200 200 0 0 1 -184.78 -76.54Z"/></g>
+                            <g class="slice" data-color="#FBBAFE"><path d="M0 0L-184.78 -76.54A200 200 0 0 1 -76.54 -184.78Z" fill="#FCCBFE"/><text transform="rotate(225)" x="126" text-anchor="middle" dominant-baseline="central">돈가스</text><path class="dim" d="M0 0L-184.78 -76.54A200 200 0 0 1 -76.54 -184.78Z"/></g>
+                        </g>
+                        <circle class="hub-lip" cy="5" r="44"/>
+                        <circle class="hub" r="44"/>
+                        <circle fill="#C43D26" cy="3" r="14"/>
+                        <circle fill="#F2553A" r="14"/>
+                        <path class="pin" d="M0-184C-5-196-19-205-19-218a19 19 0 0 1 38 0C19-205 5-196 0-184Z"/>
+                        <circle fill="#FFF3EC" cy="-218" r="7"/>
+                    </svg>
+                    <p class="result" aria-live="polite"><span>오늘 뭐 먹지?</span></p>
+                    <button class="key" type="button">시작</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="tools">
+            <div class="container">
+                <div class="section-head">
+                    <h2>도구 7가지, 모두 무료</h2>
+                    <p>카드를 탭해 지금 바로 뽑아 보세요.</p>
+                </div>
+                <div class="tools">
+                    <button class="tool wheel" type="button" data-tool="wheel" data-options="김치찌개|삼겹살|비빔밥|국밥|냉면|김밥|짜장면|돈가스">
+                        <img src="../images/tools/wheel.webp" width="360" height="360" alt="">
+                        <span class="tool-name">룰렛</span>
+                        <span class="slip" aria-live="polite">뭐 먹지 · 12개 항목</span>
+                    </button>
+                    <button class="tool marquee" type="button" data-tool="marquee" data-options="아메리카노|카페라떼|바닐라라떼|카푸치노|콜드브루|아인슈페너|녹차라떼|딸기라떼">
+                        <img src="../images/tools/marquee.webp" width="204" height="204" alt="">
+                        <span class="tool-name">전광판</span>
+                        <span class="slip" aria-live="polite">카페 뭐 마시지 · 12개 항목</span>
+                    </button>
+                    <button class="tool scratch" type="button" data-tool="scratch" data-options="액션|코미디|SF|스릴러|공포|로맨스|애니메이션|다큐멘터리">
+                        <img src="../images/tools/scratch.webp" width="204" height="204" alt="">
+                        <span class="tool-name">스크래치 카드</span>
+                        <span class="slip" aria-live="polite">뭐 볼까 · 12개 항목</span>
+                    </button>
+                    <button class="tool gacha" type="button" data-tool="gacha" data-options="영화관|카페 투어|공원 산책|전시회|노래방|방탈출|보드게임|찜질방">
+                        <img src="../images/tools/gacha.webp" width="204" height="204" alt="">
+                        <span class="tool-name">캡슐 뽑기</span>
+                        <span class="slip" aria-live="polite">어디 갈까 · 18개 항목</span>
+                    </button>
+                    <button class="tool dice" type="button" data-tool="dice">
+                        <img src="../images/tools/dice.webp" width="204" height="204" alt="">
+                        <span class="tool-name">주사위</span>
+                        <span class="slip" aria-live="polite">주사위 2개</span>
+                    </button>
+                    <button class="tool coin" type="button" data-tool="coin" data-options="앞면|뒷면">
+                        <img src="../images/tools/coin.webp" width="204" height="204" alt="">
+                        <span class="tool-name">동전 던지기</span>
+                        <span class="slip" aria-live="polite">50/50</span>
+                    </button>
+                    <button class="tool number" type="button" data-tool="number">
+                        <img src="../images/tools/number.webp" width="204" height="204" alt="">
+                        <span class="tool-name">숫자 뽑기</span>
+                        <span class="slip" aria-live="polite">1 – 100</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <h2>템플릿 하나로 네 가지 뽑기</h2>
+                    <p>항목은 한 번만 적으면 됩니다. 룰렛, 전광판, 스크래치 카드, 캡슐 뽑기에서 그대로 쓸 수 있습니다. 자주 쓰는 주제는 준비되어 있고, 직접 만들어 항목마다 가중치를 정할 수도 있습니다.</p>
+                </div>
+            </div>
+            <div class="shots" tabindex="0" role="group" aria-label="템플릿 하나로 네 가지 뽑기">
+                    <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/ko/wheel-dark-400.webp 400w, ../images/ko/wheel-dark.webp 720w" sizes="(max-width: 800px) 230px, 262px"><img src="../images/ko/wheel.webp" srcset="../images/ko/wheel-400.webp 400w, ../images/ko/wheel.webp 720w" sizes="(max-width: 800px) 230px, 262px" width="720" height="1565" alt="‘김치찌개’에 멈춘 룰렛" loading="lazy"></picture></div><figcaption>룰렛</figcaption></figure>
+                    <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/ko/marquee-dark-400.webp 400w, ../images/ko/marquee-dark.webp 720w" sizes="(max-width: 800px) 230px, 262px"><img src="../images/ko/marquee.webp" srcset="../images/ko/marquee-400.webp 400w, ../images/ko/marquee.webp 720w" sizes="(max-width: 800px) 230px, 262px" width="720" height="1565" alt="‘김밥’에 멈춘 전광판" loading="lazy"></picture></div><figcaption>전광판</figcaption></figure>
+                    <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/ko/scratch-dark-400.webp 400w, ../images/ko/scratch-dark.webp 720w" sizes="(max-width: 800px) 230px, 262px"><img src="../images/ko/scratch.webp" srcset="../images/ko/scratch-400.webp 400w, ../images/ko/scratch.webp 720w" sizes="(max-width: 800px) 230px, 262px" width="720" height="1565" alt="‘김밥’이(가) 나온 스크래치 카드" loading="lazy"></picture></div><figcaption>스크래치 카드</figcaption></figure>
+                    <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/ko/gacha-dark-400.webp 400w, ../images/ko/gacha-dark.webp 720w" sizes="(max-width: 800px) 230px, 262px"><img src="../images/ko/gacha.webp" srcset="../images/ko/gacha-400.webp 400w, ../images/ko/gacha.webp 720w" sizes="(max-width: 800px) 230px, 262px" width="720" height="1565" alt="열린 캡슐 안의 ‘국밥’" loading="lazy"></picture></div><figcaption>캡슐 뽑기</figcaption></figure>
+            </div>
+        </section>
+
+        <section class="invites" id="invites">
+            <div class="container invites-grid">
+                <div>
+                    <h2>항목은 내가,<br>뽑기는 상대방이</h2>
+                    <p class="invites-lead">생일 선물, 주말 계획, 설거지 당번. 초대를 보내 상대방이 직접 뽑게 해 보세요.</p>
+                    <ol>
+                        <li><h3>항목 정하기</h3><p>템플릿과 도구를 고르고, 원하면 메시지도 남길 수 있습니다.</p></li>
+                        <li><h3>상대방이 뽑기</h3><p>링크를 한 사람에게 보내면 상대방이 자기 기기에서 열어 뽑습니다. 다시 뽑을 수는 없습니다.</p></li>
+                        <li><h3>결과 받기</h3><p>결과는 ‘초대 목록’에 표시됩니다. 알림을 켜면 뽑는 즉시 알 수 있습니다.</p></li>
+                    </ol>
+                    <p class="note">두 사람 모두 Randlet을 설치하고 iCloud에 로그인해야 합니다.</p>
+                </div>
+                <div class="letter" aria-hidden="true">
+                    <div class="stripe"></div>
+                    <div class="letter-top">
+                        <p class="from"><b>나</b>의 초대</p>
+                        <svg class="postmark" viewBox="0 0 120 72" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="84" cy="36" r="33"/><circle cx="84" cy="36" r="27" stroke-width="1"/><path d="M2 26q8-6 16 0t16 0 16 0M2 37q8-6 16 0t16 0 16 0M2 48q8-6 16 0t16 0 16 0"/><text x="84" y="41" text-anchor="middle" fill="currentColor" stroke="none">Randlet</text></svg>
+                    </div>
+                    <img src="../images/tools/wheel.webp" width="112" height="112" alt="" loading="lazy">
+                    <p class="message">생일 선물, 네가 뽑아 줘!</p>
+                    <p class="pills"><span>룰렛</span><span>1번 뽑기</span></p>
+                    <div class="stub">
+                        <p>나올 수 있는 것 · 6개</p>
+                        <ul><li style="--c:#FF6B57">카메라</li><li style="--c:#FFB02E">귀걸이</li><li style="--c:#25C281">가방</li><li style="--c:#26A6F5">향수</li><li style="--c:#A1FA68">시계</li><li style="--c:#8A7CFD">목도리</li></ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section flush">
+            <div class="container pair">
+                <article class="panel">
+                    <h2>모든 결과가 기록으로</h2>
+                    <p>무엇이 나왔는지, 어떤 도구를 가장 많이 썼는지 기록에서 볼 수 있습니다.</p>
+                    <div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/ko/history-dark-400.webp 400w, ../images/ko/history-dark.webp 720w" sizes="300px"><img src="../images/ko/history.webp" srcset="../images/ko/history-400.webp 400w, ../images/ko/history.webp 720w" sizes="300px" width="720" height="1565" alt="누적 횟수와 오늘 결과가 보이는 기록 및 통계" loading="lazy"></picture></div>
+                </article>
+                <article class="panel">
+                    <h2>결과 보내기</h2>
+                    <p>네 가지 카드 스타일 중 하나를 골라 답을 기다리는 사람에게 공유하세요.</p>
+                    <div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/ko/share-dark-400.webp 400w, ../images/ko/share-dark.webp 720w" sizes="300px"><img src="../images/ko/share.webp" srcset="../images/ko/share-400.webp 400w, ../images/ko/share.webp 720w" sizes="300px" width="720" height="1565" alt="카드에 ‘삼겹살’이(가) 적힌 결과 공유 화면" loading="lazy"></picture></div>
+                </article>
+            </div>
+            <div class="container facts">
+                    <div><h3>가입 없음</h3><p>열면 바로 쓸 수 있습니다. 계정을 만들 필요가 없습니다.</p></div>
+                    <div><h3>광고도 추적도 없음</h3><p>타사 분석 도구도 쓰지 않습니다.</p></div>
+                    <div><h3>데이터는 내 것</h3><p>템플릿과 기록은 기기에 저장되고, 동기화를 켜면 내 iCloud에도 저장됩니다.</p></div>
+            </div>
+        </section>
+
+        <section class="section" id="pro">
+            <div class="container">
+                <div class="section-head">
+                    <h2>무료로 시작하고, 더 필요하면 잠금 해제</h2>
+                    <p>Randlet Pro는 한 번만 구입하면 됩니다. 구독이 아닙니다.</p>
+                </div>
+                <div class="plans">
+                    <article class="plan">
+                        <h3>무료</h3>
+                        <ul>
+                            <li>도구 7가지 모두</li>
+                            <li>기본 템플릿 모두</li>
+                            <li>사용자 지정 템플릿 1개</li>
+                            <li>초대는 한 번에 1개</li>
+                            <li>기록 및 통계</li>
+                        </ul>
+                    </article>
+                    <article class="plan pro">
+                        <h3>Randlet Pro</h3>
+                        <p class="price">한 번 구입</p>
+                        <ul>
+                            <li>사용자 지정 템플릿 무제한</li>
+                            <li>무제한 초대</li>
+                            <li>템플릿, 기록, 설정 iCloud 동기화</li>
+                            <li>공유 카드 워터마크 가리기</li>
+                            <li>가족 공유 지원</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section cta">
+            <div class="container">
+                <h2>다음에 고르기 어려우면, 돌려 보세요</h2>
+                <div class="get-app">
+                        <p class="soon">App Store 출시 예정</p>
+                        <p class="req">iPhone 및 iPad용. iOS 26 이상 필요.</p>
+                    </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span>© 2026 Sixi Luo. All rights reserved.</span>
+            <nav>
+                <a href="mailto:support@sixiluo.com">문의하기</a>
+                <a href="../privacy/korean">개인정보 처리방침</a>
+                <a href="../terms-of-service-korean">이용 약관</a>
+            </nav>
+        </div>
+        <nav class="container language-links" aria-label="언어">
+            <a href="../" data-lang="en" hreflang="en" lang="en">English</a>
+            <a href="../zh/" data-lang="zh" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+            <a href="../zh-hant/" data-lang="zh-hant" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+            <a href="../ja/" data-lang="ja" hreflang="ja" lang="ja">日本語</a>
+            <a href="../de/" data-lang="de" hreflang="de" lang="de">Deutsch</a>
+            <a href="../fr/" data-lang="fr" hreflang="fr" lang="fr">Français</a>
+            <a href="../es/" data-lang="es" hreflang="es" lang="es">Español</a>
+            <a href="../it/" data-lang="it" hreflang="it" lang="it">Italiano</a>
+            <a href="../pt-br/" data-lang="pt-br" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
+            <a href="../ru/" data-lang="ru" hreflang="ru" lang="ru">Русский</a>
+            <a href="../ar/" data-lang="ar" hreflang="ar" lang="ar">العربية</a>
+        </nav>
+        <p class="container legal">Apple, Apple 로고, iPhone, iPad 및 iCloud는 미국과 그 밖의 국가 및 지역에서 등록된 Apple Inc.의 상표입니다. App Store는 Apple Inc.의 서비스 마크입니다.</p>
+    </footer>
+
+    <script src="../scripts/site.js"></script>
+</body>
+
+</html>

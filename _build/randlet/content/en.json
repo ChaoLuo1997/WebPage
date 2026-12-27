@@ -1,0 +1,163 @@
+{
+  "title": "Randlet – Can’t decide? Leave it to chance",
+  "description": "Randlet decides with a spin wheel, marquee, scratch cards, gacha, dice, coin flips and random numbers. Write your options, draw once, and invite friends to draw too.",
+  "ogDescription": "Seven ways to pick, and friends can draw too.",
+  "app": "Randlet",
+  "navTools": "Tools",
+  "navInvites": "Invites",
+  "heading": "Can’t decide?<br>Leave it to chance.",
+  "lead": "What to eat, where to go, who goes first. Put the options in Randlet, give it a spin, and you have an answer.",
+  "requires": "For iPhone and iPad. Requires iOS 26 or later.",
+  "again": "Again",
+  "spinning": "Spinning…",
+  "wheelLabel": "A wheel you can spin, with 8 options",
+  "wheel": [
+    "Burger",
+    "Pizza",
+    "Tacos",
+    "Curry",
+    "Sushi",
+    "Pasta",
+    "Sandwich",
+    "Salad"
+  ],
+  "question": "What’s for dinner?",
+  "start": "Start",
+  "toolsTitle": "Seven tools, all free",
+  "toolsText": "Tap a card to draw right now.",
+  "tools": {
+    "wheel": {
+      "options": "Burger|Pizza|Tacos|Curry|Sushi|Thai Food|Pasta|Salad",
+      "name": "Spin Wheel",
+      "slip": "What to Eat · 12"
+    },
+    "marquee": {
+      "options": "Latte|Cappuccino|Americano|Flat White|Mocha|Espresso|Cold Brew|Chai Latte",
+      "name": "Marquee",
+      "slip": "Coffee Order · 12"
+    },
+    "scratch": {
+      "options": "Action|Comedy|Sci-Fi|Thriller|Horror|Romance|Animation|A Classic",
+      "name": "Scratch Card",
+      "slip": "What to Watch · 12"
+    },
+    "gacha": {
+      "options": "See a Movie|Beach|Hiking|Museum|Picnic|Brunch|Bowling|Road Trip",
+      "name": "Gacha",
+      "slip": "Where to Go · 18"
+    },
+    "dice": {
+      "name": "Dice Roller",
+      "slip": "2 dice"
+    },
+    "coin": {
+      "options": "Heads|Tails",
+      "name": "Coin Flip",
+      "slip": "50/50"
+    },
+    "number": {
+      "name": "Numbers",
+      "slip": "1 – 100"
+    }
+  },
+  "templatesTitle": "One template, four ways to draw",
+  "templatesText": "Write your options once and use them on the wheel, marquee, scratch card and gacha. Common themes are ready to go, or write your own and give each option its own weight.",
+  "alts": {
+    "wheel": "The wheel stopped on Sushi",
+    "marquee": "The marquee stopped on Tacos",
+    "scratch": "A scratch card revealing Pizza",
+    "gacha": "An open capsule with Sandwich inside",
+    "history": "History & Stats with the total and today’s results",
+    "share": "Share Result page with a card that says Sushi"
+  },
+  "invites": {
+    "title": "You set the options. They draw.",
+    "lead": "A birthday gift, weekend plans, who does the dishes. Send an invite and put the draw in their hands.",
+    "steps": [
+      {
+        "title": "You set the options",
+        "text": "Choose a template and a tool, and add a message if you like."
+      },
+      {
+        "title": "They draw",
+        "text": "Send the link to one person. They open it on their own device and draw. A draw can’t be redone."
+      },
+      {
+        "title": "The result comes to you",
+        "text": "It shows up in Invites. With notifications on, you hear the moment they draw."
+      }
+    ],
+    "note": "You both need Randlet and iCloud."
+  },
+  "letter": {
+    "from": "<b>Your</b> Invitation",
+    "message": "Birthday gift — your pick!",
+    "draws": "1 draw",
+    "mayDraw": "Could Come Up · 6",
+    "options": [
+      "Camera",
+      "Earrings",
+      "Handbag",
+      "Perfume",
+      "Watch",
+      "Scarf"
+    ]
+  },
+  "history": {
+    "title": "Every result is saved",
+    "text": "See what came up and which tool you use most, all in History."
+  },
+  "share": {
+    "title": "Send the result",
+    "text": "Pick one of four card styles and share it with whoever is waiting."
+  },
+  "facts": [
+    {
+      "title": "No sign-up",
+      "text": "Open it and draw. There’s no account to create."
+    },
+    {
+      "title": "No ads or tracking",
+      "text": "And no third-party analytics."
+    },
+    {
+      "title": "Your data stays yours",
+      "text": "Templates and history live on your device, and in your own iCloud when you turn on sync."
+    }
+  ],
+  "pro": {
+    "title": "Start free, unlock more if you need it",
+    "text": "Randlet Pro is a one-time purchase. No subscription.",
+    "free": "Free",
+    "freeItems": [
+      "All seven tools",
+      "All built-in templates",
+      "1 custom template",
+      "1 open invite at a time",
+      "History and stats"
+    ],
+    "name": "Randlet Pro",
+    "price": "One-time purchase",
+    "items": [
+      "Unlimited custom templates",
+      "Unlimited invites",
+      "iCloud sync for templates, history and preferences",
+      "Share cards without the watermark",
+      "Family Sharing"
+    ]
+  },
+  "closing": "Next time you can’t decide, spin it",
+  "footer": {
+    "rights": "© 2026 Sixi Luo. All rights reserved.",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "trademarks": "Apple, the Apple logo, iPhone, iPad and iCloud are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc."
+  },
+  "getApp": {
+    "soon": "Coming soon to the App Store",
+    "badge": "Download on the App Store",
+    "download": "Download"
+  },
+  "language": "Language"
+}

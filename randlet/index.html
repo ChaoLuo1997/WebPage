@@ -9,11 +9,19 @@
     <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
     <title>Randlet – Can’t decide? Leave it to chance</title>
     <meta name="description" content="Randlet decides with a spin wheel, marquee, scratch cards, gacha, dice, coin flips and random numbers. Write your options, draw once, and invite friends to draw too.">
-    <!-- Once Randlet is on the App Store: set APP_STORE_ID in scripts/site.js and add
-         <meta name="apple-itunes-app" content="app-id=…"> here, on both pages. -->
     <link rel="canonical" href="https://app.sixiluo.com/randlet/">
     <link rel="alternate" hreflang="en" href="https://app.sixiluo.com/randlet/">
     <link rel="alternate" hreflang="zh-Hans" href="https://app.sixiluo.com/randlet/zh/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://app.sixiluo.com/randlet/zh-hant/">
+    <link rel="alternate" hreflang="ja" href="https://app.sixiluo.com/randlet/ja/">
+    <link rel="alternate" hreflang="ko" href="https://app.sixiluo.com/randlet/ko/">
+    <link rel="alternate" hreflang="de" href="https://app.sixiluo.com/randlet/de/">
+    <link rel="alternate" hreflang="fr" href="https://app.sixiluo.com/randlet/fr/">
+    <link rel="alternate" hreflang="es" href="https://app.sixiluo.com/randlet/es/">
+    <link rel="alternate" hreflang="it" href="https://app.sixiluo.com/randlet/it/">
+    <link rel="alternate" hreflang="pt-BR" href="https://app.sixiluo.com/randlet/pt-br/">
+    <link rel="alternate" hreflang="ru" href="https://app.sixiluo.com/randlet/ru/">
+    <link rel="alternate" hreflang="ar" href="https://app.sixiluo.com/randlet/ar/">
     <link rel="alternate" hreflang="x-default" href="https://app.sixiluo.com/randlet/">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://app.sixiluo.com/randlet/">
@@ -25,18 +33,22 @@
     <link rel="apple-touch-icon" href="./images/apple-touch-icon.png">
     <link rel="stylesheet" href="./styles/site.css">
     <script>
-        // First visit from a Chinese-language browser: go to the Chinese page.
+        // The first visit goes to the page in the browser's language, a later one to the language
+        // picked from the menu.
         (function () {
             try {
-                var saved = localStorage.getItem("randlet-lang");
-                var lang = (navigator.languages && navigator.languages[0]) || navigator.language || "";
-                if (!saved && /^zh/i.test(lang)) location.replace("./zh/");
+                var folders = ["zh", "zh-hant", "ja", "ko", "de", "fr", "es", "it", "pt-br", "ru", "ar"];
+                var lang = ((navigator.languages && navigator.languages[0]) || navigator.language || "").toLowerCase();
+                var folder = localStorage.getItem("randlet-lang");
+                if (!folder && /^zh/.test(lang)) folder = /hant|-(tw|hk|mo)/.test(lang) ? "zh-hant" : "zh";
+                if (!folder) folder = lang.split("-")[0].replace("pt", "pt-br");
+                if (folders.indexOf(folder) >= 0) location.replace("./" + folder + "/" + location.hash);
             } catch (e) {}
         })();
     </script>
 </head>
 
-<body data-store="https://apps.apple.com/app/id">
+<body>
     <header class="nav">
         <div class="container nav-inner">
             <a class="brand" href="./"><picture><source media="(prefers-color-scheme: dark)" srcset="./images/icon-dark.png"><img src="./images/icon-light.png" width="36" height="36" alt=""></picture>Randlet</a>
@@ -44,8 +56,22 @@
                 <a class="hide-sm" href="#tools">Tools</a>
                 <a class="hide-sm" href="#invites">Invites</a>
                 <a class="hide-sm" href="#pro">Pro</a>
-                <a href="./zh/" data-lang="zh" hreflang="zh-Hans" lang="zh-Hans">中文</a>
-                <a class="get" data-store-link hidden target="_blank" rel="noopener">Download</a>
+                <details class="languages">
+                    <summary aria-label="Language: English">English</summary>
+                    <div>
+                        <a href="./zh/" data-lang="zh" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+                        <a href="./zh-hant/" data-lang="zh-hant" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+                        <a href="./ja/" data-lang="ja" hreflang="ja" lang="ja">日本語</a>
+                        <a href="./ko/" data-lang="ko" hreflang="ko" lang="ko">한국어</a>
+                        <a href="./de/" data-lang="de" hreflang="de" lang="de">Deutsch</a>
+                        <a href="./fr/" data-lang="fr" hreflang="fr" lang="fr">Français</a>
+                        <a href="./es/" data-lang="es" hreflang="es" lang="es">Español</a>
+                        <a href="./it/" data-lang="it" hreflang="it" lang="it">Italiano</a>
+                        <a href="./pt-br/" data-lang="pt-br" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
+                        <a href="./ru/" data-lang="ru" hreflang="ru" lang="ru">Русский</a>
+                        <a href="./ar/" data-lang="ar" hreflang="ar" lang="ar">العربية</a>
+                    </div>
+                </details>
             </nav>
         </div>
     </header>
@@ -57,8 +83,7 @@
                     <h1>Can’t decide?<br>Leave it to chance.</h1>
                     <p class="lead">What to eat, where to go, who goes first. Put the options in Randlet, give it a spin, and you have an answer.</p>
                     <div class="get-app">
-                        <p class="soon" data-soon>Coming soon to the App Store</p>
-                        <a class="badge" data-store-link hidden target="_blank" rel="noopener"><img src="./images/badge-en.svg" alt="Download on the App Store" height="54"></a>
+                        <p class="soon">Coming soon to the App Store</p>
                         <p class="req">For iPhone and iPad. Requires iOS 26 or later.</p>
                     </div>
                 </div>
@@ -235,8 +260,7 @@
             <div class="container">
                 <h2>Next time you can’t decide, spin it</h2>
                 <div class="get-app">
-                        <p class="soon" data-soon>Coming soon to the App Store</p>
-                        <a class="badge" data-store-link hidden target="_blank" rel="noopener"><img src="./images/badge-en.svg" alt="Download on the App Store" height="54"></a>
+                        <p class="soon">Coming soon to the App Store</p>
                         <p class="req">For iPhone and iPad. Requires iOS 26 or later.</p>
                     </div>
             </div>
@@ -250,9 +274,21 @@
                 <a href="mailto:support@sixiluo.com">Contact</a>
                 <a href="./privacy/english">Privacy Policy</a>
                 <a href="./terms-of-service">Terms of Use</a>
-                <a href="./zh/" data-lang="zh" hreflang="zh-Hans" lang="zh-Hans">中文</a>
             </nav>
         </div>
+        <nav class="container language-links" aria-label="Language">
+            <a href="./zh/" data-lang="zh" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+            <a href="./zh-hant/" data-lang="zh-hant" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+            <a href="./ja/" data-lang="ja" hreflang="ja" lang="ja">日本語</a>
+            <a href="./ko/" data-lang="ko" hreflang="ko" lang="ko">한국어</a>
+            <a href="./de/" data-lang="de" hreflang="de" lang="de">Deutsch</a>
+            <a href="./fr/" data-lang="fr" hreflang="fr" lang="fr">Français</a>
+            <a href="./es/" data-lang="es" hreflang="es" lang="es">Español</a>
+            <a href="./it/" data-lang="it" hreflang="it" lang="it">Italiano</a>
+            <a href="./pt-br/" data-lang="pt-br" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
+            <a href="./ru/" data-lang="ru" hreflang="ru" lang="ru">Русский</a>
+            <a href="./ar/" data-lang="ar" hreflang="ar" lang="ar">العربية</a>
+        </nav>
         <p class="container legal">Apple, the Apple logo, iPhone, iPad and iCloud are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
     </footer>
 

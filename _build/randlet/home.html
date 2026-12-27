@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="{{lang}}"{{dir}}>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+    <title>{{title}}</title>
+    <meta name="description" content="{{description}}">
+{{head}}    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{url}}">
+    <meta property="og:title" content="{{title}}">
+    <meta property="og:description" content="{{ogDescription}}">
+    <meta property="og:image" content="https://app.sixiluo.com/randlet/images/og-{{images}}.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="{{root}}images/favicon.png">
+    <link rel="apple-touch-icon" href="{{root}}images/apple-touch-icon.png">
+    <link rel="stylesheet" href="{{root}}styles/site.css">
+{{redirect}}</head>
+
+<body>
+    <header class="nav">
+        <div class="container nav-inner">
+            <a class="brand" href="./"><picture><source media="(prefers-color-scheme: dark)" srcset="{{root}}images/icon-dark.png"><img src="{{root}}images/icon-light.png" width="36" height="36" alt=""></picture>{{app}}</a>
+            <nav class="nav-links">
+                <a class="hide-sm" href="#tools">{{navTools}}</a>
+                <a class="hide-sm" href="#invites">{{navInvites}}</a>
+                <a class="hide-sm" href="#pro">Pro</a>
+{{languageMenu}}{{download}}            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <h1>{{heading}}</h1>
+                    <p class="lead">{{lead}}</p>
+                    <div class="get-app">
+{{getApp}}                        <p class="req">{{requires}}</p>
+                    </div>
+                </div>
+                <div class="spinner" data-again="{{again}}" data-running="{{spinning}}">
+                    <svg class="wheel" viewBox="-226 -238 452 476" role="img" aria-label="{{wheelLabel}}">
+                        <circle class="lip" cy="10" r="218"/>
+                        <circle class="rim" r="218"/>
+                        <g class="rotor">
+                            <g class="slice" data-color="#FF6B57"><path d="M0 0L-76.54 -184.78A200 200 0 0 1 76.54 -184.78Z" fill="#FF8F7F"/><text transform="rotate(-90)" x="126" text-anchor="middle" dominant-baseline="central">{{wheel.0}}</text><path class="dim" d="M0 0L-76.54 -184.78A200 200 0 0 1 76.54 -184.78Z"/></g>
+                            <g class="slice" data-color="#FFB02E"><path d="M0 0L76.54 -184.78A200 200 0 0 1 184.78 -76.54Z" fill="#FFC360"/><text transform="rotate(-45)" x="126" text-anchor="middle" dominant-baseline="central">{{wheel.1}}</text><path class="dim" d="M0 0L76.54 -184.78A200 200 0 0 1 184.78 -76.54Z"/></g>
+                            <g class="slice" data-color="#25C281"><path d="M0 0L184.78 -76.54A200 200 0 0 1 184.78 76.54Z" fill="#59D19F"/><text transform="rotate(0)" x="126" text-anchor="middle" dominant-baseline="central">{{wheel.2}}</text><path class="dim" d="M0 0L184.78 -76.54A200 200 0 0 1 184.78 76.54Z"/></g>
+                            <g class="slice" data-color="#26A6F5"><path d="M0 0L184.78 76.54A200 200 0 0 1 76.54 184.78Z" fill="#5ABBF7"/><text transform="rotate(45)" x="126" text-anchor="middle" dominant-baseline="central">{{wheel.3}}</text><path class="dim" d="M0 0L184.78 76.54A200 200 0 0 1 76.54 184.78Z"/></g>
+                            <g class="slice" data-color="#A1FA68"><path d="M0 0L76.54 184.78A200 200 0 0 1 -76.54 184.78Z" fill="#B8FB8C"/><text transform="rotate(90)" x="126" text-anchor="middle" dominant-baseline="central">{{wheel.4}}</text><path class="dim" d="M0 0L76.54 184.78A200 200 0 0 1 -76.54 184.78Z"/></g>
+                            <g class="slice" data-color="#8A7CFD"><path d="M0 0L-76.54 184.78A200 200 0 0 1 -184.78 76.54Z" fill="#A69BFD"/><text transform="rotate(135)" x="126" text-anchor="middle" dominant-baseline="central">{{wheel.5}}</text><path class="dim" d="M0 0L-76.54 184.78A200 200 0 0 1 -184.78 76.54Z"/></g>
+                            <g class="slice" data-color="#10EDAE"><path d="M0 0L-184.78 76.54A200 200 0 0 1 -184.78 -76.54Z" fill="#49F1C1"/><text transform="rotate(180)" x="126" text-anchor="middle" dominant-baseline="central">{{wheel.6}}</text><path class="dim" d="M0 0L-184.78 76.54A200 200 0 0 1 -184.78 -76.54Z"/></g>
+                            <g class="slice" data-color="#FBBAFE"><path d="M0 0L-184.78 -76.54A200 200 0 0 1 -76.54 -184.78Z" fill="#FCCBFE"/><text transform="rotate(225)" x="126" text-anchor="middle" dominant-baseline="central">{{wheel.7}}</text><path class="dim" d="M0 0L-184.78 -76.54A200 200 0 0 1 -76.54 -184.78Z"/></g>
+                        </g>
+                        <circle class="hub-lip" cy="5" r="44"/>
+                        <circle class="hub" r="44"/>
+                        <circle fill="#C43D26" cy="3" r="14"/>
+                        <circle fill="#F2553A" r="14"/>
+                        <path class="pin" d="M0-184C-5-196-19-205-19-218a19 19 0 0 1 38 0C19-205 5-196 0-184Z"/>
+                        <circle fill="#FFF3EC" cy="-218" r="7"/>
+                    </svg>
+                    <p class="result" aria-live="polite"><span>{{question}}</span></p>
+                    <button class="key" type="button">{{start}}</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="tools">
+            <div class="container">
+                <div class="section-head">
+                    <h2>{{toolsTitle}}</h2>
+                    <p>{{toolsText}}</p>
+                </div>
+                <div class="tools">
+                    <button class="tool wheel" type="button" data-tool="wheel" data-options="{{tools.wheel.options}}">
+                        <img src="{{root}}images/tools/wheel.webp" width="360" height="360" alt="">
+                        <span class="tool-name">{{tools.wheel.name}}</span>
+                        <span class="slip" aria-live="polite">{{tools.wheel.slip}}</span>
+                    </button>
+                    <button class="tool marquee" type="button" data-tool="marquee" data-options="{{tools.marquee.options}}">
+                        <img src="{{root}}images/tools/marquee.webp" width="204" height="204" alt="">
+                        <span class="tool-name">{{tools.marquee.name}}</span>
+                        <span class="slip" aria-live="polite">{{tools.marquee.slip}}</span>
+                    </button>
+                    <button class="tool scratch" type="button" data-tool="scratch" data-options="{{tools.scratch.options}}">
+                        <img src="{{root}}images/tools/scratch.webp" width="204" height="204" alt="">
+                        <span class="tool-name">{{tools.scratch.name}}</span>
+                        <span class="slip" aria-live="polite">{{tools.scratch.slip}}</span>
+                    </button>
+                    <button class="tool gacha" type="button" data-tool="gacha" data-options="{{tools.gacha.options}}">
+                        <img src="{{root}}images/tools/gacha.webp" width="204" height="204" alt="">
+                        <span class="tool-name">{{tools.gacha.name}}</span>
+                        <span class="slip" aria-live="polite">{{tools.gacha.slip}}</span>
+                    </button>
+                    <button class="tool dice" type="button" data-tool="dice">
+                        <img src="{{root}}images/tools/dice.webp" width="204" height="204" alt="">
+                        <span class="tool-name">{{tools.dice.name}}</span>
+                        <span class="slip" aria-live="polite">{{tools.dice.slip}}</span>
+                    </button>
+                    <button class="tool coin" type="button" data-tool="coin" data-options="{{tools.coin.options}}">
+                        <img src="{{root}}images/tools/coin.webp" width="204" height="204" alt="">
+                        <span class="tool-name">{{tools.coin.name}}</span>
+                        <span class="slip" aria-live="polite">{{tools.coin.slip}}</span>
+                    </button>
+                    <button class="tool number" type="button" data-tool="number">
+                        <img src="{{root}}images/tools/number.webp" width="204" height="204" alt="">
+                        <span class="tool-name">{{tools.number.name}}</span>
+                        <span class="slip" aria-live="polite">{{tools.number.slip}}</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <h2>{{templatesTitle}}</h2>
+                    <p>{{templatesText}}</p>
+                </div>
+            </div>
+            <div class="shots" tabindex="0" role="group" aria-label="{{templatesTitle}}">
+                    <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="{{root}}images/{{images}}/wheel-dark-400.webp 400w, {{root}}images/{{images}}/wheel-dark.webp 720w" sizes="(max-width: 800px) 230px, 262px"><img src="{{root}}images/{{images}}/wheel.webp" srcset="{{root}}images/{{images}}/wheel-400.webp 400w, {{root}}images/{{images}}/wheel.webp 720w" sizes="(max-width: 800px) 230px, 262px" width="720" height="1565" alt="{{alts.wheel}}" loading="lazy"></picture></div><figcaption>{{tools.wheel.name}}</figcaption></figure>
+                    <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="{{root}}images/{{images}}/marquee-dark-400.webp 400w, {{root}}images/{{images}}/marquee-dark.webp 720w" sizes="(max-width: 800px) 230px, 262px"><img src="{{root}}images/{{images}}/marquee.webp" srcset="{{root}}images/{{images}}/marquee-400.webp 400w, {{root}}images/{{images}}/marquee.webp 720w" sizes="(max-width: 800px) 230px, 262px" width="720" height="1565" alt="{{alts.marquee}}" loading="lazy"></picture></div><figcaption>{{tools.marquee.name}}</figcaption></figure>
+                    <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="{{root}}images/{{images}}/scratch-dark-400.webp 400w, {{root}}images/{{images}}/scratch-dark.webp 720w" sizes="(max-width: 800px) 230px, 262px"><img src="{{root}}images/{{images}}/scratch.webp" srcset="{{root}}images/{{images}}/scratch-400.webp 400w, {{root}}images/{{images}}/scratch.webp 720w" sizes="(max-width: 800px) 230px, 262px" width="720" height="1565" alt="{{alts.scratch}}" loading="lazy"></picture></div><figcaption>{{tools.scratch.name}}</figcaption></figure>
+                    <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="{{root}}images/{{images}}/gacha-dark-400.webp 400w, {{root}}images/{{images}}/gacha-dark.webp 720w" sizes="(max-width: 800px) 230px, 262px"><img src="{{root}}images/{{images}}/gacha.webp" srcset="{{root}}images/{{images}}/gacha-400.webp 400w, {{root}}images/{{images}}/gacha.webp 720w" sizes="(max-width: 800px) 230px, 262px" width="720" height="1565" alt="{{alts.gacha}}" loading="lazy"></picture></div><figcaption>{{tools.gacha.name}}</figcaption></figure>
+            </div>
+        </section>
+
+        <section class="invites" id="invites">
+            <div class="container invites-grid">
+                <div>
+                    <h2>{{invites.title}}</h2>
+                    <p class="invites-lead">{{invites.lead}}</p>
+                    <ol>
+                        <li><h3>{{invites.steps.0.title}}</h3><p>{{invites.steps.0.text}}</p></li>
+                        <li><h3>{{invites.steps.1.title}}</h3><p>{{invites.steps.1.text}}</p></li>
+                        <li><h3>{{invites.steps.2.title}}</h3><p>{{invites.steps.2.text}}</p></li>
+                    </ol>
+                    <p class="note">{{invites.note}}</p>
+                </div>
+                <div class="letter" aria-hidden="true">
+                    <div class="stripe"></div>
+                    <div class="letter-top">
+                        <p class="from">{{letter.from}}</p>
+                        <svg class="postmark" viewBox="0 0 120 72" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="84" cy="36" r="33"/><circle cx="84" cy="36" r="27" stroke-width="1"/><path d="M2 26q8-6 16 0t16 0 16 0M2 37q8-6 16 0t16 0 16 0M2 48q8-6 16 0t16 0 16 0"/><text x="84" y="41" text-anchor="middle" fill="currentColor" stroke="none">{{app}}</text></svg>
+                    </div>
+                    <img src="{{root}}images/tools/wheel.webp" width="112" height="112" alt="" loading="lazy">
+                    <p class="message">{{letter.message}}</p>
+                    <p class="pills"><span>{{tools.wheel.name}}</span><span>{{letter.draws}}</span></p>
+                    <div class="stub">
+                        <p>{{letter.mayDraw}}</p>
+                        <ul><li style="--c:#FF6B57">{{letter.options.0}}</li><li style="--c:#FFB02E">{{letter.options.1}}</li><li style="--c:#25C281">{{letter.options.2}}</li><li style="--c:#26A6F5">{{letter.options.3}}</li><li style="--c:#A1FA68">{{letter.options.4}}</li><li style="--c:#8A7CFD">{{letter.options.5}}</li></ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section flush">
+            <div class="container pair">
+                <article class="panel">
+                    <h2>{{history.title}}</h2>
+                    <p>{{history.text}}</p>
+                    <div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="{{root}}images/{{images}}/history-dark-400.webp 400w, {{root}}images/{{images}}/history-dark.webp 720w" sizes="300px"><img src="{{root}}images/{{images}}/history.webp" srcset="{{root}}images/{{images}}/history-400.webp 400w, {{root}}images/{{images}}/history.webp 720w" sizes="300px" width="720" height="1565" alt="{{alts.history}}" loading="lazy"></picture></div>
+                </article>
+                <article class="panel">
+                    <h2>{{share.title}}</h2>
+                    <p>{{share.text}}</p>
+                    <div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="{{root}}images/{{images}}/share-dark-400.webp 400w, {{root}}images/{{images}}/share-dark.webp 720w" sizes="300px"><img src="{{root}}images/{{images}}/share.webp" srcset="{{root}}images/{{images}}/share-400.webp 400w, {{root}}images/{{images}}/share.webp 720w" sizes="300px" width="720" height="1565" alt="{{alts.share}}" loading="lazy"></picture></div>
+                </article>
+            </div>
+            <div class="container facts">
+                    <div><h3>{{facts.0.title}}</h3><p>{{facts.0.text}}</p></div>
+                    <div><h3>{{facts.1.title}}</h3><p>{{facts.1.text}}</p></div>
+                    <div><h3>{{facts.2.title}}</h3><p>{{facts.2.text}}</p></div>
+            </div>
+        </section>
+
+        <section class="section" id="pro">
+            <div class="container">
+                <div class="section-head">
+                    <h2>{{pro.title}}</h2>
+                    <p>{{pro.text}}</p>
+                </div>
+                <div class="plans">
+                    <article class="plan">
+                        <h3>{{pro.free}}</h3>
+                        <ul>
+                            <li>{{pro.freeItems.0}}</li>
+                            <li>{{pro.freeItems.1}}</li>
+                            <li>{{pro.freeItems.2}}</li>
+                            <li>{{pro.freeItems.3}}</li>
+                            <li>{{pro.freeItems.4}}</li>
+                        </ul>
+                    </article>
+                    <article class="plan pro">
+                        <h3>{{pro.name}}</h3>
+                        <p class="price">{{pro.price}}</p>
+                        <ul>
+                            <li>{{pro.items.0}}</li>
+                            <li>{{pro.items.1}}</li>
+                            <li>{{pro.items.2}}</li>
+                            <li>{{pro.items.3}}</li>
+                            <li>{{pro.items.4}}</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section cta">
+            <div class="container">
+                <h2>{{closing}}</h2>
+                <div class="get-app">
+{{getApp}}                        <p class="req">{{requires}}</p>
+                    </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span>{{footer.rights}}</span>
+            <nav>
+                <a href="mailto:support@sixiluo.com">{{footer.contact}}</a>
+                <a href="{{root}}privacy/{{legal}}">{{footer.privacy}}</a>
+                <a href="{{root}}{{terms}}">{{footer.terms}}</a>
+            </nav>
+        </div>
+{{languageLinks}}        <p class="container legal">{{footer.trademarks}}</p>
+    </footer>
+
+    <script src="{{root}}scripts/site.js"></script>
+</body>
+
+</html>

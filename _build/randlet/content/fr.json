@@ -1,0 +1,163 @@
+{
+  "title": "Randlet – Indécis ? Laissez faire le hasard",
+  "description": "Randlet décide avec une roue, un panneau lumineux, des cartes à gratter, un gacha, des dés, un pile ou face et des nombres aléatoires. Notez vos options, tirez une fois, et invitez vos amis à tirer aussi.",
+  "ogDescription": "Sept façons de choisir, et vos amis peuvent tirer aussi.",
+  "app": "Randlet",
+  "navTools": "Outils",
+  "navInvites": "Invitations",
+  "heading": "Indécis ?<br>Laissez faire le hasard.",
+  "lead": "Quoi manger, où aller, qui commence ? Mettez les options dans Randlet, lancez la roue, et vous avez la réponse.",
+  "requires": "Pour iPhone et iPad. Nécessite iOS 26 ou version ultérieure.",
+  "again": "Encore",
+  "spinning": "Rotation…",
+  "wheelLabel": "Une roue à lancer, avec 8 options",
+  "wheel": [
+    "Pizza",
+    "Burger",
+    "Pâtes",
+    "Sushi",
+    "Kebab",
+    "Couscous",
+    "Quiche",
+    "Bo bun"
+  ],
+  "question": "On mange quoi ?",
+  "start": "Démarrer",
+  "toolsTitle": "Sept outils, tous gratuits",
+  "toolsText": "Touchez une carte pour tirer tout de suite.",
+  "tools": {
+    "wheel": {
+      "options": "Pizza|Burger|Pâtes|Sushi|Kebab|Couscous|Quiche|Bo bun",
+      "name": "Roue",
+      "slip": "Quoi manger · 12"
+    },
+    "marquee": {
+      "options": "Crêpe|Tarte aux fruits|Mousse au chocolat|Tiramisu|Crème brûlée|Fondant au chocolat|Île flottante|Profiteroles",
+      "name": "Panneau",
+      "slip": "Quel dessert · 12"
+    },
+    "scratch": {
+      "options": "Action|Comédie|Science-fiction|Thriller|Horreur|Romance|Film d’animation|Documentaire",
+      "name": "Grattage",
+      "slip": "Quoi regarder · 12"
+    },
+    "gacha": {
+      "options": "Cinéma|Musée|Balade en forêt|Marché|Brocante|Plage|Randonnée|Pique-nique",
+      "name": "Gacha",
+      "slip": "Où aller · 18"
+    },
+    "dice": {
+      "name": "Dés",
+      "slip": "2 dés"
+    },
+    "coin": {
+      "options": "Pile|Face",
+      "name": "Pile ou face",
+      "slip": "50/50"
+    },
+    "number": {
+      "name": "Nombres",
+      "slip": "1 – 100"
+    }
+  },
+  "templatesTitle": "Un modèle, quatre façons de tirer",
+  "templatesText": "Écrivez vos options une seule fois et utilisez-les avec la roue, le panneau, le grattage et le gacha. Les thèmes courants sont déjà prêts. Vous pouvez aussi créer les vôtres et donner un poids à chaque option.",
+  "alts": {
+    "wheel": "La roue arrêtée sur « Pâtes »",
+    "marquee": "Le panneau arrêté sur « Bo bun »",
+    "scratch": "Une carte grattée révélant « Kebab »",
+    "gacha": "Une capsule ouverte avec « Bo bun »",
+    "history": "Historique et stats, avec le total et les résultats du jour",
+    "share": "La page de partage avec une carte « Burger »"
+  },
+  "invites": {
+    "title": "À vous les options.<br>À l’autre le tirage.",
+    "lead": "Un cadeau d’anniversaire, le programme du week-end, la vaisselle. Envoyez une invitation et laissez l’autre tirer.",
+    "steps": [
+      {
+        "title": "Vous choisissez les options",
+        "text": "Choisissez un modèle et un outil, et ajoutez un message si vous le souhaitez."
+      },
+      {
+        "title": "L’autre personne tire",
+        "text": "Envoyez le lien à une personne. Elle l’ouvre sur son appareil et tire. Un tirage ne peut pas être refait."
+      },
+      {
+        "title": "Vous recevez le résultat",
+        "text": "Il apparaît dans Invitations. Avec les notifications, vous le savez dès le tirage."
+      }
+    ],
+    "note": "Vous devez tous deux avoir Randlet et être connectés à iCloud."
+  },
+  "letter": {
+    "from": "<b>Votre</b> invitation",
+    "message": "Ton cadeau, à toi de tirer !",
+    "draws": "1 tirage",
+    "mayDraw": "Résultats possibles · 6",
+    "options": [
+      "Appareil photo",
+      "Boucles d’oreilles",
+      "Sac",
+      "Parfum",
+      "Montre",
+      "Écharpe"
+    ]
+  },
+  "history": {
+    "title": "Chaque résultat est gardé",
+    "text": "Ce qui est sorti, l’outil que vous utilisez le plus : tout est dans l’historique."
+  },
+  "share": {
+    "title": "Envoyez le résultat",
+    "text": "Choisissez l’un des quatre styles de carte et partagez-la avec ceux qui attendent."
+  },
+  "facts": [
+    {
+      "title": "Sans inscription",
+      "text": "Ouvrez et tirez. Aucun compte à créer."
+    },
+    {
+      "title": "Ni publicité ni pistage",
+      "text": "Et aucun outil d’analyse tiers."
+    },
+    {
+      "title": "Vos données restent à vous",
+      "text": "Modèles et historique sont sur votre appareil, et dans votre propre iCloud si vous activez la synchronisation."
+    }
+  ],
+  "pro": {
+    "title": "Commencez gratuitement, débloquez plus si besoin",
+    "text": "Randlet Pro est un achat unique. Sans abonnement.",
+    "free": "Gratuit",
+    "freeItems": [
+      "Les sept outils",
+      "Tous les modèles intégrés",
+      "1 modèle personnalisé",
+      "1 invitation en cours à la fois",
+      "Historique et stats"
+    ],
+    "name": "Randlet Pro",
+    "price": "Achat unique",
+    "items": [
+      "Modèles personnalisés illimités",
+      "Invitations illimitées",
+      "Synchro iCloud des modèles, de l’historique et des réglages",
+      "Cartes partagées sans filigrane",
+      "Partage familial"
+    ]
+  },
+  "closing": "La prochaine fois que vous hésitez, lancez la roue",
+  "footer": {
+    "rights": "© 2026 Sixi Luo. Tous droits réservés.",
+    "contact": "Contact",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d’utilisation",
+    "trademarks": "Apple, le logo Apple, iPhone, iPad et iCloud sont des marques d’Apple Inc., déposées aux États-Unis et dans d’autres pays et régions. App Store est une marque de service d’Apple Inc."
+  },
+  "getApp": {
+    "soon": "Bientôt sur l’App Store",
+    "badge": "Télécharger dans l’App Store",
+    "download": "Télécharger"
+  },
+  "language": "Langue"
+}

@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+    <title>小隨機 – 選不出來？交給它</title>
+    <meta name="description" content="小隨機用轉盤、跑馬燈、刮刮卡、扭蛋機、骰子、硬幣和隨機數幫你做決定。寫好選項，抽一次就有答案，還能邀請朋友來抽。">
+    <link rel="canonical" href="https://app.sixiluo.com/randlet/zh-hant/">
+    <link rel="alternate" hreflang="en" href="https://app.sixiluo.com/randlet/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://app.sixiluo.com/randlet/zh/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://app.sixiluo.com/randlet/zh-hant/">
+    <link rel="alternate" hreflang="ja" href="https://app.sixiluo.com/randlet/ja/">
+    <link rel="alternate" hreflang="ko" href="https://app.sixiluo.com/randlet/ko/">
+    <link rel="alternate" hreflang="de" href="https://app.sixiluo.com/randlet/de/">
+    <link rel="alternate" hreflang="fr" href="https://app.sixiluo.com/randlet/fr/">
+    <link rel="alternate" hreflang="es" href="https://app.sixiluo.com/randlet/es/">
+    <link rel="alternate" hreflang="it" href="https://app.sixiluo.com/randlet/it/">
+    <link rel="alternate" hreflang="pt-BR" href="https://app.sixiluo.com/randlet/pt-br/">
+    <link rel="alternate" hreflang="ru" href="https://app.sixiluo.com/randlet/ru/">
+    <link rel="alternate" hreflang="ar" href="https://app.sixiluo.com/randlet/ar/">
+    <link rel="alternate" hreflang="x-default" href="https://app.sixiluo.com/randlet/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://app.sixiluo.com/randlet/zh-hant/">
+    <meta property="og:title" content="小隨機 – 選不出來？交給它">
+    <meta property="og:description" content="七種抽法，也能讓朋友來抽。">
+    <meta property="og:image" content="https://app.sixiluo.com/randlet/images/og-zh-hant.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="../images/favicon.png">
+    <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+    <link rel="stylesheet" href="../styles/site.css">
+</head>
+
+<body>
+    <header class="nav">
+        <div class="container nav-inner">
+            <a class="brand" href="./"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/icon-dark.png"><img src="../images/icon-light.png" width="36" height="36" alt=""></picture>小隨機</a>
+            <nav class="nav-links">
+                <a class="hide-sm" href="#tools">工具</a>
+                <a class="hide-sm" href="#invites">邀請</a>
+                <a class="hide-sm" href="#pro">Pro</a>
+                <details class="languages">
+                    <summary aria-label="語言: 繁體中文">繁體中文</summary>
+                    <div>
+                        <a href="../" data-lang="en" hreflang="en" lang="en">English</a>
+                        <a href="../zh/" data-lang="zh" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+                        <a href="../ja/" data-lang="ja" hreflang="ja" lang="ja">日本語</a>
+                        <a href="../ko/" data-lang="ko" hreflang="ko" lang="ko">한국어</a>
+                        <a href="../de/" data-lang="de" hreflang="de" lang="de">Deutsch</a>
+                        <a href="../fr/" data-lang="fr" hreflang="fr" lang="fr">Français</a>
+                        <a href="../es/" data-lang="es" hreflang="es" lang="es">Español</a>
+                        <a href="../it/" data-lang="it" hreflang="it" lang="it">Italiano</a>
+                        <a href="../pt-br/" data-lang="pt-br" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
+                        <a href="../ru/" data-lang="ru" hreflang="ru" lang="ru">Русский</a>
+                        <a href="../ar/" data-lang="ar" hreflang="ar" lang="ar">العربية</a>
+                    </div>
+                </details>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <h1>選不出來？<br>交給它。</h1>
+                    <p class="lead">吃什麼、去哪玩、誰先來。把選項寫進小隨機，轉一下就有答案。</p>
+                    <div class="get-app">
+                        <p class="soon">即將登陸App Store</p>
+                        <p class="req">適用於iPhone和iPad，需要iOS 26或以上版本</p>
+                    </div>
+                </div>
+                <div class="spinner" data-again="再來一次" data-running="轉動中…">
+                    <svg class="wheel" viewBox="-226 -238 452 476" role="img" aria-label="可以轉動的轉盤，共8個選項">
+                        <circle class="lip" cy="10" r="218"/>
+                        <circle class="rim" r="218"/>
+                        <g class="rotor">
+                            <g class="slice" data-color="#FF6B57"><path d="M0 0L-76.54 -184.78A200 200 0 0 1 76.54 -184.78Z" fill="#FF8F7F"/><text transform="rotate(-90)" x="126" text-anchor="middle" dominant-baseline="central">火鍋</text><path class="dim" d="M0 0L-76.54 -184.78A200 200 0 0 1 76.54 -184.78Z"/></g>
+                            <g class="slice" data-color="#FFB02E"><path d="M0 0L76.54 -184.78A200 200 0 0 1 184.78 -76.54Z" fill="#FFC360"/><text transform="rotate(-45)" x="126" text-anchor="middle" dominant-baseline="central">牛肉麵</text><path class="dim" d="M0 0L76.54 -184.78A200 200 0 0 1 184.78 -76.54Z"/></g>
+                            <g class="slice" data-color="#25C281"><path d="M0 0L184.78 -76.54A200 200 0 0 1 184.78 76.54Z" fill="#59D19F"/><text transform="rotate(0)" x="126" text-anchor="middle" dominant-baseline="central">滷肉飯</text><path class="dim" d="M0 0L184.78 -76.54A200 200 0 0 1 184.78 76.54Z"/></g>
+                            <g class="slice" data-color="#26A6F5"><path d="M0 0L184.78 76.54A200 200 0 0 1 76.54 184.78Z" fill="#5ABBF7"/><text transform="rotate(45)" x="126" text-anchor="middle" dominant-baseline="central">便當</text><path class="dim" d="M0 0L184.78 76.54A200 200 0 0 1 76.54 184.78Z"/></g>
+                            <g class="slice" data-color="#A1FA68"><path d="M0 0L76.54 184.78A200 200 0 0 1 -76.54 184.78Z" fill="#B8FB8C"/><text transform="rotate(90)" x="126" text-anchor="middle" dominant-baseline="central">水餃</text><path class="dim" d="M0 0L76.54 184.78A200 200 0 0 1 -76.54 184.78Z"/></g>
+                            <g class="slice" data-color="#8A7CFD"><path d="M0 0L-76.54 184.78A200 200 0 0 1 -184.78 76.54Z" fill="#A69BFD"/><text transform="rotate(135)" x="126" text-anchor="middle" dominant-baseline="central">壽司</text><path class="dim" d="M0 0L-76.54 184.78A200 200 0 0 1 -184.78 76.54Z"/></g>
+                            <g class="slice" data-color="#10EDAE"><path d="M0 0L-184.78 76.54A200 200 0 0 1 -184.78 -76.54Z" fill="#49F1C1"/><text transform="rotate(180)" x="126" text-anchor="middle" dominant-baseline="central">拉麵</text><path class="dim" d="M0 0L-184.78 76.54A200 200 0 0 1 -184.78 -76.54Z"/></g>
+                            <g class="slice" data-color="#FBBAFE"><path d="M0 0L-184.78 -76.54A200 200 0 0 1 -76.54 -184.78Z" fill="#FCCBFE"/><text transform="rotate(225)" x="126" text-anchor="middle" dominant-baseline="central">熱炒</text><path class="dim" d="M0 0L-184.78 -76.54A200 200 0 0 1 -76.54 -184.78Z"/></g>
+                        </g>
+                        <circle class="hub-lip" cy="5" r="44"/>
+                        <circle class="hub" r="44"/>
+                        <circle fill="#C43D26" cy="3" r="14"/>
+                        <circle fill="#F2553A" r="14"/>
+                        <path class="pin" d="M0-184C-5-196-19-205-19-218a19 19 0 0 1 38 0C19-205 5-196 0-184Z"/>
+                        <circle fill="#FFF3EC" cy="-218" r="7"/>
+                    </svg>
+                    <p class="result" aria-live="polite"><span>今天吃什麼？</span></p>
+                    <button class="key" type="button">開始</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="tools">
+            <div class="container">
+                <div class="section-head">
+                    <h2>七種工具，全部免費</h2>
+                    <p>點一張卡片，現在就抽一次。</p>
+                </div>
+                <div class="tools">
+                    <button class="tool wheel" type="button" data-tool="wheel" data-options="火鍋|牛肉麵|滷肉飯|便當|水餃|壽司|拉麵|熱炒">
+                        <img src="../images/tools/wheel.webp" width="360" height="360" alt="">
+                        <span class="tool-name">轉盤</span>
+                        <span class="slip" aria-live="polite">吃什麼 · 12項</span>
+                    </button>
+                    <button class="tool marquee" type="button" data-tool="marquee" data-options="美式|拿鐵|卡布奇諾|焦糖瑪奇朵|摩卡|冷萃|手沖|濃縮">
+                        <img src="../images/tools/marquee.webp" width="204" height="204" alt="">
+                        <span class="tool-name">跑馬燈</span>
+                        <span class="slip" aria-live="polite">點咖啡 · 12項</span>
+                    </button>
+                    <button class="tool scratch" type="button" data-tool="scratch" data-options="動作片|喜劇片|科幻片|懸疑片|恐怖片|愛情片|動畫|紀錄片">
+                        <img src="../images/tools/scratch.webp" width="204" height="204" alt="">
+                        <span class="tool-name">刮刮卡</span>
+                        <span class="slip" aria-live="polite">看什麼 · 12項</span>
+                    </button>
+                    <button class="tool gacha" type="button" data-tool="gacha" data-options="看電影|爬山健行|逛夜市|看展覽|唱KTV|泡溫泉|露營|騎單車">
+                        <img src="../images/tools/gacha.webp" width="204" height="204" alt="">
+                        <span class="tool-name">扭蛋機</span>
+                        <span class="slip" aria-live="polite">去哪玩 · 17項</span>
+                    </button>
+                    <button class="tool dice" type="button" data-tool="dice">
+                        <img src="../images/tools/dice.webp" width="204" height="204" alt="">
+                        <span class="tool-name">搖骰子</span>
+                        <span class="slip" aria-live="polite">2顆骰子</span>
+                    </button>
+                    <button class="tool coin" type="button" data-tool="coin" data-options="正面|反面">
+                        <img src="../images/tools/coin.webp" width="204" height="204" alt="">
+                        <span class="tool-name">擲硬幣</span>
+                        <span class="slip" aria-live="polite">兩面各50%</span>
+                    </button>
+                    <button class="tool number" type="button" data-tool="number">
+                        <img src="../images/tools/number.webp" width="204" height="204" alt="">
+                        <span class="tool-name">隨機數</span>
+                        <span class="slip" aria-live="polite">1 – 100</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <h2>一份方案，四種抽法</h2>
+                    <p>選項只寫一次，轉盤、跑馬燈、刮刮卡和扭蛋機都能直接用。常用的主題已經備好，也可以自己寫，還能為每個選項設定權重。</p>
+                </div>
+            </div>
+            <div class="shots" tabindex="0" role="group" aria-label="一份方案，四種抽法">
+                    <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/zh-hant/wheel-dark-400.webp 400w, ../images/zh-hant/wheel-dark.webp 720w" sizes="(max-width: 800px) 230px, 262px"><img src="../images/zh-hant/wheel.webp" srcset="../images/zh-hant/wheel-400.webp 400w, ../images/zh-hant/wheel.webp 720w" sizes="(max-width: 800px) 230px, 262px" width="720" height="1565" alt="轉盤停在「牛肉麵」" loading="lazy"></picture></div><figcaption>轉盤</figcaption></figure>
+                    <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/zh-hant/marquee-dark-400.webp 400w, ../images/zh-hant/marquee-dark.webp 720w" sizes="(max-width: 800px) 230px, 262px"><img src="../images/zh-hant/marquee.webp" srcset="../images/zh-hant/marquee-400.webp 400w, ../images/zh-hant/marquee.webp 720w" sizes="(max-width: 800px) 230px, 262px" width="720" height="1565" alt="跑馬燈停在「水餃」" loading="lazy"></picture></div><figcaption>跑馬燈</figcaption></figure>
+                    <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/zh-hant/scratch-dark-400.webp 400w, ../images/zh-hant/scratch-dark.webp 720w" sizes="(max-width: 800px) 230px, 262px"><img src="../images/zh-hant/scratch.webp" srcset="../images/zh-hant/scratch-400.webp 400w, ../images/zh-hant/scratch.webp 720w" sizes="(max-width: 800px) 230px, 262px" width="720" height="1565" alt="刮刮卡刮出「牛肉麵」" loading="lazy"></picture></div><figcaption>刮刮卡</figcaption></figure>
+                    <figure><div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/zh-hant/gacha-dark-400.webp 400w, ../images/zh-hant/gacha-dark.webp 720w" sizes="(max-width: 800px) 230px, 262px"><img src="../images/zh-hant/gacha.webp" srcset="../images/zh-hant/gacha-400.webp 400w, ../images/zh-hant/gacha.webp 720w" sizes="(max-width: 800px) 230px, 262px" width="720" height="1565" alt="扭蛋打開，裡面是「滷肉飯」" loading="lazy"></picture></div><figcaption>扭蛋機</figcaption></figure>
+            </div>
+        </section>
+
+        <section class="invites" id="invites">
+            <div class="container invites-grid">
+                <div>
+                    <h2>你定選項，<br>讓對方來抽</h2>
+                    <p class="invites-lead">生日禮物、週末去哪、誰來洗碗。發一份邀請，把決定權交到對方手裡。</p>
+                    <ol>
+                        <li><h3>你來定選項</h3><p>選好方案和工具，還能寫一句留言。</p></li>
+                        <li><h3>對方來抽</h3><p>把連結發給一個人，對方在自己的裝置上打開就能抽，抽完不能重來。</p></li>
+                        <li><h3>結果告訴你</h3><p>結果自動出現在「邀請列表」裡，開啟通知後，抽完馬上提醒你。</p></li>
+                    </ol>
+                    <p class="note">對方也需要安裝小隨機，雙方都要登入iCloud。</p>
+                </div>
+                <div class="letter" aria-hidden="true">
+                    <div class="stripe"></div>
+                    <div class="letter-top">
+                        <p class="from"><b>你</b>的邀請</p>
+                        <svg class="postmark" viewBox="0 0 120 72" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="84" cy="36" r="33"/><circle cx="84" cy="36" r="27" stroke-width="1"/><path d="M2 26q8-6 16 0t16 0 16 0M2 37q8-6 16 0t16 0 16 0M2 48q8-6 16 0t16 0 16 0"/><text x="84" y="41" text-anchor="middle" fill="currentColor" stroke="none">小隨機</text></svg>
+                    </div>
+                    <img src="../images/tools/wheel.webp" width="112" height="112" alt="" loading="lazy">
+                    <p class="message">生日禮物，你來抽！</p>
+                    <p class="pills"><span>轉盤</span><span>能抽1次</span></p>
+                    <div class="stub">
+                        <p>可能抽到 · 6項</p>
+                        <ul><li style="--c:#FF6B57">相機</li><li style="--c:#FFB02E">耳環</li><li style="--c:#25C281">包包</li><li style="--c:#26A6F5">香水</li><li style="--c:#A1FA68">手錶</li><li style="--c:#8A7CFD">圍巾</li></ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section flush">
+            <div class="container pair">
+                <article class="panel">
+                    <h2>每次結果都有記錄</h2>
+                    <p>抽過什麼、哪個工具用得最多，打開歷史就能看到。</p>
+                    <div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/zh-hant/history-dark-400.webp 400w, ../images/zh-hant/history-dark.webp 720w" sizes="300px"><img src="../images/zh-hant/history.webp" srcset="../images/zh-hant/history-400.webp 400w, ../images/zh-hant/history.webp 720w" sizes="300px" width="720" height="1565" alt="歷史與統計頁，顯示累計次數和今天的結果" loading="lazy"></picture></div>
+                </article>
+                <article class="panel">
+                    <h2>把結果傳出去</h2>
+                    <p>四種卡片樣式，挑一張分享給等答案的人。</p>
+                    <div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/zh-hant/share-dark-400.webp 400w, ../images/zh-hant/share-dark.webp 720w" sizes="300px"><img src="../images/zh-hant/share.webp" srcset="../images/zh-hant/share-400.webp 400w, ../images/zh-hant/share.webp 720w" sizes="300px" width="720" height="1565" alt="分享結果頁，卡片上寫著「牛肉麵」" loading="lazy"></picture></div>
+                </article>
+            </div>
+            <div class="container facts">
+                    <div><h3>不用註冊</h3><p>打開就能用，不需要建立帳號。</p></div>
+                    <div><h3>沒有廣告和追蹤</h3><p>也不包含第三方數據分析。</p></div>
+                    <div><h3>資料是你的</h3><p>方案和歷史儲存在你的裝置上，開啟同步後存進你自己的iCloud。</p></div>
+            </div>
+        </section>
+
+        <section class="section" id="pro">
+            <div class="container">
+                <div class="section-head">
+                    <h2>先免費用，需要更多再解鎖</h2>
+                    <p>小隨機Pro一次購買，永久使用，不用訂閱。</p>
+                </div>
+                <div class="plans">
+                    <article class="plan">
+                        <h3>免費版</h3>
+                        <ul>
+                            <li>全部七種工具</li>
+                            <li>全部內建方案</li>
+                            <li>1個自訂方案</li>
+                            <li>同時發出1份邀請</li>
+                            <li>歷史與統計</li>
+                        </ul>
+                    </article>
+                    <article class="plan pro">
+                        <h3>小隨機Pro</h3>
+                        <p class="price">一次購買</p>
+                        <ul>
+                            <li>不限數量的自訂方案</li>
+                            <li>不限數量的邀請抽籤</li>
+                            <li>iCloud同步方案、歷史和偏好設定</li>
+                            <li>分享卡片可隱藏浮水印</li>
+                            <li>支援家人共享</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section cta">
+            <div class="container">
+                <h2>下次選不出來，轉一下</h2>
+                <div class="get-app">
+                        <p class="soon">即將登陸App Store</p>
+                        <p class="req">適用於iPhone和iPad，需要iOS 26或以上版本</p>
+                    </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span>© 2026 Sixi Luo. 保留所有權利。</span>
+            <nav>
+                <a href="mailto:support@sixiluo.com">聯絡我</a>
+                <a href="../privacy/traditionalchinese">隱私權政策</a>
+                <a href="../terms-of-service-traditionalchinese">使用條款</a>
+            </nav>
+        </div>
+        <nav class="container language-links" aria-label="語言">
+            <a href="../" data-lang="en" hreflang="en" lang="en">English</a>
+            <a href="../zh/" data-lang="zh" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+            <a href="../ja/" data-lang="ja" hreflang="ja" lang="ja">日本語</a>
+            <a href="../ko/" data-lang="ko" hreflang="ko" lang="ko">한국어</a>
+            <a href="../de/" data-lang="de" hreflang="de" lang="de">Deutsch</a>
+            <a href="../fr/" data-lang="fr" hreflang="fr" lang="fr">Français</a>
+            <a href="../es/" data-lang="es" hreflang="es" lang="es">Español</a>
+            <a href="../it/" data-lang="it" hreflang="it" lang="it">Italiano</a>
+            <a href="../pt-br/" data-lang="pt-br" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
+            <a href="../ru/" data-lang="ru" hreflang="ru" lang="ru">Русский</a>
+            <a href="../ar/" data-lang="ar" hreflang="ar" lang="ar">العربية</a>
+        </nav>
+        <p class="container legal">Apple、Apple標誌、iPhone、iPad和iCloud是Apple Inc.在美國及其他國家和地區註冊的商標。App Store是Apple Inc.的服務標章。</p>
+    </footer>
+
+    <script src="../scripts/site.js"></script>
+</body>
+
+</html>

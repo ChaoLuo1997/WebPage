@@ -1,0 +1,163 @@
+{
+  "title": "Randlet – Não consegue decidir? Deixe com a sorte",
+  "description": "O Randlet decide com roleta, letreiro, raspadinha, gacha, dados, cara ou coroa e números aleatórios. Escreva as opções, sorteie uma vez e convide amigos para sortear também.",
+  "ogDescription": "Sete jeitos de escolher, e os amigos também podem sortear.",
+  "app": "Randlet",
+  "navTools": "Ferramentas",
+  "navInvites": "Convites",
+  "heading": "Não consegue decidir?<br>Deixe com a sorte.",
+  "lead": "O que comer, aonde ir, quem começa. Coloque as opções no Randlet, gire a roleta e pronto: você tem uma resposta.",
+  "requires": "Para iPhone e iPad. Requer o iOS 26 ou posterior.",
+  "again": "De novo",
+  "spinning": "Girando…",
+  "wheelLabel": "Uma roleta para girar, com 8 opções",
+  "wheel": [
+    "Churrasco",
+    "Pizza",
+    "Hambúrguer",
+    "Feijoada",
+    "Strogonoff",
+    "Sushi",
+    "Moqueca",
+    "Yakisoba"
+  ],
+  "question": "O que vamos comer?",
+  "start": "Iniciar",
+  "toolsTitle": "Sete ferramentas, todas grátis",
+  "toolsText": "Toque em um cartão e sorteie agora mesmo.",
+  "tools": {
+    "wheel": {
+      "options": "Churrasco|Pizza|Hambúrguer|Feijoada|Strogonoff|Sushi|Moqueca|Yakisoba",
+      "name": "Roleta",
+      "slip": "O que Comer · 12"
+    },
+    "marquee": {
+      "options": "Brigadeiro|Pudim|Bolo de Cenoura|Sorvete|Açaí|Mousse de Maracujá|Pavê|Quindim",
+      "name": "Letreiro",
+      "slip": "Qual Sobremesa · 12"
+    },
+    "scratch": {
+      "options": "Ação|Comédia|Ficção Científica|Suspense|Terror|Romance|Animação|Documentário",
+      "name": "Raspadinha",
+      "slip": "O que Assistir · 12"
+    },
+    "gacha": {
+      "options": "Praia|Cinema|Shopping|Barzinho|Churrasco|Passear no Parque|Trilha|Cachoeira",
+      "name": "Gacha",
+      "slip": "Para Onde Ir · 18"
+    },
+    "dice": {
+      "name": "Dados",
+      "slip": "2 dados"
+    },
+    "coin": {
+      "options": "Cara|Coroa",
+      "name": "Cara ou coroa",
+      "slip": "50/50"
+    },
+    "number": {
+      "name": "Números",
+      "slip": "1 – 100"
+    }
+  },
+  "templatesTitle": "Um modelo, quatro jeitos de sortear",
+  "templatesText": "Escreva as opções uma vez e use na roleta, no letreiro, na raspadinha e no gacha. Os temas mais comuns já vêm prontos, ou crie os seus e dê um peso a cada opção.",
+  "alts": {
+    "wheel": "A roleta parada em “Feijoada”",
+    "marquee": "O letreiro parado em “Pizza”",
+    "scratch": "Uma raspadinha revelando “Hambúrguer”",
+    "gacha": "Uma cápsula aberta com “Moqueca” dentro",
+    "history": "Histórico e dados com o total e os resultados de hoje",
+    "share": "A página de compartilhamento com um cartão que diz “Pizza”"
+  },
+  "invites": {
+    "title": "Você define as opções.<br>A outra pessoa sorteia.",
+    "lead": "Presente de aniversário, planos para o fim de semana, quem lava a louça. Envie um convite e deixe a escolha nas mãos dela.",
+    "steps": [
+      {
+        "title": "Você define as opções",
+        "text": "Escolha um modelo e uma ferramenta e, se quiser, escreva uma mensagem."
+      },
+      {
+        "title": "A outra pessoa sorteia",
+        "text": "Envie o link a uma pessoa. Ela abre no próprio dispositivo e sorteia. O sorteio não pode ser refeito."
+      },
+      {
+        "title": "O resultado chega até você",
+        "text": "Ele aparece em Convites. Com as notificações ativadas, você fica sabendo na hora."
+      }
+    ],
+    "note": "Vocês dois precisam ter o Randlet e estar conectados ao iCloud."
+  },
+  "letter": {
+    "from": "<b>Seu</b> convite",
+    "message": "Seu presente, você escolhe!",
+    "draws": "1 sorteio",
+    "mayDraw": "Pode sair · 6",
+    "options": [
+      "Câmera",
+      "Brincos",
+      "Bolsa",
+      "Perfume",
+      "Relógio",
+      "Cachecol"
+    ]
+  },
+  "history": {
+    "title": "Todo resultado fica salvo",
+    "text": "O que saiu e qual ferramenta você mais usa: está tudo no Histórico."
+  },
+  "share": {
+    "title": "Envie o resultado",
+    "text": "Escolha um dos quatro estilos de cartão e compartilhe com quem está esperando."
+  },
+  "facts": [
+    {
+      "title": "Sem cadastro",
+      "text": "Abra e sorteie. Não há conta para criar."
+    },
+    {
+      "title": "Sem anúncios nem rastreamento",
+      "text": "E sem análise de terceiros."
+    },
+    {
+      "title": "Seus dados são seus",
+      "text": "Modelos e histórico ficam no seu dispositivo e, se você ativar a sincronização, no seu próprio iCloud."
+    }
+  ],
+  "pro": {
+    "title": "Comece grátis e desbloqueie mais se precisar",
+    "text": "O Randlet Pro é uma compra única. Sem assinatura.",
+    "free": "Grátis",
+    "freeItems": [
+      "Todas as sete ferramentas",
+      "Todos os modelos incluídos",
+      "1 modelo personalizado",
+      "1 convite aberto por vez",
+      "Histórico e dados"
+    ],
+    "name": "Randlet Pro",
+    "price": "Compra única",
+    "items": [
+      "Modelos personalizados ilimitados",
+      "Convites ilimitados",
+      "Sincronização do iCloud para modelos, histórico e ajustes",
+      "Cartões sem marca-d’água",
+      "Compartilhamento Familiar"
+    ]
+  },
+  "closing": "Na próxima dúvida, é só girar",
+  "footer": {
+    "rights": "© 2026 Sixi Luo. Todos os direitos reservados.",
+    "contact": "Contato",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos de Uso",
+    "trademarks": "Apple, o logotipo da Apple, iPhone, iPad e iCloud são marcas comerciais da Apple Inc., registradas nos EUA e em outros países e regiões. App Store é uma marca de serviço da Apple Inc."
+  },
+  "getApp": {
+    "soon": "Em breve na App Store",
+    "badge": "Baixar na App Store",
+    "download": "Baixar"
+  },
+  "language": "Idioma"
+}

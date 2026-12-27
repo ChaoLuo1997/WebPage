@@ -1,0 +1,163 @@
+{
+  "title": "Randlet – Non sai decidere? Affidati al caso",
+  "description": "Randlet decide con ruota, tabellone luminoso, gratta e vinci, gacha, dadi, testa o croce e numeri casuali. Scrivi le opzioni, estrai una volta e invita gli amici a estrarre.",
+  "ogDescription": "Sette modi per scegliere, e possono estrarre anche gli amici.",
+  "app": "Randlet",
+  "navTools": "Strumenti",
+  "navInvites": "Inviti",
+  "heading": "Non sai decidere?<br>Affidati al caso.",
+  "lead": "Cosa mangiare, dove andare, chi comincia. Metti le opzioni in Randlet, fai girare la ruota e hai la risposta.",
+  "requires": "Per iPhone e iPad. Richiede iOS 26 o versioni successive.",
+  "again": "Di nuovo",
+  "spinning": "Rotazione…",
+  "wheelLabel": "Una ruota da far girare, con 8 opzioni",
+  "wheel": [
+    "Pasta",
+    "Pizza",
+    "Risotto",
+    "Piadina",
+    "Cotoletta",
+    "Sushi",
+    "Grigliata",
+    "Parmigiana"
+  ],
+  "question": "Cosa si mangia?",
+  "start": "Avvia",
+  "toolsTitle": "Sette strumenti, tutti gratis",
+  "toolsText": "Tocca una scheda ed estrai subito.",
+  "tools": {
+    "wheel": {
+      "options": "Pasta|Pizza|Risotto|Piadina|Cotoletta|Sushi|Grigliata|Parmigiana",
+      "name": "Ruota",
+      "slip": "Cosa mangiare · 12"
+    },
+    "marquee": {
+      "options": "Olive|Patatine|Taralli|Bruschette|Focaccia|Salumi|Formaggi|Pizzette",
+      "name": "Tabellone",
+      "slip": "Stuzzichini · 12"
+    },
+    "scratch": {
+      "options": "Azione|Commedia|Fantascienza|Giallo|Thriller|Horror|Romantico|Animazione",
+      "name": "Gratta e Vinci",
+      "slip": "Cosa guardare · 12"
+    },
+    "gacha": {
+      "options": "Cinema|Mare|Montagna|Mostra|Mercatino|Giro in centro|Gita in un borgo|Agriturismo",
+      "name": "Gacha",
+      "slip": "Dove andare · 18"
+    },
+    "dice": {
+      "name": "Dadi",
+      "slip": "2 dadi"
+    },
+    "coin": {
+      "options": "Testa|Croce",
+      "name": "Testa o Croce",
+      "slip": "50/50"
+    },
+    "number": {
+      "name": "Numeri",
+      "slip": "1 – 100"
+    }
+  },
+  "templatesTitle": "Un modello, quattro modi di estrarre",
+  "templatesText": "Scrivi le opzioni una volta sola e usale con ruota, tabellone, gratta e vinci e gacha. I temi più comuni sono già pronti, oppure crea i tuoi e dai a ogni opzione il suo peso.",
+  "alts": {
+    "wheel": "La ruota ferma su “Cotoletta”",
+    "marquee": "Il tabellone fermo su “Sushi”",
+    "scratch": "Un gratta e vinci che rivela “Parmigiana”",
+    "gacha": "Una capsula aperta con “Sushi” all’interno",
+    "history": "Cronologia e dati, con il totale e i risultati di oggi",
+    "share": "La pagina di condivisione con una scheda che dice “Pizza”"
+  },
+  "invites": {
+    "title": "Tu scegli le opzioni.<br>L’altra persona estrae.",
+    "lead": "Un regalo di compleanno, i piani per il weekend, chi lava i piatti. Invia un invito e lascia la scelta nelle sue mani.",
+    "steps": [
+      {
+        "title": "Tu scegli le opzioni",
+        "text": "Scegli un modello e uno strumento e, se vuoi, aggiungi un messaggio."
+      },
+      {
+        "title": "L’altra persona estrae",
+        "text": "Invia il link a una persona. Lo apre sul suo dispositivo ed estrae. Un’estrazione non si può ripetere."
+      },
+      {
+        "title": "Il risultato arriva a te",
+        "text": "Compare in Inviti. Con le notifiche attive, lo sai subito dopo l’estrazione."
+      }
+    ],
+    "note": "Entrambi dovete avere Randlet e aver effettuato l’accesso a iCloud."
+  },
+  "letter": {
+    "from": "Il <b>tuo</b> invito",
+    "message": "Il tuo regalo, scegli tu!",
+    "draws": "1 estrazione",
+    "mayDraw": "Può uscire · 6",
+    "options": [
+      "Fotocamera",
+      "Orecchini",
+      "Borsa",
+      "Profumo",
+      "Orologio",
+      "Sciarpa"
+    ]
+  },
+  "history": {
+    "title": "Ogni risultato resta salvato",
+    "text": "Cosa è uscito e quale strumento usi di più: è tutto nella cronologia."
+  },
+  "share": {
+    "title": "Invia il risultato",
+    "text": "Scegli uno dei quattro stili di scheda e condividila con chi aspetta."
+  },
+  "facts": [
+    {
+      "title": "Nessuna registrazione",
+      "text": "Apri ed estrai. Non c’è alcun account da creare."
+    },
+    {
+      "title": "Niente pubblicità né tracciamento",
+      "text": "E nessuna analisi di terze parti."
+    },
+    {
+      "title": "I tuoi dati restano tuoi",
+      "text": "Modelli e cronologia sono sul tuo dispositivo e, se attivi la sincronizzazione, nel tuo iCloud."
+    }
+  ],
+  "pro": {
+    "title": "Inizia gratis, sblocca di più se ti serve",
+    "text": "Randlet Pro è un acquisto unico. Nessun abbonamento.",
+    "free": "Gratis",
+    "freeItems": [
+      "Tutti e sette gli strumenti",
+      "Tutti i modelli inclusi",
+      "1 modello personalizzato",
+      "1 invito aperto alla volta",
+      "Cronologia e dati"
+    ],
+    "name": "Randlet Pro",
+    "price": "Acquisto unico",
+    "items": [
+      "Modelli personalizzati illimitati",
+      "Inviti illimitati",
+      "Sincronizzazione iCloud di modelli, cronologia e impostazioni",
+      "Schede condivise senza filigrana",
+      "Condivisione “In famiglia”"
+    ]
+  },
+  "closing": "La prossima volta che non sai decidere, falla girare",
+  "footer": {
+    "rights": "© 2026 Sixi Luo. Tutti i diritti riservati.",
+    "contact": "Contatti",
+    "privacy": "Informativa sulla privacy",
+    "terms": "Condizioni d’uso",
+    "trademarks": "Apple, il logo Apple, iPhone, iPad e iCloud sono marchi di Apple Inc., registrati negli Stati Uniti e in altri Paesi e regioni. App Store è un marchio di servizio di Apple Inc."
+  },
+  "getApp": {
+    "soon": "Presto su App Store",
+    "badge": "Scarica su App Store",
+    "download": "Scarica"
+  },
+  "language": "Lingua"
+}

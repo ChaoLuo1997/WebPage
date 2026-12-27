@@ -9,11 +9,19 @@
     <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
     <title>小随机 - 选不出来？交给它</title>
     <meta name="description" content="小随机把选择交给转盘、跑马灯、刮刮卡、扭蛋机、骰子、硬币和随机数。写好选项，抽一次就有答案，还能邀请朋友来抽。">
-    <!-- Once Randlet is on the App Store: set APP_STORE_ID in scripts/site.js and add
-         <meta name="apple-itunes-app" content="app-id=…"> here, on both pages. -->
     <link rel="canonical" href="https://app.sixiluo.com/randlet/zh/">
     <link rel="alternate" hreflang="en" href="https://app.sixiluo.com/randlet/">
     <link rel="alternate" hreflang="zh-Hans" href="https://app.sixiluo.com/randlet/zh/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://app.sixiluo.com/randlet/zh-hant/">
+    <link rel="alternate" hreflang="ja" href="https://app.sixiluo.com/randlet/ja/">
+    <link rel="alternate" hreflang="ko" href="https://app.sixiluo.com/randlet/ko/">
+    <link rel="alternate" hreflang="de" href="https://app.sixiluo.com/randlet/de/">
+    <link rel="alternate" hreflang="fr" href="https://app.sixiluo.com/randlet/fr/">
+    <link rel="alternate" hreflang="es" href="https://app.sixiluo.com/randlet/es/">
+    <link rel="alternate" hreflang="it" href="https://app.sixiluo.com/randlet/it/">
+    <link rel="alternate" hreflang="pt-BR" href="https://app.sixiluo.com/randlet/pt-br/">
+    <link rel="alternate" hreflang="ru" href="https://app.sixiluo.com/randlet/ru/">
+    <link rel="alternate" hreflang="ar" href="https://app.sixiluo.com/randlet/ar/">
     <link rel="alternate" hreflang="x-default" href="https://app.sixiluo.com/randlet/">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://app.sixiluo.com/randlet/zh/">
@@ -26,7 +34,7 @@
     <link rel="stylesheet" href="../styles/site.css">
 </head>
 
-<body data-store="https://apps.apple.com/cn/app/id">
+<body>
     <header class="nav">
         <div class="container nav-inner">
             <a class="brand" href="./"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/icon-dark.png"><img src="../images/icon-light.png" width="36" height="36" alt=""></picture>小随机</a>
@@ -34,8 +42,22 @@
                 <a class="hide-sm" href="#tools">工具</a>
                 <a class="hide-sm" href="#invites">邀请</a>
                 <a class="hide-sm" href="#pro">Pro</a>
-                <a href="../" data-lang="en" hreflang="en" lang="en">English</a>
-                <a class="get" data-store-link hidden target="_blank" rel="noopener">下载</a>
+                <details class="languages">
+                    <summary aria-label="语言: 简体中文">简体中文</summary>
+                    <div>
+                        <a href="../" data-lang="en" hreflang="en" lang="en">English</a>
+                        <a href="../zh-hant/" data-lang="zh-hant" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+                        <a href="../ja/" data-lang="ja" hreflang="ja" lang="ja">日本語</a>
+                        <a href="../ko/" data-lang="ko" hreflang="ko" lang="ko">한국어</a>
+                        <a href="../de/" data-lang="de" hreflang="de" lang="de">Deutsch</a>
+                        <a href="../fr/" data-lang="fr" hreflang="fr" lang="fr">Français</a>
+                        <a href="../es/" data-lang="es" hreflang="es" lang="es">Español</a>
+                        <a href="../it/" data-lang="it" hreflang="it" lang="it">Italiano</a>
+                        <a href="../pt-br/" data-lang="pt-br" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
+                        <a href="../ru/" data-lang="ru" hreflang="ru" lang="ru">Русский</a>
+                        <a href="../ar/" data-lang="ar" hreflang="ar" lang="ar">العربية</a>
+                    </div>
+                </details>
             </nav>
         </div>
     </header>
@@ -47,8 +69,7 @@
                     <h1>选不出来？<br>交给它。</h1>
                     <p class="lead">吃什么、去哪玩、谁先来。把选项写进小随机，转一下就有答案。</p>
                     <div class="get-app">
-                        <p class="soon" data-soon>即将登陆App Store</p>
-                        <a class="badge" data-store-link hidden target="_blank" rel="noopener"><img src="../images/badge-zh.svg" alt="在App Store下载" height="54"></a>
+                        <p class="soon">即将登陆App Store</p>
                         <p class="req">适用于iPhone和iPad，需要iOS 26或更高版本</p>
                     </div>
                 </div>
@@ -225,8 +246,7 @@
             <div class="container">
                 <h2>下次选不出来，转一下</h2>
                 <div class="get-app">
-                        <p class="soon" data-soon>即将登陆App Store</p>
-                        <a class="badge" data-store-link hidden target="_blank" rel="noopener"><img src="../images/badge-zh.svg" alt="在App Store下载" height="54"></a>
+                        <p class="soon">即将登陆App Store</p>
                         <p class="req">适用于iPhone和iPad，需要iOS 26或更高版本</p>
                     </div>
             </div>
@@ -240,9 +260,21 @@
                 <a href="mailto:support@sixiluo.com">联系我</a>
                 <a href="../privacy/simplifiedchinese">隐私政策</a>
                 <a href="../terms-of-service-simplifiedchinese">使用条款</a>
-                <a href="../" data-lang="en" hreflang="en" lang="en">English</a>
             </nav>
         </div>
+        <nav class="container language-links" aria-label="语言">
+            <a href="../" data-lang="en" hreflang="en" lang="en">English</a>
+            <a href="../zh-hant/" data-lang="zh-hant" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+            <a href="../ja/" data-lang="ja" hreflang="ja" lang="ja">日本語</a>
+            <a href="../ko/" data-lang="ko" hreflang="ko" lang="ko">한국어</a>
+            <a href="../de/" data-lang="de" hreflang="de" lang="de">Deutsch</a>
+            <a href="../fr/" data-lang="fr" hreflang="fr" lang="fr">Français</a>
+            <a href="../es/" data-lang="es" hreflang="es" lang="es">Español</a>
+            <a href="../it/" data-lang="it" hreflang="it" lang="it">Italiano</a>
+            <a href="../pt-br/" data-lang="pt-br" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
+            <a href="../ru/" data-lang="ru" hreflang="ru" lang="ru">Русский</a>
+            <a href="../ar/" data-lang="ar" hreflang="ar" lang="ar">العربية</a>
+        </nav>
         <p class="container legal">Apple、Apple标志、iPhone、iPad和iCloud是Apple Inc.在美国及其他国家和地区注册的商标。App Store是Apple Inc.的服务商标。</p>
     </footer>
 

@@ -1,19 +1,16 @@
 (function () {
-    // Randlet's App Store ID (the number in its App Store link). While it is empty the pages say
-    // "coming soon"; filling it in shows the App Store badges and the Download button instead.
-    var APP_STORE_ID = "";
+    // The language menu closes when anything outside it is clicked, or with Escape.
+    var languages = document.querySelector(".languages");
+    document.addEventListener("click", function (event) {
+        if (!languages.contains(event.target)) languages.open = false;
+    });
+    languages.addEventListener("keydown", function (event) {
+        if (event.key !== "Escape" || !languages.open) return;
+        languages.open = false;
+        languages.querySelector("summary").focus();
+    });
 
-    if (APP_STORE_ID) {
-        document.querySelectorAll("[data-store-link]").forEach(function (link) {
-            link.href = document.body.dataset.store + APP_STORE_ID;
-            link.hidden = false;
-        });
-        document.querySelectorAll("[data-soon]").forEach(function (el) {
-            el.hidden = true;
-        });
-    }
-
-    // Remember a language picked from the switcher so the root page stops auto-redirecting.
+    // Remember a language picked from the menu: the root page opens it from then on.
     document.querySelectorAll("[data-lang]").forEach(function (link) {
         link.addEventListener("click", function () {
             try {

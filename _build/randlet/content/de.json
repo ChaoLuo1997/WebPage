@@ -1,0 +1,163 @@
+{
+  "title": "Randlet – Unentschlossen? Lass den Zufall wählen",
+  "description": "Randlet entscheidet mit Glücksrad, Lauflicht, Rubbellosen, Gacha, Würfeln, Münzwurf und Zufallszahlen. Optionen eintragen, einmal ziehen, fertig – und auch Freunde können ziehen.",
+  "ogDescription": "Sieben Arten zu wählen, und Freunde können mitziehen.",
+  "app": "Randlet",
+  "navTools": "Tools",
+  "navInvites": "Einladungen",
+  "heading": "Unentschlossen?<br>Lass den Zufall wählen.",
+  "lead": "Was essen, wohin gehen, wer fängt an? Trag die Optionen in Randlet ein, dreh einmal, und du hast eine Antwort.",
+  "requires": "Für iPhone und iPad. Erfordert iOS 26 oder neuer.",
+  "again": "Nochmal",
+  "spinning": "Dreht …",
+  "wheelLabel": "Ein Glücksrad zum Drehen mit 8 Optionen",
+  "wheel": [
+    "Döner",
+    "Pizza",
+    "Burger",
+    "Schnitzel",
+    "Spaghetti",
+    "Sushi",
+    "Käsespätzle",
+    "Currywurst"
+  ],
+  "question": "Was gibt’s heute?",
+  "start": "Start",
+  "toolsTitle": "Sieben Tools, alle gratis",
+  "toolsText": "Tippe auf eine Karte und zieh sofort.",
+  "tools": {
+    "wheel": {
+      "options": "Döner|Pizza|Burger|Schnitzel|Spaghetti|Sushi|Käsespätzle|Currywurst",
+      "name": "Glücksrad",
+      "slip": "Was essen · 12"
+    },
+    "marquee": {
+      "options": "Filterkaffee|Cappuccino|Latte Macchiato|Milchkaffee|Espresso|Café Crème|Flat White|Eiskaffee",
+      "name": "Lauflicht",
+      "slip": "Kaffee bestellen · 12"
+    },
+    "scratch": {
+      "options": "Action|Komödie|Sci-Fi|Krimi|Thriller|Horror|Liebesfilm|Animationsfilm",
+      "name": "Rubbellos",
+      "slip": "Was schauen · 12"
+    },
+    "gacha": {
+      "options": "Kino|Wandern|Radtour|Museum|An den See|Biergarten|Flohmarkt|Therme",
+      "name": "Gacha",
+      "slip": "Wohin heute · 18"
+    },
+    "dice": {
+      "name": "Würfel",
+      "slip": "2 Würfel"
+    },
+    "coin": {
+      "options": "Kopf|Zahl",
+      "name": "Münzwurf",
+      "slip": "50/50"
+    },
+    "number": {
+      "name": "Zufallszahl",
+      "slip": "1 – 100"
+    }
+  },
+  "templatesTitle": "Eine Vorlage, vier Arten zu ziehen",
+  "templatesText": "Schreib deine Optionen einmal und nutze sie für Glücksrad, Lauflicht, Rubbellos und Gacha. Beliebte Themen sind schon da. Oder du schreibst eigene und gewichtest jede Option.",
+  "alts": {
+    "wheel": "Das Glücksrad steht auf „Pizza“",
+    "marquee": "Das Lauflicht steht auf „Sushi“",
+    "scratch": "Ein Rubbellos mit „Spaghetti“",
+    "gacha": "Eine offene Kapsel mit „Currywurst“",
+    "history": "Verlauf & Statistik mit der Gesamtzahl und den Ergebnissen von heute",
+    "share": "„Ergebnis teilen“ mit einer Karte, auf der „Pizza“ steht"
+  },
+  "invites": {
+    "title": "Du legst die Optionen fest.<br>Jemand anderes zieht.",
+    "lead": "Geburtstagsgeschenk, Wochenendpläne, wer den Abwasch macht: Verschick eine Einladung und gib die Entscheidung aus der Hand.",
+    "steps": [
+      {
+        "title": "Du legst die Optionen fest",
+        "text": "Wähle eine Vorlage und ein Tool und schreib gern eine Nachricht dazu."
+      },
+      {
+        "title": "Jemand anderes zieht",
+        "text": "Sende den Link an eine Person. Sie öffnet ihn auf ihrem Gerät und zieht. Wiederholen geht nicht."
+      },
+      {
+        "title": "Du erfährst das Ergebnis",
+        "text": "Es erscheint unter „Einladungen“. Mit Mitteilungen erfährst du es sofort nach dem Ziehen."
+      }
+    ],
+    "note": "Ihr braucht beide Randlet und müsst bei iCloud angemeldet sein."
+  },
+  "letter": {
+    "from": "<b>Deine</b> Einladung",
+    "message": "Dein Geschenk – du ziehst!",
+    "draws": "1× ziehen",
+    "mayDraw": "Mögliche Ergebnisse · 6",
+    "options": [
+      "Kamera",
+      "Ohrringe",
+      "Handtasche",
+      "Parfüm",
+      "Uhr",
+      "Schal"
+    ]
+  },
+  "history": {
+    "title": "Jedes Ergebnis bleibt",
+    "text": "Was gezogen wurde und welches Tool du am häufigsten nutzt, steht im Verlauf."
+  },
+  "share": {
+    "title": "Verschick das Ergebnis",
+    "text": "Wähle einen von vier Kartenstilen und teile ihn mit allen, die warten."
+  },
+  "facts": [
+    {
+      "title": "Keine Anmeldung",
+      "text": "Öffnen und ziehen. Du brauchst kein Konto."
+    },
+    {
+      "title": "Keine Werbung, kein Tracking",
+      "text": "Und keine Analyse durch Dritte."
+    },
+    {
+      "title": "Deine Daten bleiben deine",
+      "text": "Vorlagen und Verlauf liegen auf deinem Gerät und, wenn du die Synchronisierung einschaltest, in deiner eigenen iCloud."
+    }
+  ],
+  "pro": {
+    "title": "Gratis starten, bei Bedarf mehr freischalten",
+    "text": "Randlet Pro ist ein Einmalkauf. Kein Abo.",
+    "free": "Gratis",
+    "freeItems": [
+      "Alle sieben Tools",
+      "Alle Standardvorlagen",
+      "1 eigene Vorlage",
+      "1 offene Einladung gleichzeitig",
+      "Verlauf und Statistik"
+    ],
+    "name": "Randlet Pro",
+    "price": "Einmalkauf",
+    "items": [
+      "Unbegrenzt eigene Vorlagen",
+      "Unbegrenzt einladen",
+      "iCloud-Sync für Vorlagen, Verlauf und Einstellungen",
+      "Ergebniskarten ohne Wasserzeichen",
+      "Familienfreigabe"
+    ]
+  },
+  "closing": "Wieder unentschlossen? Einfach drehen",
+  "footer": {
+    "rights": "© 2026 Sixi Luo. Alle Rechte vorbehalten.",
+    "contact": "Kontakt",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "trademarks": "Apple, das Apple-Logo, iPhone, iPad und iCloud sind Marken der Apple Inc., eingetragen in den USA und weiteren Ländern und Regionen. App Store ist eine Dienstleistungsmarke der Apple Inc."
+  },
+  "getApp": {
+    "soon": "Bald im App Store",
+    "badge": "Laden im App Store",
+    "download": "Laden"
+  },
+  "language": "Sprache"
+}
