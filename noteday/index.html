@@ -13,6 +13,17 @@
     <link rel="canonical" href="https://app.sixiluo.com/noteday/">
     <link rel="alternate" hreflang="en" href="https://app.sixiluo.com/noteday/">
     <link rel="alternate" hreflang="zh-Hans" href="https://app.sixiluo.com/noteday/zh/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://app.sixiluo.com/noteday/zh-hant/">
+    <link rel="alternate" hreflang="ja" href="https://app.sixiluo.com/noteday/ja/">
+    <link rel="alternate" hreflang="ko" href="https://app.sixiluo.com/noteday/ko/">
+    <link rel="alternate" hreflang="de" href="https://app.sixiluo.com/noteday/de/">
+    <link rel="alternate" hreflang="fr" href="https://app.sixiluo.com/noteday/fr/">
+    <link rel="alternate" hreflang="es" href="https://app.sixiluo.com/noteday/es/">
+    <link rel="alternate" hreflang="it" href="https://app.sixiluo.com/noteday/it/">
+    <link rel="alternate" hreflang="pt-BR" href="https://app.sixiluo.com/noteday/pt-br/">
+    <link rel="alternate" hreflang="id" href="https://app.sixiluo.com/noteday/id/">
+    <link rel="alternate" hreflang="vi" href="https://app.sixiluo.com/noteday/vi/">
+    <link rel="alternate" hreflang="th" href="https://app.sixiluo.com/noteday/th/">
     <link rel="alternate" hreflang="x-default" href="https://app.sixiluo.com/noteday/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Noteday – Record every day worth remembering">
@@ -23,12 +34,16 @@
     <link rel="apple-touch-icon" href="./images/apple-touch-icon.png">
     <link rel="stylesheet" href="./styles/site.css">
     <script>
-        // First visit from a Chinese-language browser: go to the Chinese page.
+        // The first visit goes to the page in the browser's language, a later one to the language
+        // picked from the menu.
         (function () {
             try {
-                var saved = localStorage.getItem("noteday-lang");
-                var lang = (navigator.languages && navigator.languages[0]) || navigator.language || "";
-                if (!saved && /^zh/i.test(lang)) location.replace("./zh/");
+                var folders = ["zh", "zh-hant", "ja", "ko", "de", "fr", "es", "it", "pt-br", "id", "vi", "th"];
+                var lang = ((navigator.languages && navigator.languages[0]) || navigator.language || "").toLowerCase();
+                var folder = localStorage.getItem("noteday-lang");
+                if (!folder && /^zh/.test(lang)) folder = /hant|-(tw|hk|mo)/.test(lang) ? "zh-hant" : "zh";
+                if (!folder) folder = lang.split("-")[0].replace("pt", "pt-br");
+                if (folders.indexOf(folder) >= 0) location.replace("./" + folder + "/" + location.hash);
             } catch (e) {}
         })();
     </script>
@@ -44,7 +59,23 @@
             <nav class="nav-links">
                 <a class="hide-sm" href="#features">Features</a>
                 <a class="hide-sm" href="#pro">Pro</a>
-                <a class="lang" href="./zh/" data-lang="zh" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+                <details class="languages">
+                    <summary aria-label="Language: English"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3.5 9h17M3.5 15h17"/></svg><span>English</span></summary>
+                    <div>
+                        <a href="./zh/" data-lang="zh" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+                        <a href="./zh-hant/" data-lang="zh-hant" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+                        <a href="./ja/" data-lang="ja" hreflang="ja" lang="ja">日本語</a>
+                        <a href="./ko/" data-lang="ko" hreflang="ko" lang="ko">한국어</a>
+                        <a href="./de/" data-lang="de" hreflang="de" lang="de">Deutsch</a>
+                        <a href="./fr/" data-lang="fr" hreflang="fr" lang="fr">Français</a>
+                        <a href="./es/" data-lang="es" hreflang="es" lang="es">Español</a>
+                        <a href="./it/" data-lang="it" hreflang="it" lang="it">Italiano</a>
+                        <a href="./pt-br/" data-lang="pt-br" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
+                        <a href="./id/" data-lang="id" hreflang="id" lang="id">Bahasa Indonesia</a>
+                        <a href="./vi/" data-lang="vi" hreflang="vi" lang="vi">Tiếng Việt</a>
+                        <a href="./th/" data-lang="th" hreflang="th" lang="th">ไทย</a>
+                    </div>
+                </details>
                 <a class="get" href="https://apps.apple.com/app/id1545736323" target="_blank" rel="noopener">Download</a>
             </nav>
         </div>
@@ -216,7 +247,6 @@
                 <a href="mailto:support@sixiluo.com">Contact</a>
                 <a href="./privacy/english">Privacy Policy</a>
                 <a href="./terms-of-service">Terms of Use</a>
-                <a href="./zh/" data-lang="zh" lang="zh-Hans">简体中文</a>
             </nav>
         </div>
         <p class="container legal">Apple, the Apple logo, iPhone, iPad and iCloud are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>

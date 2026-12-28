@@ -1,0 +1,110 @@
+{
+  "language": "Langue",
+  "meta": {
+    "title": "Noteday – Comptes à rebours, dates importantes et anniversaires",
+    "description": "Noteday garde la trace de chaque jour qui compte : comptes à rebours, dates importantes et anniversaires, avec rappels, widgets et synchronisation iCloud.",
+    "ogTitle": "Noteday – Gardez une trace de chaque jour qui mérite d’être retenu",
+    "ogDescription": "Comptes à rebours, dates importantes et anniversaires, avec rappels, widgets et synchronisation iCloud."
+  },
+  "nav": {
+    "features": "Fonctionnalités"
+  },
+  "getApp": {
+    "download": "Télécharger",
+    "badge": "Télécharger dans l’App Store"
+  },
+  "hero": {
+    "icon": "Icône de l’app Noteday",
+    "kicker": "Comptes à rebours · Dates importantes · Anniversaires",
+    "title": "Gardez une trace de chaque jour qui mérite d’être retenu",
+    "lead": "Choisissez simplement une date. Noteday affiche combien de jours il reste ou depuis combien de temps elle est passée, et vous la rappelle avant qu’elle n’arrive.",
+    "screenshot": "Écran d’accueil de Noteday avec une liste d’événements colorés"
+  },
+  "features": {
+    "eyebrow": "Fonctionnalités",
+    "title": "Simple à utiliser. Agréable à regarder.",
+    "lead": "Tout ce qu’il faut pour garder près de vous les jours qui comptent."
+  },
+  "count": {
+    "title": "Jours restants ou écoulés, automatiquement",
+    "text": "Pas besoin de choisir entre compte à rebours et compteur. Choisissez une date, Noteday s’occupe du reste.",
+    "items": [
+      "Calendriers grégorien et lunaire chinois",
+      "Répétition quotidienne, hebdomadaire, mensuelle, annuelle ou selon le jour de la semaine",
+      "Notes avec texte et photos"
+    ],
+    "screenshot": "Détails de l’événement « Mon anniversaire », dans 180 jours"
+  },
+  "reminders": {
+    "title": "Ne manquez aucun jour",
+    "text": "Rappels quotidiens, anticipés et de lieu, et Activités en direct sur l’écran verrouillé et dans la Dynamic Island.",
+    "notice": "Rappel d’événement",
+    "now": "maintenant",
+    "today": "« Mon anniversaire » a lieu aujourd’hui !",
+    "ago": "il y a 9 min",
+    "soon": "Plus que 7 jours avant « Nouvelle année »."
+  },
+  "widgets": {
+    "title": "Des widgets pour chaque écran",
+    "text": "Un seul événement, une liste d’événements, ou la progression du jour, de la semaine, du mois et de l’année.",
+    "list": "Widget de liste affichant plusieurs événements",
+    "eventMedium": "Widget d’événement moyen : « Mon premier jour », 10672 jours écoulés",
+    "progressMedium": "Widget moyen de progression du temps avec des anneaux pour l’année, le mois, la semaine et le jour",
+    "eventSmall": "Petit widget d’événement : « Mon anniversaire » dans 180 jours",
+    "progressSmall": "Petit widget de progression du temps : lundi, 46 % de la journée écoulés"
+  },
+  "timeline": {
+    "title": "Le passé et l’avenir d’un coup d’œil",
+    "text": "La Chronologie parcourt tous vos événements mois par mois. Le Calculateur de dates compte les jours entre deux dates.",
+    "screenshot": "Chronologie des événements regroupés par mois"
+  },
+  "style": {
+    "title": "Vos jours, votre style",
+    "text": "Catégories avec leurs propres icônes et couleurs, avatars, fonds, styles de liste, icônes de l’app et mode sombre."
+  },
+  "sync": {
+    "title": "Importer, synchroniser et partager",
+    "text": "Importez en un geste les anniversaires de Contacts et les événements de Calendrier, synchronisez votre iPhone et votre iPad avec iCloud, et partagez des événements avec vos proches."
+  },
+  "private": {
+    "title": "Vos données restent privées",
+    "text": "Ni inscription ni connexion. Vos données restent sur votre appareil et dans votre propre iCloud. Sauvegardez-les localement ou exportez-les en CSV et en images à tout moment."
+  },
+  "pricing": {
+    "eyebrow": "Version gratuite et Noteday Pro",
+    "title": "Gratuit pour commencer. Pro pour toujours.",
+    "lead": "Noteday Pro est un achat unique, valable pour toujours.",
+    "free": {
+      "title": "Gratuit",
+      "price": "Téléchargement gratuit",
+      "items": [
+        "Jusqu’à 5 événements",
+        "Rappels",
+        "Widgets d’un événement",
+        "Sauvegarde locale et export"
+      ]
+    },
+    "pro": {
+      "price": "Achat unique",
+      "items": [
+        "Événements illimités",
+        "Synchronisation iCloud et partage d’événements",
+        "Import de Calendrier et des anniversaires de Contacts",
+        "Images personnelles et fonds unis",
+        "Widgets de liste d’événements et de progression complète du temps",
+        "Images partagées sans filigrane"
+      ]
+    }
+  },
+  "cta": {
+    "title": "Certains jours méritent qu’on s’en souvienne",
+    "text": "Anniversaires, dates importantes, le jour de votre rencontre, un voyage tant attendu."
+  },
+  "footer": {
+    "rights": "© 2021–2026 Sixi Luo. Tous droits réservés.",
+    "contact": "Contact",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d’utilisation",
+    "trademarks": "Apple, le logo Apple, iPhone, iPad et iCloud sont des marques d’Apple Inc., déposées aux États-Unis et dans d’autres pays et régions. App Store est une marque de service d’Apple Inc."
+  }
+}

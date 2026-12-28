@@ -1,0 +1,110 @@
+{
+  "language": "Bahasa",
+  "meta": {
+    "title": "Noteday – Hitung Mundur, Hari Jadi &amp; Ulang Tahun",
+    "description": "Noteday mencatat setiap hari yang berarti: hitung mundur, hari jadi, dan ulang tahun, dengan pengingat, widget, dan sinkronisasi iCloud.",
+    "ogTitle": "Noteday – Catat setiap hari yang layak dikenang",
+    "ogDescription": "Hitung mundur, hari jadi, dan ulang tahun, dengan pengingat, widget, dan sinkronisasi iCloud."
+  },
+  "nav": {
+    "features": "Fitur"
+  },
+  "getApp": {
+    "download": "Unduh",
+    "badge": "Unduh di App Store"
+  },
+  "hero": {
+    "icon": "Ikon app Noteday",
+    "kicker": "Hitung Mundur · Hari Jadi · Ulang Tahun",
+    "title": "Catat setiap hari yang layak dikenang",
+    "lead": "Cukup pilih tanggal. Noteday menampilkan berapa hari lagi atau sudah berapa lama berlalu, dan mengingatkan Anda sebelum hari itu tiba.",
+    "screenshot": "Layar utama Noteday dengan daftar acara berwarna-warni"
+  },
+  "features": {
+    "eyebrow": "Fitur",
+    "title": "Mudah digunakan. Indah dipandang.",
+    "lead": "Semua yang Anda perlukan agar hari-hari berarti selalu dekat."
+  },
+  "count": {
+    "title": "Hitung mundur dan hitung maju, otomatis",
+    "text": "Tidak perlu memilih antara hitung mundur dan hitung maju. Pilih tanggal, Noteday mengurus sisanya.",
+    "items": [
+      "Kalender Masehi dan kalender lunar Tiongkok",
+      "Pengulangan harian, mingguan, bulanan, tahunan, atau berdasarkan hari dalam minggu",
+      "Tambahkan catatan berupa teks dan foto"
+    ],
+    "screenshot": "Detail acara “Ulang Tahunku”, 180 hari lagi"
+  },
+  "reminders": {
+    "title": "Jangan lewatkan satu hari pun",
+    "text": "Pengingat harian, pengingat lebih awal, dan pengingat lokasi, serta Aktivitas Langsung di Layar Terkunci dan Dynamic Island.",
+    "notice": "Pengingat Acara",
+    "now": "sekarang",
+    "today": "“Ulang Tahunku” berlangsung hari ini!",
+    "ago": "9 mnt lalu",
+    "soon": "Tersisa 7 hari hingga “Tahun Baru”."
+  },
+  "widgets": {
+    "title": "Widget untuk setiap layar",
+    "text": "Satu acara, daftar acara, atau seberapa banyak hari, minggu, bulan, dan tahun ini yang sudah berlalu.",
+    "list": "Widget daftar acara yang menampilkan beberapa acara",
+    "eventMedium": "Widget acara sedang: “Hari Aku Lahir”, sudah 10672 hari",
+    "progressMedium": "Widget progres waktu sedang dengan cincin tahun, bulan, minggu, dan hari",
+    "eventSmall": "Widget acara kecil: “Ulang Tahunku”, 180 hari lagi",
+    "progressSmall": "Widget progres waktu kecil: Senin, 46% hari berlalu"
+  },
+  "timeline": {
+    "title": "Masa lalu dan masa depan dalam sekejap",
+    "text": "Linimasa menelusuri semua acara Anda bulan demi bulan. Kalkulator Tanggal menghitung jumlah hari di antara dua tanggal.",
+    "screenshot": "Linimasa acara yang dikelompokkan per bulan"
+  },
+  "style": {
+    "title": "Hari Anda, gaya Anda",
+    "text": "Kategori dengan ikon dan warna sendiri, avatar, latar, gaya daftar, ikon app, dan Mode Gelap."
+  },
+  "sync": {
+    "title": "Impor, sinkronkan, dan bagikan",
+    "text": "Impor ulang tahun dari Kontak dan acara dari Kalender dengan sekali ketuk, sinkronkan antara iPhone dan iPad melalui iCloud, dan bagikan acara dengan keluarga dan teman."
+  },
+  "private": {
+    "title": "Data Anda tetap pribadi",
+    "text": "Tanpa daftar atau masuk. Data Anda tetap di perangkat dan di iCloud Anda sendiri. Cadangkan secara lokal atau ekspor sebagai CSV dan gambar kapan saja."
+  },
+  "pricing": {
+    "eyebrow": "Versi gratis dan Noteday Pro",
+    "title": "Mulai gratis. Pro selamanya.",
+    "lead": "Noteday Pro cukup dibeli sekali dan berlaku selamanya.",
+    "free": {
+      "title": "Gratis",
+      "price": "Unduhan gratis",
+      "items": [
+        "Hingga 5 acara",
+        "Pengingat",
+        "Widget satu acara",
+        "Pencadangan lokal dan ekspor"
+      ]
+    },
+    "pro": {
+      "price": "Sekali beli",
+      "items": [
+        "Acara tanpa batas",
+        "Sinkronisasi iCloud dan berbagi acara",
+        "Impor Kalender dan ulang tahun dari Kontak",
+        "Gambar sendiri dan latar warna solid",
+        "Widget daftar acara dan progres waktu lengkap",
+        "Gambar yang dibagikan tanpa tanda air"
+      ]
+    }
+  },
+  "cta": {
+    "title": "Ada hari-hari yang layak untuk diingat",
+    "text": "Ulang tahun, hari jadi, hari pertama bertemu, perjalanan yang sudah lama dinanti."
+  },
+  "footer": {
+    "rights": "© 2021–2026 Sixi Luo. Hak cipta dilindungi undang-undang.",
+    "contact": "Kontak",
+    "privacy": "Kebijakan Privasi",
+    "terms": "Ketentuan Penggunaan",
+    "trademarks": "Apple, logo Apple, iPhone, iPad, dan iCloud adalah merek dagang Apple Inc., yang terdaftar di AS serta negara dan wilayah lain. App Store adalah merek layanan Apple Inc."
+  }
+}

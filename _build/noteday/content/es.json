@@ -1,0 +1,110 @@
+{
+  "language": "Idioma",
+  "meta": {
+    "title": "Noteday – Cuenta atrás, aniversarios y cumpleaños",
+    "description": "Noteday registra cada día que importa: cuentas atrás, aniversarios y cumpleaños, con recordatorios, widgets y sincronización con iCloud.",
+    "ogTitle": "Noteday – Guarda cada día que merece ser recordado",
+    "ogDescription": "Cuentas atrás, aniversarios y cumpleaños, con recordatorios, widgets y sincronización con iCloud."
+  },
+  "nav": {
+    "features": "Funciones"
+  },
+  "getApp": {
+    "download": "Descargar",
+    "badge": "Consíguelo en el App Store"
+  },
+  "hero": {
+    "icon": "Icono de la app Noteday",
+    "kicker": "Cuentas atrás · Aniversarios · Cumpleaños",
+    "title": "Guarda cada día que merece ser recordado",
+    "lead": "Solo elige una fecha. Noteday te muestra cuántos días faltan o cuánto tiempo ha pasado y te avisa antes de que llegue.",
+    "screenshot": "Pantalla principal de Noteday con una lista de eventos de colores"
+  },
+  "features": {
+    "eyebrow": "Funciones",
+    "title": "Fácil de usar. Bonita a la vista.",
+    "lead": "Todo lo que necesitas para tener cerca los días que importan."
+  },
+  "count": {
+    "title": "Cuenta hacia atrás y hacia delante, sin que hagas nada",
+    "text": "No hace falta elegir entre cuenta atrás y cuenta progresiva. Elige una fecha y Noteday hace el resto.",
+    "items": [
+      "Calendario gregoriano y lunar chino",
+      "Repetición diaria, semanal, mensual, anual o por día de la semana",
+      "Registros con texto y fotos"
+    ],
+    "screenshot": "Detalles del evento «Mi cumpleaños», faltan 180 días"
+  },
+  "reminders": {
+    "title": "No te pierdas ningún día",
+    "text": "Recordatorios diarios, anticipados y de ubicación, además de Actividades en directo en la pantalla bloqueada y en la Dynamic Island.",
+    "notice": "Recordatorio de evento",
+    "now": "ahora",
+    "today": "¡«Mi cumpleaños» es hoy!",
+    "ago": "hace 9 min",
+    "soon": "Quedan 7 días para «Año Nuevo»."
+  },
+  "widgets": {
+    "title": "Widgets para cada pantalla",
+    "text": "Un solo evento, una lista de eventos o cuánto ha pasado ya del día, la semana, el mes y el año.",
+    "list": "Widget de lista con varios eventos",
+    "eventMedium": "Widget mediano de un evento: «Mi primer día», han pasado 10672 días",
+    "progressMedium": "Widget mediano de progreso del tiempo con anillos de año, mes, semana y día",
+    "eventSmall": "Widget pequeño de un evento: «Mi cumpleaños», faltan 180 días",
+    "progressSmall": "Widget pequeño de progreso del tiempo: lunes, 46 % del día"
+  },
+  "timeline": {
+    "title": "Pasado y futuro de un vistazo",
+    "text": "La Cronología recorre todos tus eventos mes a mes. La Calculadora de fechas cuenta los días entre dos fechas.",
+    "screenshot": "Cronología de eventos agrupados por mes"
+  },
+  "style": {
+    "title": "Tus días, tu estilo",
+    "text": "Categorías con sus propios iconos y colores, avatares, fondos, estilos de lista, iconos de la app y modo oscuro."
+  },
+  "sync": {
+    "title": "Importa, sincroniza y comparte",
+    "text": "Importa cumpleaños de Contactos y eventos de Calendario con un toque, sincroniza entre tu iPhone y tu iPad con iCloud y comparte eventos con familiares y amigos."
+  },
+  "private": {
+    "title": "Tus datos son solo tuyos",
+    "text": "Sin registro ni inicio de sesión. Tus datos se quedan en tu dispositivo y en tu propio iCloud. Haz una copia de seguridad local o expórtalos en CSV e imágenes cuando quieras."
+  },
+  "pricing": {
+    "eyebrow": "Versión gratuita y Noteday Pro",
+    "title": "Empieza gratis. Pro para siempre.",
+    "lead": "Noteday Pro es una compra única y para siempre.",
+    "free": {
+      "title": "Gratis",
+      "price": "Descarga gratuita",
+      "items": [
+        "Hasta 5 eventos",
+        "Recordatorios",
+        "Widgets de un evento",
+        "Copia de seguridad local y exportación"
+      ]
+    },
+    "pro": {
+      "price": "Compra única",
+      "items": [
+        "Eventos ilimitados",
+        "Sincronización con iCloud y eventos compartidos",
+        "Importación de Calendario y de cumpleaños de Contactos",
+        "Imágenes propias y fondos de color sólido",
+        "Widgets de lista de eventos y de progreso del tiempo completo",
+        "Imágenes compartidas sin marca de agua"
+      ]
+    }
+  },
+  "cta": {
+    "title": "Hay días que merecen recordarse",
+    "text": "Cumpleaños, aniversarios, el primer encuentro, ese viaje que tanto esperas."
+  },
+  "footer": {
+    "rights": "© 2021–2026 Sixi Luo. Todos los derechos reservados.",
+    "contact": "Contacto",
+    "privacy": "Política de privacidad",
+    "terms": "Términos de uso",
+    "trademarks": "Apple, el logotipo de Apple, iPhone, iPad y iCloud son marcas comerciales de Apple Inc., registradas en EE. UU. y en otros países y regiones. App Store es una marca de servicio de Apple Inc."
+  }
+}

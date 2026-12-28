@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="{{lang}}">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#f3f6f9" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
+    <title>{{meta.title}}</title>
+    <meta name="description" content="{{meta.description}}">
+    <meta name="apple-itunes-app" content="app-id=1545736323">
+{{head}}    <meta property="og:type" content="website">
+    <meta property="og:title" content="{{meta.ogTitle}}">
+    <meta property="og:description" content="{{meta.ogDescription}}">
+    <meta property="og:image" content="https://app.sixiluo.com/noteday/images/og.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="{{root}}images/favicon.ico">
+    <link rel="apple-touch-icon" href="{{root}}images/apple-touch-icon.png">
+    <link rel="stylesheet" href="{{root}}styles/site.css">
+{{redirect}}</head>
+
+<body>
+    <header class="nav">
+        <div class="container nav-inner">
+            <a class="brand" href="./">
+                <img src="{{root}}images/icon-blue.png" alt="">
+                Noteday
+            </a>
+            <nav class="nav-links">
+                <a class="hide-sm" href="#features">{{nav.features}}</a>
+                <a class="hide-sm" href="#pro">Pro</a>
+{{languageMenu}}                <a class="get" href="{{store}}" target="_blank" rel="noopener">{{getApp.download}}</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="blob blue"></div>
+            <div class="blob pink"></div>
+            <div class="blob green"></div>
+            <div class="container">
+                <img class="app-icon" src="{{root}}images/icon-blue.png" alt="{{hero.icon}}">
+                <p class="kicker">{{hero.kicker}}</p>
+                <h1>{{hero.title}}</h1>
+                <p class="lead">{{hero.lead}}</p>
+                <a class="badge" href="{{store}}" target="_blank" rel="noopener">
+                    <img src="{{root}}images/{{badge}}" alt="{{getApp.badge}}" height="54">
+                </a>
+                <div class="hero-visual">
+                    <span class="chip c1" aria-hidden="true">😘</span>
+                    <span class="chip c2" aria-hidden="true">🌍</span>
+                    <span class="chip c3" aria-hidden="true">📚</span>
+                    <span class="chip c4" aria-hidden="true">🥳</span>
+                    <span class="chip c5" aria-hidden="true">🎂</span>
+                    <div class="phone-wrap"><picture><source media="(prefers-color-scheme: dark)" type="image/webp" srcset="{{root}}images/{{images}}/home-dark-360.webp 360w, {{root}}images/{{images}}/home-dark.webp 720w" sizes="(max-width: 640px) 78vw, 340px"><source type="image/webp" srcset="{{root}}images/{{images}}/home-360.webp 360w, {{root}}images/{{images}}/home.webp 720w" sizes="(max-width: 640px) 78vw, 340px"><img class="phone" src="{{root}}images/{{images}}/home.png" width="720" height="1459" alt="{{hero.screenshot}}"></picture></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="features">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">{{features.eyebrow}}</p>
+                    <h2>{{features.title}}</h2>
+                    <p>{{features.lead}}</p>
+                </div>
+
+                <div class="bento">
+                    <article class="card span-4 split reveal">
+                        <div class="copy">
+                            <h3>{{count.title}}</h3>
+                            <p>{{count.text}}</p>
+                            <ul>
+                                <li>{{count.items.0}}</li>
+                                <li>{{count.items.1}}</li>
+                                <li>{{count.items.2}}</li>
+                            </ul>
+                        </div>
+                        <picture><source media="(prefers-color-scheme: dark)" type="image/webp" srcset="{{root}}images/{{images}}/detail-dark-360.webp 360w, {{root}}images/{{images}}/detail-dark.webp 720w" sizes="(max-width: 680px) 220px, 280px"><source type="image/webp" srcset="{{root}}images/{{images}}/detail-360.webp 360w, {{root}}images/{{images}}/detail.webp 720w" sizes="(max-width: 680px) 220px, 280px"><img class="shot" src="{{root}}images/{{images}}/detail.png" width="720" height="1459" alt="{{count.screenshot}}" loading="lazy"></picture>
+                    </article>
+
+                    <article class="card span-2 reveal">
+                        <h3>{{reminders.title}}</h3>
+                        <p>{{reminders.text}}</p>
+                        <div class="mock" aria-hidden="true">
+                            <div class="island"><span class="em">📚</span><span class="t">00:59:12</span></div>
+                            <div class="notice">
+                                <img src="{{root}}images/icon-blue.png" alt="">
+                                <div><p class="n-head"><b>{{reminders.notice}}</b><time>{{reminders.now}}</time></p><span>{{reminders.today}}</span></div>
+                            </div>
+                            <div class="notice">
+                                <img src="{{root}}images/icon-blue.png" alt="">
+                                <div><p class="n-head"><b>{{reminders.notice}}</b><time>{{reminders.ago}}</time></p><span>{{reminders.soon}}</span></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card span-6 widgets-card reveal">
+                        <h3>{{widgets.title}}</h3>
+                        <p>{{widgets.text}}</p>
+                        <div class="widget-board">
+                            <div class="widget-grid">
+                                <picture><source media="(prefers-color-scheme: dark)" type="image/webp" srcset="{{root}}images/{{images}}/widget-list-large-dark-524.webp 524w, {{root}}images/{{images}}/widget-list-large-dark.webp 1047w" sizes="(max-width: 680px) 90vw, 400px"><source type="image/webp" srcset="{{root}}images/{{images}}/widget-list-large-524.webp 524w, {{root}}images/{{images}}/widget-list-large.webp 1047w" sizes="(max-width: 680px) 90vw, 400px"><img class="w-list-large" src="{{root}}images/{{images}}/widget-list-large.png" width="1047" height="1093" alt="{{widgets.list}}" loading="lazy"></picture>
+                                <picture><source media="(prefers-color-scheme: dark)" type="image/webp" srcset="{{root}}images/{{images}}/widget-event-medium-dark-524.webp 524w, {{root}}images/{{images}}/widget-event-medium-dark.webp 1047w" sizes="(max-width: 680px) 90vw, 400px"><source type="image/webp" srcset="{{root}}images/{{images}}/widget-event-medium-524.webp 524w, {{root}}images/{{images}}/widget-event-medium.webp 1047w" sizes="(max-width: 680px) 90vw, 400px"><img class="w-event-medium" src="{{root}}images/{{images}}/widget-event-medium.png" width="1047" height="491" alt="{{widgets.eventMedium}}" loading="lazy"></picture>
+                                <picture><source media="(prefers-color-scheme: dark)" type="image/webp" srcset="{{root}}images/{{images}}/widget-progress-medium-dark-524.webp 524w, {{root}}images/{{images}}/widget-progress-medium-dark.webp 1047w" sizes="(max-width: 680px) 90vw, 400px"><source type="image/webp" srcset="{{root}}images/{{images}}/widget-progress-medium-524.webp 524w, {{root}}images/{{images}}/widget-progress-medium.webp 1047w" sizes="(max-width: 680px) 90vw, 400px"><img class="w-progress-medium" src="{{root}}images/{{images}}/widget-progress-medium.png" width="1047" height="491" alt="{{widgets.progressMedium}}" loading="lazy"></picture>
+                                <picture><source media="(prefers-color-scheme: dark)" type="image/webp" srcset="{{root}}images/{{images}}/widget-event-small-dark-246.webp 246w, {{root}}images/{{images}}/widget-event-small-dark.webp 491w" sizes="(max-width: 680px) 45vw, 190px"><source type="image/webp" srcset="{{root}}images/{{images}}/widget-event-small-246.webp 246w, {{root}}images/{{images}}/widget-event-small.webp 491w" sizes="(max-width: 680px) 45vw, 190px"><img class="w-event-small" src="{{root}}images/{{images}}/widget-event-small.png" width="491" height="491" alt="{{widgets.eventSmall}}" loading="lazy"></picture>
+                                <picture><source media="(prefers-color-scheme: dark)" type="image/webp" srcset="{{root}}images/{{images}}/widget-progress-small-dark-246.webp 246w, {{root}}images/{{images}}/widget-progress-small-dark.webp 491w" sizes="(max-width: 680px) 45vw, 190px"><source type="image/webp" srcset="{{root}}images/{{images}}/widget-progress-small-246.webp 246w, {{root}}images/{{images}}/widget-progress-small.webp 491w" sizes="(max-width: 680px) 45vw, 190px"><img class="w-progress-small" src="{{root}}images/{{images}}/widget-progress-small.png" width="491" height="491" alt="{{widgets.progressSmall}}" loading="lazy"></picture>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card span-4 split reveal">
+                        <div class="copy">
+                            <h3>{{timeline.title}}</h3>
+                            <p>{{timeline.text}}</p>
+                        </div>
+                        <picture><source media="(prefers-color-scheme: dark)" type="image/webp" srcset="{{root}}images/{{images}}/timeline-dark-360.webp 360w, {{root}}images/{{images}}/timeline-dark.webp 720w" sizes="(max-width: 680px) 220px, 280px"><source type="image/webp" srcset="{{root}}images/{{images}}/timeline-360.webp 360w, {{root}}images/{{images}}/timeline.webp 720w" sizes="(max-width: 680px) 220px, 280px"><img class="shot" src="{{root}}images/{{images}}/timeline.png" width="720" height="1459" alt="{{timeline.screenshot}}" loading="lazy"></picture>
+                    </article>
+
+                    <article class="card span-2 reveal">
+                        <div class="swatches" aria-hidden="true">
+                            <i style="background:var(--c-pink)"></i>
+                            <i style="background:var(--c-blue)"></i>
+                            <i style="background:var(--c-purple)"></i>
+                            <i style="background:var(--c-green)"></i>
+                            <i style="background:var(--c-orange)"></i>
+                        </div>
+                        <h3>{{style.title}}</h3>
+                        <p>{{style.text}}</p>
+                    </article>
+
+                    <article class="card span-3 reveal">
+                        <div class="big-glyph" aria-hidden="true">☁️</div>
+                        <h3>{{sync.title}}</h3>
+                        <p>{{sync.text}}</p>
+                    </article>
+
+                    <article class="card span-3 reveal">
+                        <div class="big-glyph" aria-hidden="true">🔒</div>
+                        <h3>{{private.title}}</h3>
+                        <p>{{private.text}}</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="pro">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">{{pricing.eyebrow}}</p>
+                    <h2>{{pricing.title}}</h2>
+                    <p>{{pricing.lead}}</p>
+                </div>
+                <div class="plans">
+                    <article class="card plan reveal">
+                        <h3>{{pricing.free.title}}</h3>
+                        <p class="price">{{pricing.free.price}}</p>
+                        <ul>
+                            <li>{{pricing.free.items.0}}</li>
+                            <li>{{pricing.free.items.1}}</li>
+                            <li>{{pricing.free.items.2}}</li>
+                            <li>{{pricing.free.items.3}}</li>
+                        </ul>
+                    </article>
+                    <article class="card plan pro reveal">
+                        <h3>Noteday Pro</h3>
+                        <p class="price">{{pricing.pro.price}}</p>
+                        <ul>
+                            <li>{{pricing.pro.items.0}}</li>
+                            <li>{{pricing.pro.items.1}}</li>
+                            <li>{{pricing.pro.items.2}}</li>
+                            <li>{{pricing.pro.items.3}}</li>
+                            <li>{{pricing.pro.items.4}}</li>
+                            <li>{{pricing.pro.items.5}}</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="container">
+            <div class="cta reveal">
+                <div class="blob blue"></div>
+                <div class="blob pink"></div>
+                <img class="app-icon" src="{{root}}images/icon-blue.png" alt="">
+                <h2>{{cta.title}}</h2>
+                <p>{{cta.text}}</p>
+                <a class="badge" href="{{store}}" target="_blank" rel="noopener">
+                    <img src="{{root}}images/{{badge}}" alt="{{getApp.badge}}" height="54">
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span>{{footer.rights}}</span>
+            <nav>
+                <a href="mailto:support@sixiluo.com">{{footer.contact}}</a>
+                <a href="{{root}}privacy/{{legal}}">{{footer.privacy}}</a>
+                <a href="{{root}}{{terms}}">{{footer.terms}}</a>
+            </nav>
+        </div>
+        <p class="container legal">{{footer.trademarks}}</p>
+    </footer>
+
+    <script src="{{root}}scripts/site.js"></script>
+</body>
+
+</html>

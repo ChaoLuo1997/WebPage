@@ -1,0 +1,110 @@
+{
+  "language": "Ngôn ngữ",
+  "meta": {
+    "title": "Noteday – Đếm ngược, ngày kỷ niệm &amp; sinh nhật",
+    "description": "Noteday ghi lại mọi ngày quan trọng: đếm ngược, ngày kỷ niệm và sinh nhật, cùng lời nhắc, tiện ích và đồng bộ iCloud.",
+    "ogTitle": "Noteday – Ghi lại mọi ngày đáng nhớ",
+    "ogDescription": "Đếm ngược, ngày kỷ niệm và sinh nhật, cùng lời nhắc, tiện ích và đồng bộ iCloud."
+  },
+  "nav": {
+    "features": "Tính năng"
+  },
+  "getApp": {
+    "download": "Tải về",
+    "badge": "Tải về trên App Store"
+  },
+  "hero": {
+    "icon": "Biểu tượng ứng dụng Noteday",
+    "kicker": "Đếm ngược · Ngày kỷ niệm · Sinh nhật",
+    "title": "Ghi lại mọi ngày đáng nhớ",
+    "lead": "Chỉ cần chọn ngày. Noteday cho bạn biết còn bao nhiêu ngày hoặc đã trôi qua bao lâu, và nhắc bạn trước khi ngày đó đến.",
+    "screenshot": "Màn hình chính của Noteday với danh sách sự kiện nhiều màu sắc"
+  },
+  "features": {
+    "eyebrow": "Tính năng",
+    "title": "Dễ dùng. Đẹp mắt.",
+    "lead": "Mọi thứ bạn cần để giữ những ngày quan trọng luôn ở bên."
+  },
+  "count": {
+    "title": "Tự động đếm ngược và đếm xuôi",
+    "text": "Không cần chọn giữa đếm ngược và đếm xuôi. Chỉ cần chọn ngày, phần còn lại để Noteday lo.",
+    "items": [
+      "Hỗ trợ dương lịch và âm lịch",
+      "Lặp lại hằng ngày, hằng tuần, hằng tháng, hằng năm hoặc theo thứ trong tuần",
+      "Thêm ghi chép bằng chữ và ảnh"
+    ],
+    "screenshot": "Chi tiết sự kiện “Sinh nhật của tôi”, còn 180 ngày"
+  },
+  "reminders": {
+    "title": "Không bỏ lỡ ngày nào",
+    "text": "Lời nhắc hằng ngày, lời nhắc trước và lời nhắc vị trí, cùng Hoạt động trực tiếp trên Màn hình khóa và Dynamic Island.",
+    "notice": "Lời nhắc sự kiện",
+    "now": "bây giờ",
+    "today": "“Sinh nhật của tôi” diễn ra hôm nay!",
+    "ago": "9 phút trước",
+    "soon": "Còn 7 ngày nữa đến “Năm mới”."
+  },
+  "widgets": {
+    "title": "Tiện ích cho mọi màn hình",
+    "text": "Một sự kiện, danh sách sự kiện, hoặc hôm nay, tuần này, tháng này và năm nay đã trôi qua bao nhiêu.",
+    "list": "Tiện ích danh sách hiển thị nhiều sự kiện",
+    "eventMedium": "Tiện ích sự kiện cỡ vừa: “Ngày tôi chào đời”, đã qua 10672 ngày",
+    "progressMedium": "Tiện ích tiến độ thời gian cỡ vừa với các vòng năm, tháng, tuần và ngày",
+    "eventSmall": "Tiện ích sự kiện cỡ nhỏ: “Sinh nhật của tôi”, còn 180 ngày",
+    "progressSmall": "Tiện ích tiến độ thời gian cỡ nhỏ: thứ Hai, đã qua 46% ngày"
+  },
+  "timeline": {
+    "title": "Quá khứ và tương lai trong tầm mắt",
+    "text": "Dòng thời gian giúp bạn xem lại mọi sự kiện theo từng tháng. Máy tính ngày tính số ngày giữa hai mốc.",
+    "screenshot": "Dòng thời gian với các sự kiện xếp theo tháng"
+  },
+  "style": {
+    "title": "Ngày của bạn, phong cách của bạn",
+    "text": "Danh mục có biểu tượng và màu riêng, ảnh đại diện, hình nền, kiểu danh sách, biểu tượng ứng dụng và Chế độ tối."
+  },
+  "sync": {
+    "title": "Nhập, đồng bộ và chia sẻ",
+    "text": "Nhập sinh nhật từ Danh bạ và sự kiện từ Lịch chỉ với một chạm, đồng bộ giữa iPhone và iPad qua iCloud, và chia sẻ sự kiện với gia đình và bạn bè."
+  },
+  "private": {
+    "title": "Dữ liệu là của riêng bạn",
+    "text": "Không cần đăng ký hay đăng nhập. Dữ liệu chỉ nằm trên thiết bị và trong iCloud của chính bạn. Sao lưu cục bộ hoặc xuất dưới dạng CSV và hình ảnh bất cứ lúc nào."
+  },
+  "pricing": {
+    "eyebrow": "Bản miễn phí và Noteday Pro",
+    "title": "Bắt đầu miễn phí. Dùng Pro mãi mãi.",
+    "lead": "Noteday Pro chỉ cần mua một lần, dùng mãi mãi.",
+    "free": {
+      "title": "Miễn phí",
+      "price": "Tải về miễn phí",
+      "items": [
+        "Tối đa 5 sự kiện",
+        "Lời nhắc",
+        "Tiện ích một sự kiện",
+        "Sao lưu cục bộ và xuất dữ liệu"
+      ]
+    },
+    "pro": {
+      "price": "Mua một lần",
+      "items": [
+        "Sự kiện không giới hạn",
+        "Đồng bộ iCloud và chia sẻ sự kiện",
+        "Nhập sự kiện từ Lịch và sinh nhật từ Danh bạ",
+        "Ảnh riêng và nền màu đơn sắc",
+        "Tiện ích danh sách sự kiện và toàn bộ tiến độ thời gian",
+        "Bỏ hình mờ trên ảnh chia sẻ"
+      ]
+    }
+  },
+  "cta": {
+    "title": "Luôn có những ngày đáng được ghi nhớ",
+    "text": "Sinh nhật, ngày kỷ niệm, ngày đầu tiên gặp nhau, chuyến đi đã mong chờ từ lâu."
+  },
+  "footer": {
+    "rights": "© 2021–2026 Sixi Luo. Mọi quyền được bảo lưu.",
+    "contact": "Liên hệ",
+    "privacy": "Chính sách quyền riêng tư",
+    "terms": "Điều khoản sử dụng",
+    "trademarks": "Apple, logo Apple, iPhone, iPad và iCloud là các nhãn hiệu của Apple Inc., được đăng ký tại Hoa Kỳ và các quốc gia và khu vực khác. App Store là nhãn hiệu dịch vụ của Apple Inc."
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "language": "Language",
+  "meta": {
+    "title": "Noteday – Countdowns, Anniversaries &amp; Birthdays",
+    "description": "Noteday keeps track of every day that matters: countdowns, anniversaries and birthdays, with reminders, widgets and iCloud sync.",
+    "ogTitle": "Noteday – Record every day worth remembering",
+    "ogDescription": "Countdowns, anniversaries and birthdays, with reminders, widgets and iCloud sync."
+  },
+  "nav": {
+    "features": "Features"
+  },
+  "getApp": {
+    "download": "Download",
+    "badge": "Download on the App Store"
+  },
+  "hero": {
+    "icon": "Noteday app icon",
+    "kicker": "Countdowns · Anniversaries · Birthdays",
+    "title": "Record every day worth remembering",
+    "lead": "Just pick a date. Noteday shows how many days are left or how long it has been, and reminds you before it arrives.",
+    "screenshot": "Noteday home screen with a list of colorful events"
+  },
+  "features": {
+    "eyebrow": "Features",
+    "title": "Simple to use. Lovely to look at.",
+    "lead": "Everything you need to keep the days that matter close."
+  },
+  "count": {
+    "title": "Counts up and down, automatically",
+    "text": "No need to choose between a countdown and a count-up. Pick a date and Noteday does the rest.",
+    "items": [
+      "Gregorian and Chinese lunar calendars",
+      "Repeat daily, weekly, monthly, yearly or by weekday",
+      "Add records with text and photos"
+    ],
+    "screenshot": "Event details for My Birthday, in 180 days"
+  },
+  "reminders": {
+    "title": "Never miss a day",
+    "text": "Daily, advance and location reminders, plus Live Activities on the Lock Screen and in the Dynamic Island.",
+    "notice": "Event Reminder",
+    "now": "now",
+    "today": "“My Birthday” is today!",
+    "ago": "9m ago",
+    "soon": "“New Year” is in 7 days."
+  },
+  "widgets": {
+    "title": "Widgets for every screen",
+    "text": "A single event, an event list, or how far through the day, week, month and year you are.",
+    "list": "Event list widget showing Together, Day One, Final Exam and New Year",
+    "eventMedium": "Medium event widget: Day One, 10672 days",
+    "progressMedium": "Medium time-progress widget with year, month, week and day rings",
+    "eventSmall": "Small event widget: My Birthday in 180 days",
+    "progressSmall": "Small time-progress widget: Monday, day 46% complete"
+  },
+  "timeline": {
+    "title": "Past and future at a glance",
+    "text": "The Timeline walks through all your events month by month. The Date Calculator counts the days between any two dates.",
+    "screenshot": "Timeline of events grouped by month"
+  },
+  "style": {
+    "title": "Your days, your style",
+    "text": "Categories with their own icons and colors, avatars, backgrounds, list styles, app icons and Dark Mode."
+  },
+  "sync": {
+    "title": "Import, sync and share",
+    "text": "Bring in birthdays from Contacts and events from Calendar in one tap, sync between iPhone and iPad with iCloud, and share events with family and friends."
+  },
+  "private": {
+    "title": "Private by design",
+    "text": "No sign-up or login. Your data stays on your device and in your own iCloud. Back up locally or export as CSV and images anytime."
+  },
+  "pricing": {
+    "eyebrow": "Free and Noteday Pro",
+    "title": "Free to start. Pro forever.",
+    "lead": "Noteday Pro is a one-time purchase that's yours forever.",
+    "free": {
+      "title": "Free",
+      "price": "Free download",
+      "items": [
+        "Up to 5 events",
+        "Reminders",
+        "Single-event widgets",
+        "Local backup and export"
+      ]
+    },
+    "pro": {
+      "price": "One-time purchase",
+      "items": [
+        "Unlimited events",
+        "iCloud sync and event sharing",
+        "Calendar and Contacts birthday import",
+        "Custom images and solid color backgrounds",
+        "Event list and all time-progress widgets",
+        "No watermark on shared images"
+      ]
+    }
+  },
+  "cta": {
+    "title": "Some days are worth remembering",
+    "text": "Birthdays, anniversaries, the day you met, a trip you can't wait for."
+  },
+  "footer": {
+    "rights": "© 2021–2026 Sixi Luo. All rights reserved.",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "trademarks": "Apple, the Apple logo, iPhone, iPad and iCloud are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc."
+  }
+}

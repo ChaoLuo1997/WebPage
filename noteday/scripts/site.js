@@ -1,5 +1,16 @@
 (function () {
-    // Remember a language picked from the switcher so the root page stops auto-redirecting.
+    // The language menu closes when anything outside it is clicked, or with Escape.
+    var languages = document.querySelector(".languages");
+    document.addEventListener("click", function (event) {
+        if (!languages.contains(event.target)) languages.open = false;
+    });
+    languages.addEventListener("keydown", function (event) {
+        if (event.key !== "Escape" || !languages.open) return;
+        languages.open = false;
+        languages.querySelector("summary").focus();
+    });
+
+    // Remember a language picked from the menu: the root page opens it from then on.
     document.querySelectorAll("[data-lang]").forEach(function (link) {
         link.addEventListener("click", function () {
             try {

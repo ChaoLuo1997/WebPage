@@ -1,0 +1,110 @@
+{
+  "language": "Sprache",
+  "meta": {
+    "title": "Noteday – Countdowns, Jahrestage &amp; Geburtstage",
+    "description": "Noteday hält jeden wichtigen Tag fest: Countdowns, Jahrestage und Geburtstage, mit Erinnerungen, Widgets und iCloud-Synchronisierung.",
+    "ogTitle": "Noteday – Halte jeden Tag fest, der in Erinnerung bleiben soll",
+    "ogDescription": "Countdowns, Jahrestage und Geburtstage, mit Erinnerungen, Widgets und iCloud-Synchronisierung."
+  },
+  "nav": {
+    "features": "Funktionen"
+  },
+  "getApp": {
+    "download": "Laden",
+    "badge": "Laden im App Store"
+  },
+  "hero": {
+    "icon": "App-Symbol von Noteday",
+    "kicker": "Countdowns · Jahrestage · Geburtstage",
+    "title": "Halte jeden Tag fest, der in Erinnerung bleiben soll",
+    "lead": "Wähle einfach ein Datum. Noteday zeigt dir, wie viele Tage noch bleiben oder wie lange es schon her ist, und erinnert dich rechtzeitig daran.",
+    "screenshot": "Startseite von Noteday mit einer Liste farbiger Ereignisse"
+  },
+  "features": {
+    "eyebrow": "Funktionen",
+    "title": "Einfach zu bedienen. Schön anzusehen.",
+    "lead": "Alles, was du brauchst, um wichtige Tage im Blick zu behalten."
+  },
+  "count": {
+    "title": "Zählt automatisch vor und zurück",
+    "text": "Du musst nicht zwischen Countdown und Hochzählen wählen. Wähle ein Datum, Noteday erledigt den Rest.",
+    "items": [
+      "Gregorianischer und chinesischer Mondkalender",
+      "Wiederholung täglich, wöchentlich, monatlich, jährlich oder nach Wochentag",
+      "Einträge mit Text und Fotos hinzufügen"
+    ],
+    "screenshot": "Ereignisdetails für „Mein Geburtstag“, noch 180 Tage"
+  },
+  "reminders": {
+    "title": "Keinen Tag verpassen",
+    "text": "Tägliche Erinnerungen, Vorab- und Standorterinnerungen, dazu Live-Aktivitäten auf dem Sperrbildschirm und in der Dynamic Island.",
+    "notice": "Ereigniserinnerung",
+    "now": "Jetzt",
+    "today": "„Mein Geburtstag“ findet heute statt!",
+    "ago": "Vor 9 Min.",
+    "soon": "„Neues Jahr“ findet in 7 Tagen statt."
+  },
+  "widgets": {
+    "title": "Widgets für jeden Bildschirm",
+    "text": "Ein einzelnes Ereignis, eine Ereignisliste oder wie viel von Tag, Woche, Monat und Jahr schon vergangen ist.",
+    "list": "Widget für die Ereignisliste mit mehreren Ereignissen",
+    "eventMedium": "Mittleres Ereignis-Widget: „Mein erster Tag“, vor 10672 Tagen",
+    "progressMedium": "Mittleres Widget für den Zeitfortschritt mit Ringen für Jahr, Monat, Woche und Tag",
+    "eventSmall": "Kleines Ereignis-Widget: „Mein Geburtstag“ in 180 Tagen",
+    "progressSmall": "Kleines Widget für den Zeitfortschritt: Montag, 46 % des Tages vergangen"
+  },
+  "timeline": {
+    "title": "Vergangenes und Kommendes auf einen Blick",
+    "text": "Die Zeitleiste führt dich Monat für Monat durch alle Ereignisse. Der Datumsrechner zählt die Tage zwischen zwei Daten.",
+    "screenshot": "Zeitleiste mit nach Monaten gruppierten Ereignissen"
+  },
+  "style": {
+    "title": "Deine Tage, dein Stil",
+    "text": "Kategorien mit eigenen Symbolen und Farben, Avatare, Hintergründe, Listenstile, App-Symbole und Dunkelmodus."
+  },
+  "sync": {
+    "title": "Importieren, synchronisieren, teilen",
+    "text": "Importiere Geburtstage aus Kontakte und Ereignisse aus Kalender mit einem Tippen, synchronisiere per iCloud zwischen iPhone und iPad und teile Ereignisse mit Familie und Freunden."
+  },
+  "private": {
+    "title": "Deine Daten bleiben privat",
+    "text": "Keine Registrierung, keine Anmeldung. Deine Daten bleiben auf deinem Gerät und in deiner eigenen iCloud. Sichere sie jederzeit lokal oder exportiere sie als CSV und Bilder."
+  },
+  "pricing": {
+    "eyebrow": "Kostenlos und Noteday Pro",
+    "title": "Kostenlos starten. Pro für immer.",
+    "lead": "Noteday Pro ist ein einmaliger Kauf und gehört dir für immer.",
+    "free": {
+      "title": "Kostenlos",
+      "price": "Kostenloser Download",
+      "items": [
+        "Bis zu 5 Ereignisse",
+        "Erinnerungen",
+        "Widgets für einzelne Ereignisse",
+        "Lokale Sicherung und Export"
+      ]
+    },
+    "pro": {
+      "price": "Einmaliger Kauf",
+      "items": [
+        "Unbegrenzte Ereignisse",
+        "iCloud-Synchronisierung und Teilen von Ereignissen",
+        "Import aus Kalender und von Geburtstagen aus Kontakte",
+        "Eigene Bilder und einfarbige Hintergründe",
+        "Widgets für Ereignisliste und gesamten Zeitfortschritt",
+        "Geteilte Bilder ohne Wasserzeichen"
+      ]
+    }
+  },
+  "cta": {
+    "title": "Manche Tage verdienen es, nicht vergessen zu werden",
+    "text": "Geburtstage, Jahrestage, der Tag, an dem ihr euch kennengelernt habt, eine lang ersehnte Reise."
+  },
+  "footer": {
+    "rights": "© 2021–2026 Sixi Luo. Alle Rechte vorbehalten.",
+    "contact": "Kontakt",
+    "privacy": "Datenschutzrichtlinie",
+    "terms": "Nutzungsbedingungen",
+    "trademarks": "Apple, das Apple-Logo, iPhone, iPad und iCloud sind Marken der Apple Inc., eingetragen in den USA und weiteren Ländern und Regionen. App Store ist eine Dienstleistungsmarke der Apple Inc."
+  }
+}

@@ -24,6 +24,20 @@
     --font-round: ui-rounded, "SF Pro Rounded", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
 }
 
+/* Japanese, Traditional Chinese and Korean need their own fonts: the characters they share with
+   Simplified Chinese are drawn differently. */
+:root:lang(ja) {
+    --font: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", Meiryo, "Noto Sans JP", sans-serif;
+}
+
+:root:lang(zh-Hant) {
+    --font: -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+}
+
+:root:lang(ko) {
+    --font: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+}
+
 @media (prefers-color-scheme: dark) {
     :root {
         --bg: #0d1117;
@@ -171,6 +185,101 @@ a {
 @media (max-width: 640px) {
     .nav-links .hide-sm {
         display: none;
+    }
+}
+
+.languages {
+    position: relative;
+}
+
+.languages summary {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    border-radius: 999px;
+    color: var(--text-2);
+    white-space: nowrap;
+    cursor: pointer;
+    list-style: none;
+}
+
+.languages summary::-webkit-details-marker {
+    display: none;
+}
+
+.languages summary::after {
+    content: "";
+    flex: none;
+    width: 7px;
+    height: 7px;
+    border: solid currentColor;
+    border-width: 0 1.5px 1.5px 0;
+    transform: translateY(-2px) rotate(45deg);
+}
+
+.languages summary:hover,
+.languages[open] summary {
+    color: var(--text);
+}
+
+.languages div {
+    position: absolute;
+    top: calc(100% + 4px);
+    right: 0;
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    padding: 8px;
+    border-radius: 20px;
+    background: var(--surface);
+    box-shadow: 0 0 0 1px var(--line), 0 12px 40px rgba(0, 0, 0, 0.18);
+}
+
+.languages svg {
+    display: none;
+    width: 20px;
+    height: 20px;
+}
+
+/* Small screens: a globe instead of the language's name, and a menu as far right as the page goes. */
+@media (max-width: 640px) {
+    .nav-inner {
+        position: relative;
+    }
+
+    .languages {
+        position: static;
+    }
+
+    .languages svg {
+        display: block;
+    }
+
+    .languages summary span {
+        display: none;
+    }
+
+    .languages div {
+        top: calc(100% - 4px);
+    }
+}
+
+@media (max-width: 360px) {
+    .nav-links {
+        gap: 0;
+    }
+
+    .nav-links .get {
+        padding: 8px 10px;
+        white-space: nowrap;
+    }
+
+    .languages div {
+        right: -10px;
+    }
+
+    .languages div a {
+        padding: 8px 10px;
     }
 }
 
@@ -556,6 +665,13 @@ a {
     align-self: center;
 }
 
+/* Narrow columns: longer languages need the card's whole height, not to be centered on the screenshot. */
+@media (min-width: 681px) and (max-width: 1120px) {
+    .card.split {
+        grid-template-rows: minmax(0, 1fr);
+    }
+}
+
 .card .shot {
     align-self: start;
     width: 100%;
@@ -647,6 +763,13 @@ a {
     margin: 0;
     font-size: 14px;
     color: var(--text);
+}
+
+.notice b {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
 }
 
 .notice time {
@@ -944,6 +1067,55 @@ a {
     margin-bottom: 0;
     font-size: 12px;
     line-height: 1.5;
+}
+
+/* Languages */
+
+/* Scripts with marks above and below the letters, or without capitals, are not set as tight as English. */
+:is(:lang(ja), :lang(ko), :lang(th), :lang(vi)) :is(h1, h2, h3) {
+    letter-spacing: 0;
+}
+
+:is(:lang(ja), :lang(ko)) .hero h1 {
+    line-height: 1.2;
+}
+
+:is(:lang(th), :lang(vi)) :is(.hero h1, .section-head h2, .cta h2) {
+    line-height: 1.35;
+}
+
+/* Lines of even length, so that a heading does not end in a single character or word. */
+:is(h1, h2, h3) {
+    text-wrap: balance;
+}
+
+/* Longer than in English. */
+:is(:lang(de), :lang(fr), :lang(es), :lang(it), :lang(pt), :lang(ja), :lang(ko)) .hero h1 {
+    font-size: clamp(34px, 5.8vw, 64px);
+}
+
+/* Japanese headings break after punctuation or at a <wbr>, its other text between phrases where the
+   browser can tell them apart; Korean breaks at spaces. */
+:lang(ja) :is(h1, h2, h3) {
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+}
+
+:lang(ja) :is(p, li) {
+    word-break: auto-phrase;
+}
+
+:lang(ko) {
+    word-break: keep-all;
+}
+
+/* Long words, above all in German, break with a hyphen on narrow screens. */
+@media (max-width: 680px) {
+    :is(h1, h2, h3) {
+        hyphens: auto;
+        hyphenate-limit-chars: 12 5 5;
+        overflow-wrap: break-word;
+    }
 }
 
 /* Reveal on scroll */
