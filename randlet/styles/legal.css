@@ -26,11 +26,13 @@ body {
 }
 
 main {
+    position: relative;
     box-sizing: border-box;
     max-width: 880px;
     min-height: 100vh;
+    overflow-wrap: break-word;
     margin: 0 auto;
-    padding: 56px 48px 72px;
+    padding: 72px 48px 72px;
     background: #fff;
 }
 
@@ -38,6 +40,7 @@ h1,
 h2,
 h3 {
     line-height: 1.25;
+    hyphens: auto;
 }
 
 h1 {
@@ -63,16 +66,79 @@ td {
 }
 
 .meta,
-.summary,
-.language {
+.summary {
     color: #6e6e73;
 }
 
-.language {
+/* The language menu, in the page's top corner like the home page's. */
+.languages {
+    position: absolute;
+    inset-block-start: 20px;
+    inset-inline-end: 36px;
+    font-size: 0.9375rem;
+    line-height: 1.4;
+}
+
+.languages summary {
     display: flex;
-    flex-wrap: wrap;
-    gap: 4px 16px;
-    margin-bottom: 2rem;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    border-radius: 999px;
+    color: #6e6e73;
+    white-space: nowrap;
+    cursor: pointer;
+    list-style: none;
+}
+
+.languages summary::-webkit-details-marker {
+    display: none;
+}
+
+.languages summary::after {
+    content: "";
+    flex: none;
+    width: 7px;
+    height: 7px;
+    border: solid currentColor;
+    border-width: 0 1.5px 1.5px 0;
+    transform: translateY(-2px) rotate(45deg);
+}
+
+.languages summary:hover,
+.languages[open] summary {
+    color: #1d1d1f;
+}
+
+.languages svg {
+    flex: none;
+    width: 18px;
+    height: 18px;
+}
+
+.languages div {
+    position: absolute;
+    z-index: 1;
+    inset-block-start: calc(100% + 4px);
+    inset-inline-end: 0;
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    padding: 8px;
+    border-radius: 20px;
+    background: #fff;
+    box-shadow: 0 0 0 1px #d2d2d7, 0 12px 40px rgba(0, 0, 0, 0.18);
+}
+
+.languages div a {
+    padding: 8px 14px;
+    border-radius: 12px;
+    color: #1d1d1f;
+    white-space: nowrap;
+    text-decoration: none;
+}
+
+.languages div a:hover {
+    background: #f5f5f7;
 }
 
 a {
@@ -112,7 +178,16 @@ footer {
 
 @media (max-width: 640px) {
     main {
-        padding: 32px 20px 48px;
+        padding: 64px 20px 48px;
+    }
+
+    .languages {
+        inset-block-start: 12px;
+        inset-inline-end: 8px;
+    }
+
+    .languages div a {
+        padding: 8px 10px;
     }
 
     h1 {
@@ -145,7 +220,7 @@ footer {
 
     .meta,
     .summary,
-    .language,
+    .languages summary,
     footer {
         color: #aeaeb2;
     }
@@ -166,5 +241,26 @@ footer {
 
     a {
         color: #64a8ff;
+    }
+
+    .languages summary:hover,
+    .languages[open] summary,
+    .languages div a {
+        color: #f5f5f7;
+    }
+
+    .languages div {
+        background: #2c2c2e;
+        box-shadow: 0 0 0 1px #48484a, 0 12px 40px rgba(0, 0, 0, 0.5);
+    }
+
+    .languages div a:hover {
+        background: #3a3a3c;
+    }
+}
+
+@media print {
+    .languages {
+        display: none;
     }
 }
